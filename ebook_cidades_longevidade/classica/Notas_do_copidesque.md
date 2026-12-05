@@ -36,3 +36,9 @@ Formato: A5, 35 páginas, só miolo (sem capa), assinatura "Will", paleta A (azu
 12. Assinatura: está "Will". Confirmar se deve constar nome completo, Insper ou CEP Lab como autoria.
 13. Rótulo "Insper Longevidade | CEP Lab" na folha de rosto foi incluído por contexto; confirmar uso institucional e logos.
 14. Fontes tipográficas: Crimson e Anton indisponíveis no ambiente; usadas Liberation Serif e Inter.
+
+## Atualização v2 (imagens)
+- Entraram 5 imagens geradas por IA, na página anterior à abertura das seções 2, 3, 4, 6 e 7 (destino próximo, praça à noite, isolamento, agente de saúde, co-housing). Legendas são trechos literais do texto, com a nota "Imagem ilustrativa gerada por IA".
+- As seções 1, 5 e 8 seguem com ilustração geométrica até chegarem as imagens correspondentes (03, 13 e 22 da lista de prompts).
+- Resolução das imagens: 1536 x 1024 px, cerca de 260 dpi na largura da página A5. Suficiente para tela; para gráfica, gerar em tamanho maior.
+- Cores e tipografia estão concentradas no bloco TEMA do build.py, prontas para trocar pela identidade do Insper.

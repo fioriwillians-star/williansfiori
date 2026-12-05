@@ -1,6 +1,15 @@
 import re, subprocess, json, pathlib, sys
 import pyphen, fitz
 from conteudo import *
+
+# ===== TEMA (trocar aqui pela identidade do Insper quando chegar o manual) =====
+TEMA = dict(INK="#0B2A4A", ACC="#F26B21", PAPER="#F7F4EE", SOFT="#EEF2F6", MUTE="#5B6B7A", LINE="#C9D3DD", MID="#1B4D7A", PALE="#DCE6F0", SKY="#9FB8D0")
+FOTOS = {2:("07_destino_proximo.jpg","Destino: a proximidade funcional"),
+         3:("10_praca_noite.jpg","A ativação de espaços públicos"),
+         4:("12_isolamento_janela.jpg","O isolamento social"),
+         6:("14_agente_saude_calor.jpg","Agentes de saúde realizam protocolos de hidratação e proteção térmica"),
+         7:("16_cohousing.jpg","Moradias compartilhadas (co-housing)")}
+# ==============================================================================
 D = pathlib.Path(__file__).parent
 hy = pyphen.Pyphen(lang='pt_BR')
 SHY = "\u00ad"
@@ -21,7 +30,7 @@ def ornamento(n):
     import random
     r = random.Random(n*7+3)
     cells=[]; sz=34
-    cols=["#F26B21","#F7F4EE","#DCE6F0","#F26B21","#1B4D7A"]
+    cols=[TEMA["ACC"],TEMA["PAPER"],TEMA["PALE"],TEMA["ACC"],TEMA["MID"]]
     for i in range(4):
         for j in range(5):
             x,y=j*sz,i*sz; c=r.choice(cols); k=r.randint(0,3)
@@ -54,6 +63,12 @@ def bloco(b, first):
         return f'<div class="fig"><div class="ft">Peso de cada dimensão no índice, em %</div>{rows}<div class="fonte">Fonte: capítulo 5 do texto</div></div>'
 
 FILL=set()
+def orn_html(s):
+    n=s["n"]
+    if n in FOTOS:
+        f,leg=FOTOS[n]
+        return f'<section class="orn foto s{n}"><img src="img/{f}"><div class="cap"><b>{nb(leg)}</b><span>Imagem ilustrativa gerada por IA</span></div><div class="mini">{ornamento(n)}</div></section>'
+    return f'<section class="orn s{n}">{ornamento(n)}</section>'
 def secao(s):
     main, _, sub = s["titulo"].partition(": ")
     sub = sub[:1].upper()+sub[1:] if sub else ""
@@ -63,7 +78,7 @@ def secao(s):
         if b[0]=="p": first=False
     nota = '<section class="notas"><div class="lab2">Notas</div>'+'<div class="pt"></div>'*17+'</section>' if s["n"] in FILL else ''
     return f'''{nota}
-<section class="orn s{s["n"]}">{ornamento(s["n"])}</section>
+{orn_html(s)}
 <section class="ab s{s["n"]}"><div class="lab">Seção {s["n"]}</div><div class="n">{s["n"]:02d}</div>
 <h1>{nb(main)}</h1><div class="sub">{nb(sub)}</div><div class="fil"></div><p class="lede">{nb(s["lede"])}</p></section>
 <section class="tx s{s["n"]}">{"".join(corpo)}</section>'''
@@ -78,7 +93,7 @@ def anexo():
 def css(pages):
     pn = "".join(f'@page s{s["n"]}:right{{@top-right{{content:"{s["curto"]}"}}}}\n' for s in S)
     pn += '@page anexo:right{@top-right{content:"Linha do tempo"}}\n'
-    return '''
+    return TEMAIZE('''
 @page{size:148mm 210mm;margin:19mm 16mm 22mm 20mm}
 @page:left{margin:19mm 20mm 22mm 16mm;@top-left{content:"Cidades da Longevidade";font:600 6.5pt Inter;letter-spacing:.16em;text-transform:uppercase;color:#5B6B7A;vertical-align:bottom;padding-bottom:5mm}
  @bottom-left{content:counter(page);font:700 8pt Inter;color:#F26B21;vertical-align:top;padding-top:6mm}}
@@ -96,6 +111,13 @@ body{font-family:'Liberation Serif',serif;color:#0B2A4A;font-size:10.3pt;line-he
 section{break-after:auto}
 .front{page:front;height:160mm;break-after:page;position:relative}
 .orn{page:orn;break-before:page;height:209.2mm;background:#0B2A4A;display:flex;align-items:center;justify-content:center}
+.orn.foto{display:block;position:relative}
+.orn.foto img{display:block;width:148mm;height:98.7mm;object-fit:cover}
+.orn.foto .cap{padding:6mm 14mm 0 22mm;color:#F7F4EE;font:400 7pt Inter}
+.orn.foto .cap b{display:block;font:700 10pt/1.3 'Inter Display';margin-bottom:1.5mm}
+.orn.foto .cap span{color:#9FB8D0;font-size:6.5pt;letter-spacing:.04em}
+.orn.foto .mini{position:absolute;bottom:14mm;right:14mm;width:44mm}
+.orn.foto .mini svg{width:44mm;height:auto}
 .ab{page:ab;break-before:page;break-after:page;height:209.2mm;background:#0B2A4A;color:#F7F4EE;padding:24mm 18mm 18mm 22mm;position:relative;overflow:hidden}
 .ab .lab{font:700 7.5pt Inter;letter-spacing:.22em;text-transform:uppercase;color:#F26B21}
 .ab .n{font:900 118pt/1 'Inter Display';color:#F26B21;margin-top:20mm;letter-spacing:-.03em}
@@ -165,7 +187,13 @@ section{break-after:auto}
 .epi{page:front;break-after:page;height:160mm;display:flex;flex-direction:column;justify-content:center}
 .epi q{font:italic 17pt/1.35 'Liberation Serif',serif;quotes:"“" "”"}
 .epi .fil{width:22mm;height:1.6mm;background:#F26B21;margin-bottom:8mm}
-'''
+''')
+def TEMAIZE(c):
+    for k,v in TEMA.items():
+        c=c.replace(v,"@@"+k+"@@") if False else c
+    m={"#0B2A4A":"INK","#F26B21":"ACC","#F7F4EE":"PAPER","#EEF2F6":"SOFT","#5B6B7A":"MUTE","#C9D3DD":"LINE","#1B4D7A":"MID","#DCE6F0":"PALE","#9FB8D0":"SKY"}
+    for hexa,k in m.items(): c=c.replace(hexa,TEMA[k])
+    return c
 def html(pg):
     sum_rows="".join(f'<div class="row"><b>{s["n"]:02d}</b><span>{nb(s["titulo"])}</span><i>{pg.get(str(s["n"]),"")}</i></div>' for s in S)
     sum_rows+=f'<div class="row"><b>+</b><span>Anexo: linha do tempo e próximos passos</span><i>{pg.get("anexo","")}</i></div>'
@@ -193,5 +221,5 @@ for _ in range(16):
         FILL.add(int(bad[0])); continue
     if new==pg: break
     pg=new
-render(pg,"Cidades_da_Longevidade_classica_v1")
+render(pg,"Cidades_da_Longevidade_classica_v2")
 print(pg,n)
