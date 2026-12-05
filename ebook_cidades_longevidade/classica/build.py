@@ -3,7 +3,8 @@ import pyphen, fitz
 from conteudo import *
 
 # ===== TEMA (trocar aqui pela identidade do Insper quando chegar o manual) =====
-TEMA = dict(INK="#0B2A4A", ACC="#F26B21", PAPER="#F7F4EE", SOFT="#EEF2F6", MUTE="#5B6B7A", LINE="#C9D3DD", MID="#1B4D7A", PALE="#DCE6F0", SKY="#9FB8D0")
+TEMA = dict(INK="#000000", ACC="#E50505", PAPER="#FFFFFF", SOFT="#FFFFFF", MUTE="#555555", LINE="#E2E2E2", MID="#7F1582", PALE="#E2E2E2", SKY="#BDBDBD")
+CORES = dict(teal="#019881", laranja="#FF4B01", ambar="#FFA701", roxo="#7F1582", fundo="#F4F4F4")
 FOTOS = {1:(["03_conjuntos_massa.jpg"],"Produção de unidades em massa"),
          2:(["08a_rua_arborizada.jpg","08b_rua_sem_arvores.jpg"],"O CEP é mais importante que o DNA"),
          3:(["09_urbanismo_social_encosta.jpg"],"A matriz de Medellín"),
@@ -33,7 +34,7 @@ def ornamento(n):
     import random
     r = random.Random(n*7+3)
     cells=[]; sz=34
-    cols=[TEMA["ACC"],TEMA["PAPER"],TEMA["PALE"],TEMA["ACC"],TEMA["MID"]]
+    cols=[TEMA["ACC"],TEMA["ACC"],"#FFFFFF","#E2E2E2",CORES["laranja"],CORES["ambar"],CORES["teal"]]
     for i in range(4):
         for j in range(5):
             x,y=j*sz,i*sz; c=r.choice(cols); k=r.randint(0,3)
@@ -62,7 +63,7 @@ def bloco(b, first):
         cells="".join(f'<div class="nm"><b>{a}</b><span>{T(x)}</span></div>' for a,x in v)
         return f'<div class="fig"><div class="ft">Números do capítulo</div><div class="ng">{cells}</div><div class="fonte">Fonte: dados citados no texto; fontes originais a confirmar</div></div>'
     if t=="escala":
-        ramp=["#DCE6F0","#9FB8D0","#5E84AB","#2B5983","#0B2A4A"]
+        ramp=["#E50505","#FF4B01","#FFA701","#6FC3B4","#019881"]
         faixas=[(0,40),(40,55),(55,70),(70,85),(85,100)]
         seg="".join(f'<i style="left:{a}%;width:{b-a}%;background:{c}"></i>' for (a,b),c in zip(faixas,ramp))
         ticks="".join(f'<em style="left:{x}%">{x}</em>' for x in (0,40,55,70,85,100))
@@ -97,17 +98,53 @@ def secao(s):
 <section class="tx s{s["n"]}">{"".join(corpo).replace("@@N@@",str(s["n"]))}</section>'''
 
 def anexo():
-    it="".join(f'<div class="it"><div class="d">{d}</div><div class="dot"></div><div class="t"><b>{T(a)}</b>{T(b)}</div></div>' for d,a,b in TIMELINE)
-    rm="".join(f'<div><b>{i+1}</b><strong>{a}</strong>{T(b)}</div>' for i,(a,b) in enumerate(ROADMAP))
-    return f'''<section class="tx anexo"><div class="lab2">Anexo</div><h2>Linha do tempo e próximos passos</h2>
-<div class="tl">{it}</div><div class="fonte">Fonte: atas das reuniões do CEP Lab e Insper</div>
-<div class="ft2">Roadmap</div><div class="rm">{rm}</div><div class="fonte">Fonte: estrutura do texto</div>
+    blocos=[("Jun a set","Conceito e articulação","Modelagem do Hub e oficinas online de construção coletiva","#fff","#000"),
+            ("16/09","Workshop","Encontro presencial no Insper que propõe os quatro produtos","#000","#fff"),
+            ("Out e nov","Refinamento com especialistas","13 encontros em oito semanas, com a plataforma, os grupos dos 4 produtos e a SES-SP","#019881","#fff"),
+            ("01/12","Jornada","Especialistas e gestores refinam as propostas, produto a produto","#FF4B01","#fff")]
+    tl="".join(f'<div class="tb" style="background:{bg};color:{fg}"><b>{d}</b><div><strong>{t}</strong>{T(x)}</div></div>' for d,t,x,bg,fg in blocos)
+    nums="".join(f'<div class="n3"><i style="background:{c}"></i><b>{n}</b><span>{x}</span></div>' for n,x,c in [("13","encontros de refinamento, em out e nov","#019881"),("26","semanas de construção, de junho a hoje","#FFA701"),("4","grupos, um por produto","#FF4B01")])
+    a1=f'''<section class="tx anexo a1"><div class="lab2">Anexo | Como chegamos até aqui</div><h2>Do workshop à Jornada</h2>{tl}
+<div class="n3g">{nums}</div>
+<div class="call"><b>Workshop de 16/09/2026, no Insper:</b> 66 profissionais de mais de 30 instituições propuseram os quatro produtos do Hub.</div>
+<div class="fonte">Fonte: apresentação da Jornada de 01/12/2026, Hub Cidades &amp; Longevidade (registros de reunião, jun a nov/2026).</div></section>'''
+    fases=[("1","Mapear","#019881","#fff","Quem perde função, onde e por quê?","Dados e score por território","Mapa do problema"),
+           ("2","Desenhar","#FFA701","#000","Qual solução, e quem a viabiliza?","Oficinas: do problema ao resultado esperado","Ficha da solução"),
+           ("3","Testar","#FF4B01","#fff","Funciona em pequena escala?","Piloto-modelo e roadmap","Piloto de 6 meses"),
+           ("4","Medir","#7F1582","#fff","Entregou o que prometeu?","Indicadores de alcance, efeito e adoção (RE-AIM)","Painel de resultados"),
+           ("5","Escalar","#E50505","#fff","Vale expandir e manter?","Governança em rede e parcerias","Decisão e financiamento")]
+    fr="".join(f'<div class="fs"><div class="fh" style="background:{c};color:{fg}"><b>{n}</b>{nm}</div><div class="fb"><div class="fq"><small>Pergunta</small>{q}</div><div><small>Como fazemos</small>{co}</div><div><small>Entrega</small>{en}</div></div></div>' for n,nm,c,fg,q,co,en in fases)
+    st='<div class="stg"><div style="background:#000;color:#fff"><b>Feito</b>Discovery e workshop mapearam os problemas e desenharam as propostas</div><div style="background:#FF4B01;color:#fff"><b>Agora</b>Refino dos 4 produtos até um piloto de 6 meses</div><div style="background:#fff;color:#000"><b>2027 e 2028</b>Medir resultados e escalar o que funciona</div></div>'
+    a2=f'''<section class="tx anexo a2"><div class="lab2">Anexo | Ciência de implementação, método do Hub</div><h2>Cinco fases, da ideia à escala</h2>{fr}{st}
+<div class="fonte">Fonte: Hub Cidades &amp; Longevidade, modelo de projeto (2026); roadmap 2026 a 2028.</div></section>'''
+    prods=[("A","Observatório","#7F1582","#fff","Decide-se sem dado por território, idade e vulnerabilidade."),
+           ("C","Moradias","#FF4B01","#fff","A casa e o bairro não acompanham a perda de capacidade."),
+           ("B","Agenda cultural","#FFA701","#000","Pouca convivência entre gerações e etarismo."),
+           ("D","Acessibilidade digital","#019881","#fff","Serviços de saúde e digitais que a pessoa idosa não consegue usar.")]
+    pr="".join(f'<div class="pd"><div class="pn" style="background:{c};color:{fg}"><b>{l}</b>{nm}</div><div class="pc"><small>Causa-raiz proposta</small>{x}</div></div>' for l,nm,c,fg,x in prods)
+    a3=f'''<section class="tx anexo a3"><div class="lab2">Anexo | Como chegamos a quatro produtos</div><h2>De 13 projetos a 4 produtos, pela causa-raiz</h2>{pr}
+<div class="call"><b>Próximo passo:</b> produtos consolidados, para a devolutiva de 14/12.</div>
+<div class="fonte">Fonte: consolidação dos eixos do Hub (2026). Causas-raiz: leitura do Hub, a validar.</div>
 <div class="colo">As imagens deste material são ilustrações geradas por inteligência artificial e não registram pessoas, lugares ou eventos reais.</div></section>'''
-
+    return a1+a2+a3
 def css(pages):
     pn = "".join(f'@page s{s["n"]}:right{{@top-right{{content:"{s["curto"]}"}}}}\n' for s in S)
-    pn += '@page anexo:right{@top-right{content:"Linha do tempo"}}\n'
+    pn += '@page anexo:right{@top-right{content:"Anexo"}}\n'
     return TEMAIZE('''
+@font-face{font-family:Poppins;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(fonts/poppins-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(fonts/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:900;src:url(fonts/poppins-latin-900-normal.woff2)}
+@font-face{font-family:Gelasio;font-weight:400;font-style:normal;src:url(fonts/gelasio-latin-400-normal.woff2)}
+@font-face{font-family:Gelasio;font-weight:400;font-style:italic;src:url(fonts/gelasio-latin-400-italic.woff2)}
+@font-face{font-family:Gelasio;font-weight:700;font-style:normal;src:url(fonts/gelasio-latin-700-normal.woff2)}
+@font-face{font-family:Gelasio;font-weight:700;font-style:italic;src:url(fonts/gelasio-latin-700-italic.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+html{background:#F4F4F4}
 @page{size:148mm 210mm;margin:19mm 16mm 22mm 20mm}
 @page:left{margin:19mm 20mm 22mm 16mm;@top-left{content:"Cidades da Longevidade";font:600 6.5pt Inter;letter-spacing:.16em;text-transform:uppercase;color:#5B6B7A;vertical-align:bottom;padding-bottom:5mm}
  @bottom-left{content:counter(page);font:700 8pt Inter;color:#F26B21;vertical-align:top;padding-top:6mm}}
@@ -121,7 +158,7 @@ def css(pages):
 @page orn:left{margin:0;@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
 @page orn:right{margin:0;@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Liberation Serif',serif;color:#0B2A4A;font-size:10.3pt;line-height:1.45}
+body{font-family:Gelasio,serif;color:#0B2A4A;font-size:10.3pt;line-height:1.45}
 section{break-after:auto}
 .orn,.ab,.fecho,.trip,.capa{contain:paint}
 .front{page:front;height:160mm;break-after:page;position:relative}
@@ -143,58 +180,89 @@ section{break-after:auto}
 .ph{margin:4.5mm 0;break-inside:avoid;text-align:left}
 .ph img{display:block;width:100%;height:54mm;object-fit:cover;object-position:50% 35%}
 .ph figcaption{margin-top:1.6mm;font:400 6.5pt/1.3 Inter;color:#5B6B7A}
-.ph figcaption b{font:700 8pt/1.3 'Inter Display';color:#0B2A4A;display:block}
+.ph figcaption b{font:700 8pt/1.3 Poppins;color:#0B2A4A;display:block}
 .trip{page:orn;break-before:page;break-after:page;height:209.2mm;display:flex;flex-direction:column;position:relative}
 .trip .tp{position:relative;flex:1;overflow:hidden;background:#0B2A4A}
 .trip .tp+.tp{border-top:.8mm solid #0B2A4A}
 .trip .tp img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
 .trip .tp:first-child img{object-position:50% 8%}
-.trip .tp i{position:absolute;left:8mm;bottom:5mm;font:800 15pt 'Inter Display';font-style:normal;color:#F7F4EE;text-shadow:0 0 6px rgba(0,0,0,.55);letter-spacing:-.01em}
+.trip .tp i{position:absolute;left:8mm;bottom:5mm;font:800 15pt Poppins;font-style:normal;color:#F7F4EE;text-shadow:0 0 6px rgba(0,0,0,.55);letter-spacing:-.01em}
 .trip .tpc{position:absolute;right:6mm;bottom:3mm;font:400 5.5pt Inter;color:#F7F4EE;text-shadow:0 0 4px rgba(0,0,0,.7)}
 .fecho{page:orn;break-before:page;break-after:page;height:209.2mm;background:#0B2A4A;color:#F7F4EE}
 .fecho img{display:block;width:148mm;height:83.3mm;object-fit:cover}
 .fecho .fq{padding:16mm 18mm 0 22mm}
 .fecho .fil{width:22mm;height:1.6mm;background:#F26B21;margin-bottom:8mm}
-.fecho q{font:800 19pt/1.2 'Inter Display';quotes:"“" "”";display:block}
-.capa{page:orn;break-after:page;height:209.2mm;position:relative;background:#0B2A4A;overflow:hidden}
-.capa img{position:absolute;inset:0;width:148mm;height:209.2mm;object-fit:cover}
-.capa:before{content:'';position:absolute;inset:0 0 40% 0;background:linear-gradient(#0B2A4Add,#0B2A4A00);z-index:1}
-.capa .ct{position:absolute;z-index:2;left:16mm;right:14mm;top:20mm;color:#F7F4EE}
-.capa .ck{font:700 7pt Inter;letter-spacing:.22em;text-transform:uppercase;color:#F26B21}
-.capa h1{font:900 34pt/1 'Inter Display';text-transform:uppercase;margin-top:5mm;letter-spacing:-.02em}
-.capa .cs{font:600 10.5pt/1.3 Inter;margin-top:4mm;max-width:90mm;color:#DCE6F0}
-.capa .ca{position:absolute;z-index:2;left:16mm;bottom:12mm;font:800 11pt Inter;color:#F7F4EE;text-shadow:0 0 6px rgba(0,0,0,.6)}
+.fecho q{font:800 19pt/1.2 Poppins;quotes:"“" "”";display:block}
+.capa{page:orn;break-after:page;height:209.2mm;position:relative;background:#fff;overflow:hidden}
+.capa .top{height:46mm;padding:13mm 14mm 0 14mm;display:flex;justify-content:space-between;align-items:flex-start}
+.capa .top img{width:58mm;height:auto;display:block}
+.capa .top span{font:700 6.5pt Inter;letter-spacing:.16em;text-transform:uppercase;color:#E50505;text-align:right;line-height:1.5;padding-top:2mm}
+.capa .rl{height:1.6mm;background:#E50505}
+.capa .ph2{position:absolute;left:0;right:0;top:47.6mm;bottom:0;overflow:hidden;background:#000}
+.capa .ph2 img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.capa .ph2:after{content:'';position:absolute;inset:0;background:linear-gradient(#000000e6,#00000000 62%)}
+.capa .ct{position:absolute;z-index:2;left:14mm;right:14mm;top:58mm;color:#fff}
+.capa .ck{font:700 7pt Inter;letter-spacing:.2em;text-transform:uppercase;color:#FFA701}
+.capa h1{font:700 33pt/1.02 Poppins;margin-top:4mm;letter-spacing:-.02em}
+.capa .cs{font:italic 400 12pt/1.3 Gelasio,serif;margin-top:4mm;max-width:92mm;color:#fff}
+.capa .ca{position:absolute;z-index:2;left:14mm;bottom:11mm;font:700 10.5pt Inter;color:#fff}
+.anexo{break-before:page}
+.anexo h2{font:700 17pt/1.1 Poppins;margin:1.5mm 0 4mm;text-align:left}
+.tb{display:flex;gap:4mm;padding:3mm 4mm;margin-bottom:1.6mm;font:400 8pt/1.3 Inter;text-align:left;break-inside:avoid}
+.tb>b{font:700 14pt/1.1 Poppins;width:23mm;flex:none}
+.tb strong{display:block;font:700 9.5pt Poppins;margin-bottom:.6mm}
+.n3g{display:flex;gap:3mm;margin:4mm 0 3mm}
+.n3{flex:1;text-align:left}
+.n3 i{display:block;height:.9mm;margin-bottom:1.6mm}
+.n3 b{display:block;font:700 26pt/1 Poppins}
+.n3 span{font:400 7.5pt/1.3 Inter;display:block;margin-top:1mm}
+.call{background:#000;color:#fff;padding:3mm 4mm;font:400 8.2pt/1.4 Inter;text-align:left;margin-top:3mm;break-inside:avoid}
+.call b{color:#FFA701}
+.fs{display:flex;margin-bottom:1.2mm;background:#fff;text-align:left;break-inside:avoid}
+.fh{width:30mm;flex:none;padding:1.5mm 3mm;font:700 10.5pt Poppins;display:flex;align-items:center;gap:2mm}
+.fh b{font:700 15pt Poppins}
+.fb{flex:1;padding:1.5mm 3mm;font:400 7.2pt/1.22 Inter;display:flex;flex-direction:column;gap:.6mm}
+.fb small,.pc small{display:block;font:700 5.8pt Inter;letter-spacing:.12em;text-transform:uppercase;color:#6B6B6B}
+.fb .fq{font-weight:700}
+.stg{display:flex;gap:1.6mm;margin-top:2mm}
+.stg div{flex:1;padding:3mm;font:400 7.4pt/1.3 Inter;text-align:left}
+.stg b{display:block;font:700 9pt Poppins;margin-bottom:1mm}
+.pd{display:flex;margin-bottom:2.4mm;background:#fff;text-align:left;break-inside:avoid}
+.pn{width:46mm;flex:none;padding:4.5mm 4mm;font:700 10.5pt/1.15 Poppins;display:flex;align-items:center;gap:3mm}
+.pn b{font:700 22pt Poppins}
+.pc{flex:1;padding:4mm;font:700 9pt/1.3 Inter;display:flex;flex-direction:column;justify-content:center}
 .colo{font:400 6.8pt/1.4 Inter;color:#5B6B7A;margin-top:6mm;text-align:left;border-top:.3mm solid #C9D3DD;padding-top:2.5mm}
 .orn.foto img{object-fit:cover}
 .orn.foto{display:block;position:relative}
 .orn.foto img{display:block;width:148mm;height:98.7mm;object-fit:cover}
 .orn.foto .cap{padding:6mm 14mm 0 22mm;color:#F7F4EE;font:400 7pt Inter}
-.orn.foto .cap b{display:block;font:700 10pt/1.3 'Inter Display';margin-bottom:1.5mm}
+.orn.foto .cap b{display:block;font:700 10pt/1.3 Poppins;margin-bottom:1.5mm}
 .orn.foto .cap span{color:#9FB8D0;font-size:6.5pt;letter-spacing:.04em}
 .orn.foto .mini{position:absolute;bottom:14mm;right:14mm;width:44mm}
 .orn.foto .mini svg{width:44mm;height:auto}
 .ab{page:ab;break-before:page;break-after:page;height:209.2mm;background:#0B2A4A;color:#F7F4EE;padding:24mm 18mm 18mm 22mm;position:relative;overflow:hidden}
 .ab .lab{font:700 7.5pt Inter;letter-spacing:.22em;text-transform:uppercase;color:#F26B21}
-.ab .n{font:900 118pt/1 'Inter Display';color:#F26B21;margin-top:20mm;letter-spacing:-.03em}
-.ab h1{font:800 22pt/1.08 'Inter Display';text-transform:uppercase;margin-top:7mm;letter-spacing:-.01em}
+.ab .n{font:900 118pt/1 Poppins;color:#F26B21;margin-top:20mm;letter-spacing:-.03em}
+.ab h1{font:800 22pt/1.08 Poppins;text-transform:uppercase;margin-top:7mm;letter-spacing:-.01em}
 .ab .sub{font:600 11pt/1.3 Inter;color:#9FB8D0;margin-top:3mm}
 .ab .fil{width:22mm;height:1.6mm;background:#F26B21;margin:8mm 0}
 .ab .lede{font-size:13pt;line-height:1.45;max-width:100mm;color:#E8E4DA;font-style:italic}
 .tx{text-align:justify}
 .tx.s1,.tx.s2,.tx.s3,.tx.s4,.tx.s5,.tx.s6,.tx.s7,.tx.s8,.tx.anexo{break-before:page}
 .tx p{margin-bottom:2.6mm;orphans:3;widows:3}
-.tx p.first::first-letter{float:left;font:900 38pt/.82 'Inter Display';color:#F26B21;padding:1.2mm 2mm 0 0}
-.pq{border-left:1.4mm solid #F26B21;padding:1mm 0 1mm 5mm;margin:4mm 0;font:700 13pt/1.25 'Inter Display';text-align:left;break-inside:avoid}
+.tx p.first::first-letter{float:left;font:900 38pt/.82 Poppins;color:#F26B21;padding:1.2mm 2mm 0 0}
+.pq{border-left:1.2mm solid #F26B21;padding:1mm 0 1mm 5mm;margin:4.5mm 0;font:italic 400 14pt/1.3 Gelasio,serif;color:#F26B21;text-align:left;break-inside:avoid}
 .fig.brk{break-inside:avoid}.pl{break-inside:avoid}
 .fig{background:#EEF2F6;border-top:1.2mm solid #F26B21;padding:3.4mm 4.5mm;margin:4mm 0;break-inside:avoid;text-align:left;font-family:Inter}
 .ft{font:800 8.2pt/1.25 Inter;margin-bottom:3mm}
 .fonte{font:400 6.5pt Inter;color:#5B6B7A;margin-top:3mm}
 .pl{display:flex;gap:3mm;padding:1.3mm 0;border-bottom:.25mm solid #C9D3DD}
 .pl:last-of-type{border-bottom:none}
-.pl b{font:800 11pt 'Inter Display';width:21mm;flex:none;color:#F26B21}
+.pl b{font:700 10.5pt Poppins;width:22mm;flex:none;color:#fff;padding:1.2mm 2mm;align-self:flex-start}
+.pl:nth-of-type(2) b{background:#019881}.pl:nth-of-type(3) b{background:#FFA701;color:#000}.pl:nth-of-type(4) b{background:#E50505}
 .pl span{font:400 8.1pt/1.33 Inter}
 .ng{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
-.nm b{display:block;font:900 24pt/1 'Inter Display';color:#F26B21}
+.nm b{display:block;font:900 24pt/1 Poppins;color:#F26B21}
 .nm span{font:400 8pt/1.3 Inter;display:block;margin-top:1mm}
 .bar{position:relative;height:9mm;margin-top:1mm}
 .bar i{position:absolute;top:0;bottom:0}
@@ -209,23 +277,24 @@ section{break-after:auto}
 .db i{display:block;height:100%;background:#0B2A4A}
 .db b{position:absolute;top:.5mm;font:800 7.5pt Inter;margin-left:1.5mm;color:#F7F4EE}
 .db i+b{left:0}
-.lab2{font:700 7.5pt Inter;letter-spacing:.22em;text-transform:uppercase;color:#F26B21}
-.anexo h2{font:800 17pt/1.1 'Inter Display';margin:2mm 0 6mm;text-align:left}
+.lab2{font:700 7.5pt Inter;letter-spacing:.16em;text-transform:uppercase;color:#019881}
+.anexo h2{font:800 17pt/1.1 Poppins;margin:2mm 0 6mm;text-align:left}
 .tl .it{display:flex;margin-bottom:3.8mm;position:relative}
 .tl .it:before{content:'';position:absolute;left:18.4mm;top:2mm;bottom:-6mm;width:.4mm;background:#0B2A4A;opacity:.25}
 .tl .it:last-child:before{display:none}
-.tl .d{width:15mm;font:800 10pt 'Inter Display';color:#F26B21}
+.tl .d{width:15mm;font:800 10pt Poppins;color:#F26B21}
 .tl .dot{width:3.4mm;height:3.4mm;border-radius:50%;background:#F26B21;margin:.6mm 4mm 0 0;flex:none;z-index:1}
 .tl .t{font:400 8.2pt/1.3 Inter;text-align:left}.tl .t b{display:block;font-size:9pt}
 .ft2{font:700 7.5pt Inter;letter-spacing:.2em;text-transform:uppercase;color:#5B6B7A;margin:6mm 0 2mm}
 .rm{display:flex;gap:1.5mm}
 .rm div{flex:1;background:#0B2A4A;color:#F7F4EE;padding:4mm 3mm;font:400 7.2pt/1.25 Inter;text-align:left;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%)}
-.rm b{display:block;font:900 14pt 'Inter Display';color:#F26B21}
+.rm b{display:block;font:900 14pt Poppins;color:#F26B21}
 .rm strong{display:block;font-size:7.8pt;margin-bottom:1mm}
 /* front */
 .rosto{page:front;break-after:page;height:150mm;display:flex;flex-direction:column}
-.rosto .k{font:700 7.5pt Inter;letter-spacing:.22em;text-transform:uppercase;color:#F26B21;margin-top:24mm}
-.rosto h1{font:900 38pt/1 'Inter Display';text-transform:uppercase;margin-top:10mm;letter-spacing:-.02em}
+.rosto .lg2{width:52mm;height:auto;display:block}
+.rosto .k{font:700 7.5pt Inter;letter-spacing:.22em;text-transform:uppercase;color:#F26B21;margin-top:22mm}
+.rosto h1{font:900 38pt/1 Poppins;text-transform:uppercase;margin-top:10mm;letter-spacing:-.02em}
 .rosto .st{font:600 12pt/1.3 Inter;color:#5B6B7A;margin-top:6mm;max-width:90mm}
 .rosto .fil{width:22mm;height:1.6mm;background:#F26B21;margin:10mm 0}
 .rosto .au{margin-top:auto;font:800 11pt Inter}
@@ -234,13 +303,13 @@ section{break-after:auto}
 .notas .pt{height:8.5mm;border-bottom:.35mm dotted #9FB8D0}
 .notas .lab2{margin-bottom:4mm}
 .sum{page:front;break-after:page;height:160mm}
-.sum h2{font:800 17pt 'Inter Display';margin-bottom:8mm}
+.sum h2{font:800 17pt Poppins;margin-bottom:8mm}
 .sum .row{display:flex;align-items:baseline;margin-bottom:4mm;font:400 9.6pt/1.3 Inter}
-.sum .row b{font:900 13pt 'Inter Display';color:#F26B21;width:11mm;flex:none}
+.sum .row b{font:900 13pt Poppins;color:#F26B21;width:11mm;flex:none}
 .sum .row span{flex:1}
 .sum .row i{font-style:normal;font-weight:800;margin-left:3mm}
 .epi{page:front;break-after:page;height:160mm;display:flex;flex-direction:column;justify-content:center}
-.epi q{font:italic 17pt/1.35 'Liberation Serif',serif;quotes:"“" "”"}
+.epi q{font:italic 17pt/1.35 Gelasio,serif;quotes:"“" "”"}
 .epi .fil{width:22mm;height:1.6mm;background:#F26B21;margin-bottom:8mm}
 ''')
 def TEMAIZE(c):
@@ -251,9 +320,9 @@ def TEMAIZE(c):
     return c
 def html(pg):
     sum_rows="".join(f'<div class="row"><b>{s["n"]:02d}</b><span>{nb(s["titulo"])}</span><i>{pg.get(str(s["n"]),"")}</i></div>' for s in S)
-    sum_rows+=f'<div class="row"><b>+</b><span>Anexo: linha do tempo e próximos passos</span><i>{pg.get("anexo","")}</i></div>'
-    front=f'''<section class="capa"><img src="img/{CAPA}"><div class="ct"><div class="ck">Insper Longevidade | CEP Lab</div><h1>{TITULO}</h1><div class="cs">{SUBTITULO}</div></div><div class="ca">Will</div></section>
-<section class="rosto"><div class="k">Insper Longevidade | CEP Lab</div><h1>{TITULO}</h1><div class="fil"></div><div class="st">{SUBTITULO}</div><div class="au">Will</div><div class="vs">Versão clássica | primeira versão para revisão</div></section>
+    sum_rows+=f'<div class="row"><b>+</b><span>Anexo: do workshop à Jornada, método e produtos</span><i>{pg.get("anexo","")}</i></div>'
+    front=f'''<section class="capa"><div class="top"><img src="img/logo_insper.png"><span>Hub<br>Cidades &amp; Longevidade</span></div><div class="rl"></div><div class="ph2"><img src="img/{CAPA}"></div><div class="ct"><div class="ck">Hub Cidades &amp; Longevidade</div><h1>{TITULO}</h1><div class="cs">{SUBTITULO}</div></div><div class="ca">Will</div></section>
+<section class="rosto"><img class="lg2" src="img/logo_insper.png"><div class="k">Hub Cidades &amp; Longevidade</div><h1>{TITULO}</h1><div class="fil"></div><div class="st">{SUBTITULO}</div><div class="au">Will</div><div class="vs">Versão clássica | primeira versão para revisão</div></section>
 <section class="sum"><h2>Sumário</h2>{sum_rows}</section>
 <section class="epi"><div class="fil"></div><q>{EPIGRAFE}</q></section>'''
     return f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>{css(pg)}</style><body>{front}{"".join(secao(s) for s in S)}{anexo()}</body></html>'
@@ -267,7 +336,7 @@ def paginas(name):
         t=p.get_text().lower()
         m=re.search(r's\s*e\s*ç\s*ã\s*o\s+(\d)',t)
         if m and len(t.split())<90 and str(m.group(1)) not in pg: pg[m.group(1)]=i+1
-        if 'linha do tempo e próximos passos' in t and 'anexo' in t and len(t.split())>40 and 'sumário' not in t: pg['anexo']=i+1
+        if 'do workshop à jornada' in t and 'sumário' not in t: pg['anexo']=i+1
     return pg, len(doc)
 pg={}
 for _ in range(16):
@@ -277,5 +346,5 @@ for _ in range(16):
         FILL.add(int(bad[0])); continue
     if new==pg: break
     pg=new
-render(pg,"Cidades_da_Longevidade_classica_v3")
+render(pg,"Cidades_da_Longevidade_classica_v4")
 print(pg,n)

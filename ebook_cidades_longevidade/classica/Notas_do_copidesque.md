@@ -29,9 +29,9 @@ Formato: A5, 35 páginas, só miolo (sem capa), assinatura "Will", paleta A (azu
 5. "66 milhões de idosos até 2050" e "62 milhões de consumidores acima de 50 anos": conferir fontes e definição de idoso.
 6. "20% das mortes em países desenvolvidos" atribuídas ao isolamento: sem fonte.
 7. "80,3% dos idosos brasileiros possuem celular": sem fonte e sem ano.
-8. Pesos do Índice de Longevidade Territorial somam 100% (20+15+15+15+15+15+10), conferido. As faixas 0 a 39, 40 a 54, 55 a 69, 70 a 84 e 85 a 100 foram mantidas como no texto.
+8. CORREÇÃO: as versões anteriores destas notas diziam que os pesos do Índice somam 100%. Está errado: 20+15+15+15+15+15+10 somam 105%. A apresentação da Jornada traz Conexão social com 10% (o que fecharia 100%). Mantive os valores do texto e decidir qual vale é pendência do autor. As faixas 0 a 39, 40 a 54, 55 a 69, 70 a 84 e 85 a 100 foram mantidas como no texto.
 9. O texto cita "catástrofes recentes no Rio Grande do Sul" sem data nem referência.
-10. Linha do tempo: o seminário técnico híbrido estava agendado para 01/12/2026 nas atas. Confirmar se ocorreu antes de publicar.
+10. Linha do tempo: o seminário técnico híbrido estava agendado para 01/12/2026 nas atas. A apresentação da Jornada de 01/12 existe, então o evento ocorreu; o anexo agora usa os dados dela.
 11. Linha do tempo: confirmar com a Paula Gobi quais marcos podem ser públicos.
 12. Assinatura: está "Will". Confirmar se deve constar nome completo, Insper ou CEP Lab como autoria.
 13. Rótulo "Insper Longevidade | CEP Lab" na folha de rosto foi incluído por contexto; confirmar uso institucional e logos.
@@ -56,3 +56,9 @@ Formato: A5, 35 páginas, só miolo (sem capa), assinatura "Will", paleta A (azu
 2. Resolução: a maioria tem 1536 x 1024 px; a capa tem 1024 x 1536 px (cerca de 175 dpi em A5). Bom para tela, fraco para gráfica.
 3. A imagem 19 do tríptico foi recortada em faixa horizontal (cerca de 2,1:1); verifique rostos nos cortes.
 4. Páginas de "Notas" pontilhadas entram apenas para manter as aberturas em página ímpar (cerca de oito).
+
+## Atualização v4 (identidade Insper)
+- Paleta preto e vermelho (#000, #E50505) com apoios teal, laranja, âmbar e roxo, fundo #F4F4F4, tipografia Poppins, Gelasio e Inter, extraídas da apresentação do Insper.
+- Capa com logotipo Insper em faixa branca, barra vermelha e o selo "Hub Cidades & Longevidade"; logotipo também no rosto. O arquivo do logo é raster (720 x 216 px); vale pedir o vetorial.
+- Anexo reescrito em 3 páginas com dados da apresentação da Jornada de 01/12/2026: do workshop à Jornada, cinco fases do método e os quatro produtos. As causas-raiz dos produtos são leitura do Hub e estão marcadas "a validar".
+- A apresentação cita o "Prof. Paulo Saldiva"; o texto do livro cita só "Professor Saldiva". Não alterei o texto.
