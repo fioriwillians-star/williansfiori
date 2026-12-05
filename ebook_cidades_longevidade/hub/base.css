@@ -1,0 +1,201 @@
+@font-face{font-family:Poppins;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(fonts/poppins-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(fonts/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:900;src:url(fonts/poppins-latin-900-normal.woff2)}
+@font-face{font-family:Gelasio;font-weight:400;font-style:normal;src:url(fonts/gelasio-latin-400-normal.woff2)}
+@font-face{font-family:Gelasio;font-weight:400;font-style:italic;src:url(fonts/gelasio-latin-400-italic.woff2)}
+@font-face{font-family:Gelasio;font-weight:700;font-style:normal;src:url(fonts/gelasio-latin-700-normal.woff2)}
+@font-face{font-family:Gelasio;font-weight:700;font-style:italic;src:url(fonts/gelasio-latin-700-italic.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+html{background:#fff}
+@page{size:148mm 210mm;margin:19mm 16mm 22mm 20mm}
+@page:left{margin:19mm 20mm 22mm 16mm;@top-left{content:"Hub Cidades & Longevidade";font:600 6.5pt Inter;letter-spacing:.16em;text-transform:uppercase;color:#6B6B6B;vertical-align:bottom;padding-bottom:5mm}
+ @bottom-left{content:counter(page);font:700 8pt Inter;color:#E50505;vertical-align:top;padding-top:6mm}}
+@page:right{@top-right{font:600 6.5pt Inter;letter-spacing:.16em;text-transform:uppercase;color:#6B6B6B;vertical-align:bottom;padding-bottom:5mm}
+ @bottom-right{content:counter(page);font:700 8pt Inter;color:#E50505;vertical-align:top;padding-top:6mm}}
+@page full:left{margin:0;@top-left{content:none}@bottom-left{content:none}}
+@page full:right{margin:0;@top-right{content:none}@bottom-right{content:none}}
+@page front:left{@top-left{content:none}@bottom-left{content:none}}
+@page front:right{@top-right{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Gelasio,serif;color:#000;font-size:9.9pt;line-height:1.43}
+.mk{position:absolute;left:0;top:0;font-size:5px;line-height:1;color:transparent;white-space:nowrap}
+.copen h1,.tx>h2{position:relative}
+mark{background:#FFE98A;color:#000;padding:0 .4mm}
+.front{page:front}
+/* ---------- capa ---------- */
+.capa{page:full;break-after:page;height:209.2mm;position:relative;background:#fff;overflow:hidden}
+.capa .top{height:44mm;padding:13mm 14mm 0 14mm;display:flex;justify-content:space-between;align-items:flex-start}
+.capa .top img{width:56mm;height:auto;display:block}
+.capa .rl{height:1.6mm;background:#E50505}
+.capa .ph2{position:absolute;left:0;right:0;top:45.6mm;bottom:0;overflow:hidden;background:#000}
+.capa .ph2 img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.capa .ph2:after{content:'';position:absolute;inset:0;background:linear-gradient(#000000ee,#00000000 62%),linear-gradient(#00000000 78%,#000000cc)}
+.capa .ct{position:absolute;z-index:2;left:14mm;right:14mm;top:57mm;color:#fff}
+.capa .ck{font:700 7pt Inter;letter-spacing:.2em;text-transform:uppercase;color:#FFA701}
+.capa h1{font:800 31pt/1.03 Poppins;margin-top:4mm;letter-spacing:-.02em}
+.capa .cs{font:italic 400 12pt/1.3 Gelasio,serif;margin-top:4mm;max-width:100mm}
+.capa .ca{position:absolute;z-index:2;left:14mm;bottom:11mm;font:600 7.5pt Inter;color:#fff;letter-spacing:.04em}
+/* ---------- créditos ---------- */
+.cred{break-after:page;height:166mm}
+.cred .lg{width:50mm;height:auto;display:block}
+.cred .kk{font:700 7pt Inter;letter-spacing:.2em;text-transform:uppercase;color:#E50505;margin:6mm 0 5mm}
+.cg{margin-bottom:4.4mm;break-inside:avoid;border-top:.3mm solid #E2E2E2;padding-top:2mm}
+.cl{font:700 6.5pt Inter;letter-spacing:.14em;text-transform:uppercase;color:#E50505;margin-bottom:1.2mm}
+.cn{font:400 8pt/1.35 Inter;margin-bottom:1.4mm}
+.cn b{display:block;font:700 9.5pt Poppins}
+.cn span{display:block;color:#555}
+/* ---------- participantes ---------- */
+.part{break-after:page}
+.part h2{font:800 17pt Poppins;margin-bottom:4mm;border:none;padding:0}
+.pg{column-count:2;column-gap:7mm}
+.pp{break-inside:avoid;margin-bottom:1.5mm;font-family:Inter}
+.pp b{display:block;font:700 7pt/1.22 Poppins}
+.pp span{display:block;font:400 5.9pt/1.25 Inter;color:#555}
+.pn{margin-top:4mm;font:400 6.5pt Inter}
+/* ---------- sumário ---------- */
+.sum{break-after:page}
+.sum h2{font:800 17pt Poppins;margin-bottom:6mm;border:none;padding:0}
+.sr{display:flex;align-items:baseline;border-bottom:.25mm solid #E2E2E2;padding:1.9mm 0;font:600 8.6pt/1.3 Inter}
+.sr span{flex:1}
+.sr i{font:800 8.6pt Inter;font-style:normal;color:#E50505;margin-left:3mm}
+.sr.l1{padding-left:5mm;font-weight:400}
+.sr.l0{font-weight:700}
+/* ---------- aberturas de parte e de eixo (página inteira) ---------- */
+.parte{page:full;break-before:page;break-after:page;height:209.2mm;background:#000;color:#fff;position:relative;overflow:hidden}
+.parte .pf{height:112mm;position:relative}
+.parte .pf img{width:100%;height:100%;object-fit:cover;display:block}
+.parte .pf span{position:absolute;left:14mm;bottom:3mm;font:400 6pt Inter;color:#fff;text-shadow:0 0 4px #000}
+.parte .pt{padding:12mm 16mm 0 16mm}
+.parte .lab{font:700 8pt Inter;letter-spacing:.24em;text-transform:uppercase;color:#E50505}
+.parte h1{font:800 25pt/1.1 Poppins;margin-top:5mm;letter-spacing:-.01em}
+.parte .fil{width:22mm;height:1.6mm;background:#E50505;margin-top:7mm}
+.eixo{page:full;break-before:page;break-after:page;height:209.2mm;background:#000;color:#fff;padding:20mm 16mm 0 18mm;position:relative;overflow:hidden}
+.eixo .el{font:700 8pt Inter;letter-spacing:.24em;text-transform:uppercase;color:#E50505}
+.eixo .en{font:900 100pt/1 Poppins;color:#E50505;letter-spacing:-.03em;margin-top:2mm}
+.eixo h1{font:800 21pt/1.1 Poppins;margin-top:5mm;text-transform:uppercase}
+.eixo .es{font:italic 400 12.5pt/1.35 Gelasio,serif;color:#FFA701;margin-top:4mm}
+.eixo .eq{position:absolute;left:18mm;right:16mm;bottom:20mm;border-top:1.6mm solid #E50505;padding-top:5mm}
+.eixo .ql{font:700 7pt Inter;letter-spacing:.2em;text-transform:uppercase;color:#E50505;margin-bottom:2.5mm}
+.eixo .qt{font:600 12pt/1.38 Poppins}
+/* ---------- abertura de capítulo (compacta) ---------- */
+.copen{break-after:avoid;margin-bottom:6mm}
+.copen .lab{font:700 7pt Inter;letter-spacing:.2em;text-transform:uppercase;color:#E50505;margin-bottom:3mm}
+.copen h1{font:800 21pt/1.12 Poppins;letter-spacing:-.01em;text-align:left}
+.copen.w{margin:9mm 0 4mm;break-after:avoid}
+.copen.w h1{font:800 16pt/1.18 Poppins;border-top:1.6mm solid #E50505;padding-top:3.2mm}
+.copen .fil{width:22mm;height:1.6mm;background:#E50505;margin-top:4.5mm}
+.tx{break-before:page;text-align:justify;hyphens:manual;orphans:2;widows:2}
+.tx>p{margin-bottom:2.3mm}
+.tx>h2{font:700 14pt/1.2 Poppins;margin:7mm 0 3.2mm;text-align:left;break-after:avoid;border-top:.5mm solid #000;padding-top:3mm}
+h3.tema{font:700 10.5pt/1.25 Poppins;color:#E50505;margin:5mm 0 2mm;text-align:left;break-after:avoid}
+strong{font-weight:700}
+strong.nm{color:#E50505;font-family:Poppins,sans-serif;font-weight:600;font-size:.93em}
+.pessoa{border-left:1.4mm solid #E50505;padding:.5mm 0 .5mm 3.5mm;margin:6mm 0 3mm;text-align:left}
+.pessoa h3{font:800 13pt/1.2 Poppins}
+.pessoa .role{font:400 7.4pt/1.35 Inter;color:#555;margin-top:.8mm}
+.pfloat{float:right;width:38mm;margin:1mm 0 2mm 5mm}
+.pfloat img{width:100%;display:block}
+.sep{width:12mm;height:.8mm;background:#E50505;margin:4mm auto}
+ul.lst{margin:1mm 0 3mm 4mm;font-size:9.5pt}
+ul.lst li{margin-bottom:1.5mm;text-align:left}
+ul.lst li::marker{color:#E50505}
+/* ---------- figuras ---------- */
+.ph{margin:4.5mm 0;break-inside:avoid;text-align:left}
+.ph img{display:block;width:100%;height:auto;max-height:76mm;object-fit:cover}
+.ph.tall img{width:auto;max-width:100%;max-height:56mm;margin:0}
+.ph.duo{display:flex;flex-wrap:wrap;gap:2mm}
+.ph.duo div{flex:1;min-width:0}
+.ph.duo img{height:42mm;width:100%;object-fit:cover}
+.ph.duo figcaption{flex:0 0 100%}
+.ph figcaption{margin-top:1.6mm;font:400 6.8pt/1.35 Inter;color:#555}
+.chart{margin:4.5mm 0;break-inside:avoid;background:#F4F4F4;padding:3.5mm 4mm;border-top:1.2mm solid #E50505;text-align:left}
+.fgt{font:700 8.3pt/1.25 Poppins;margin-bottom:2mm}
+.fonte{font:400 6.4pt Inter;color:#6B6B6B;margin-top:2mm}
+/* ---------- destaques ---------- */
+.quote{background:#F4F4F4;border-left:1.4mm solid #E50505;padding:4mm 5mm 4mm 5mm;margin:5mm 0;break-inside:avoid;text-align:left;position:relative}
+.quote .qm{font:900 30pt/.7 Poppins;color:#E50505;height:8mm}
+.quote .qt{font:italic 400 12pt/1.38 Gelasio,serif}
+.quote .at{font:700 6.8pt Inter;letter-spacing:.12em;text-transform:uppercase;color:#E50505;margin-top:2.2mm}
+.quote.fim{background:#000;color:#fff}
+.perg{background:#000;color:#fff;padding:3.4mm 5mm;margin:3.5mm 0 0;break-inside:avoid;text-align:left;border-left:1.4mm solid #E50505}
+.perg .pl{font:700 6.8pt Inter;letter-spacing:.2em;text-transform:uppercase;color:#FFA701;margin-bottom:2mm}
+.perg .pt{font:600 10pt/1.38 Poppins}
+.bt{font:700 9.2pt/1.25 Poppins;margin-bottom:2.6mm}
+.cards{margin:5mm 0;text-align:left}
+.cr{display:flex;gap:3.5mm;background:#F4F4F4;border-top:.7mm solid #E50505;padding:2.4mm 3.5mm;margin-bottom:1.5mm;break-inside:avoid}
+.cr>i{font:900 19pt/1 Poppins;color:#E50505;font-style:normal;width:7mm;flex:none}
+.cr>div{font:400 8.2pt/1.38 Inter;flex:1}
+.cr>div b{display:block;font:700 9pt/1.3 Poppins;margin-bottom:1mm}
+.cr>div p{margin:0}
+.cr.s{align-items:center;padding:2.6mm 4mm}
+.cr.s>div{font:600 9pt/1.3 Poppins}
+.cf{font:italic 400 8.5pt Gelasio,serif;margin-top:2.5mm}
+.chk{background:#F4F4F4;border-top:1.2mm solid #E50505;padding:3.2mm 4.5mm;margin:4.5mm 0;text-align:left}
+.chk li{break-inside:avoid}
+.chk ul{list-style:none}
+.chk li{position:relative;padding-left:6.5mm;font:400 8.1pt/1.36 Inter;margin-bottom:1.6mm}
+.chk.checks li:before{content:'';position:absolute;left:.4mm;top:1.1mm;width:3mm;height:1.6mm;border-left:.6mm solid #E50505;border-bottom:.6mm solid #E50505;transform:rotate(-45deg)}
+.chk.icones li:before{content:'';position:absolute;left:.5mm;top:1.5mm;width:2mm;height:2mm;background:#E50505}
+.chk li strong{font-family:Inter;font-weight:700}
+.nums{background:#000;color:#fff;padding:5mm;margin:5mm 0;break-inside:avoid;text-align:left}
+.nums .bt{color:#FFA701;font:700 7pt Inter;letter-spacing:.15em;text-transform:uppercase}
+.ng{display:flex;gap:6mm}
+.bn{flex:1}
+.bn b{display:block;font:900 24pt/1 Poppins;color:#E50505}
+.bn span{font:400 8pt/1.35 Inter;display:block;margin-top:1.5mm}
+.flux{margin:5mm 0;text-align:left;break-inside:avoid}
+.fr{display:flex;flex-wrap:wrap;gap:1.6mm}
+.fl{flex:1 1 24mm;background:#000;color:#fff;font:600 7.6pt/1.3 Inter;padding:3mm 5mm 3mm 3.2mm;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%);text-align:left;display:flex;align-items:center;min-height:13mm}
+.fl:nth-child(odd){background:#E50505}
+.tline{margin:5mm 0;text-align:left;break-inside:avoid;border-left:.5mm solid #000;padding-left:4mm}
+.tr{position:relative;display:flex;gap:3mm;margin-bottom:2.2mm;font:400 8pt/1.35 Inter}
+.tr:before{content:'';position:absolute;left:-5.4mm;top:1.2mm;width:2.4mm;height:2.4mm;border-radius:50%;background:#E50505}
+.tr b{width:21mm;flex:none;font:700 8pt Poppins;color:#E50505}
+.cdd{display:grid;grid-template-columns:1fr 1fr;gap:2mm;margin:5mm 0;text-align:left;break-inside:avoid}
+.cd{background:#F4F4F4;border-top:.7mm solid #E50505;padding:3mm}
+.cd b{display:block;font:700 8.6pt/1.25 Poppins;margin-bottom:1mm}
+.cd span{font:400 7.6pt/1.35 Inter}
+.meta{background:#000;color:#fff;padding:4mm 5mm;margin:5mm 0;font:400 9pt/1.45 Inter;text-align:left;break-inside:avoid;border-left:1.4mm solid #E50505}
+.meta strong{color:#FFA701;font-family:Inter}
+.c3s{display:flex;gap:2mm;margin:5mm 0;break-inside:avoid;text-align:left}
+.c3{flex:1;background:#F4F4F4;border-top:.7mm solid #E50505;padding:3mm}
+.c3 b{display:block;font:700 8.3pt/1.25 Poppins;margin-bottom:1.5mm}
+.c3 span{font:400 7.4pt/1.38 Inter}
+.ofi{background:#F4F4F4;border-left:1.4mm solid #E50505;padding:3.5mm 4.5mm;margin:3mm 0;break-inside:avoid;text-align:left}
+.ofi h4{font:800 11pt Poppins;color:#E50505}
+.ofi .os{font:italic 700 9pt Gelasio,serif;margin:1mm 0}
+.ofi p{font:italic 400 8.6pt/1.4 Gelasio,serif}
+.mps{margin:4mm 0;text-align:left}
+.mp{display:grid;grid-template-columns:7mm 1fr;column-gap:3mm;background:#F4F4F4;border-top:.6mm solid #E50505;padding:2.4mm 4mm;margin-bottom:1.6mm;break-inside:avoid}
+.mp i{grid-row:1/3;font:900 15pt Poppins;color:#E50505;font-style:normal}
+.mp b{font:700 8.8pt Poppins}
+.mp span{font:400 7.8pt/1.3 Inter;color:#333}
+.sims{display:flex;gap:2mm;margin:4mm 0;break-inside:avoid;text-align:left}
+.sm{flex:1;border-top:.7mm solid #E50505;background:#F4F4F4;padding:3mm}
+.sm svg{width:11mm;height:7mm;display:block;margin-bottom:1.5mm}
+.sm b{display:block;font:800 7.4pt Inter;letter-spacing:.14em;margin-bottom:1mm}
+.sm span{font:400 7.5pt/1.35 Inter}
+/* ---------- roadmap ---------- */
+.road{margin:5mm 0;break-inside:avoid;font-family:Inter;text-align:left}
+.rr{display:grid;grid-template-columns:22mm repeat(3,1fr);column-gap:1.5mm;align-items:center;padding:2.4mm 0;border-bottom:.25mm solid #E2E2E2}
+.rr.rh b{font:700 6.4pt Inter;letter-spacing:.06em;padding:1.6mm 1mm;border-bottom:.5mm solid #000;text-align:center}
+.rr.rh b.hot{color:#E50505;background:#fdecec}
+.rl{font:700 8pt/1.25 Poppins}
+.rc{text-align:center;font:400 6.8pt/1.3 Inter;padding:0 1mm}
+.rc i{display:block;border-radius:50%;background:#E50505;margin:0 auto 1.6mm}
+.rc i.d0{width:2.2mm;height:2.2mm}.rc i.d1{width:3.2mm;height:3.2mm}.rc i.d2{width:4.4mm;height:4.4mm}
+/* ---------- fecho e expediente ---------- */
+.fecho{page:full;break-before:page;break-after:page;height:209.2mm;background:#000;color:#fff;position:relative}
+.fecho img{display:block;width:148mm;height:98mm;object-fit:cover}
+.fecho .fq{padding:15mm 18mm 0 18mm}
+.fecho .fil{width:22mm;height:1.6mm;background:#E50505;margin-bottom:7mm}
+.fecho q{font:800 19pt/1.22 Poppins;quotes:none;display:block}
+.fecho .fcap{position:absolute;left:18mm;bottom:12mm;font:400 6pt Inter;color:#aaa}
+.tx.c-last p{font-size:8.5pt}
+
+.tx>p.ia{font:400 7pt/1.4 Inter;color:#555;margin-top:5mm;border-top:.3mm solid #E2E2E2;padding-top:2.5mm;text-align:left}
