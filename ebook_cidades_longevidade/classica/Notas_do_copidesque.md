@@ -62,3 +62,10 @@ Formato: A5, 35 páginas, só miolo (sem capa), assinatura "Will", paleta A (azu
 - Capa com logotipo Insper em faixa branca, barra vermelha e o selo "Hub Cidades & Longevidade"; logotipo também no rosto. O arquivo do logo é raster (720 x 216 px); vale pedir o vetorial.
 - Anexo reescrito em 3 páginas com dados da apresentação da Jornada de 01/12/2026: do workshop à Jornada, cinco fases do método e os quatro produtos. As causas-raiz dos produtos são leitura do Hub e estão marcadas "a validar".
 - A apresentação cita o "Prof. Paulo Saldiva"; o texto do livro cita só "Professor Saldiva". Não alterei o texto.
+
+## Atualização v4.1 (revisão de páginas)
+- Removidos todos os ornamentos geométricos (miniaturas nas aberturas e a página geométrica da seção 5). A abertura da seção 5 agora usa a imagem 02 (rua), com a legenda "O Observatório de Saúde Urbana".
+- As páginas "Notas" pontilhadas, usadas só para manter as aberturas em página ímpar, viraram páginas de destaque com uma frase do próprio texto (as aberturas 1 a 7 usam o último destaque da seção anterior ou o da própria seção).
+- Pilares e gráficos da seção 5 ampliados para ocupar melhor a página; imagem da praça reduzida para eliminar uma página com 3 linhas; imagem de letramento digital ampliada.
+- Seção 8: a frase "A longevidade não é um nicho demográfico..." foi destacada como citação, sem alterar o texto.
+- Pontos que ainda ficam com meia página: finais de seção (pp. 26, 27, 35 e 38). Se quiser, preencho com imagens novas.

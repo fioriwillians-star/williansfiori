@@ -10,6 +10,7 @@ FOTOS = {1:(["03_conjuntos_massa.jpg"],"Produção de unidades em massa"),
          3:(["09_urbanismo_social_encosta.jpg"],"A matriz de Medellín"),
          4:(["12_isolamento_janela.jpg"],"O isolamento social"),
          6:(["13_ilha_de_calor.jpg"],"Ilhas de calor"),
+         5:(["02_capa_visual_rua.jpg"],"O Observatório de Saúde Urbana"),
          7:(["16_cohousing.jpg"],"Moradias compartilhadas (co-housing)"),
          8:(["21_laboratorio_vivo.jpg"],"Laboratório Vivo")}
 CAPA="01_capa_aerea_sp.jpg"
@@ -80,17 +81,29 @@ def orn_html(s):
         fs,leg=FOTOS[n]
         h = 90 if len(fs)==2 else 98.7
         imgs="".join(f'<img src="img/{f}" style="height:{h}mm">' for f in fs)
-        mini = "" if len(fs)==2 else f'<div class="mini">{ornamento(n)}</div>'
+        mini = ""
         return f'<section class="orn foto s{n}">{imgs}<div class="cap"><b>{nb(leg)}</b><span>Imagem ilustrativa gerada por IA</span></div>{mini}</section>'
-    return f'<section class="orn s{n}">{ornamento(n)}</section>'
+    return ''
+def destaque(n):
+    def pqs(sec):
+        return [b[1] for b in sec["blocos"] if b[0]=="pq"]
+    i=n-1; q=None
+    if i>=1 and pqs(S[i-1]): q=pqs(S[i-1])[-1]
+    elif pqs(S[i]): q=pqs(S[i])[0]
+    else: q=S[i]["lede"]
+    return f'<section class="dest"><div class="rb"></div><q>{nb(q)}</q><div class="ds">Cidades da Longevidade</div></section>'
+
 def secao(s):
     main, _, sub = s["titulo"].partition(": ")
     sub = sub[:1].upper()+sub[1:] if sub else ""
     corpo=[]; first=True
-    for b in s["blocos"]:
+    blocos=list(s["blocos"])
+    if s["n"]==8:
+        blocos.insert(len(blocos)-1,("pq","A longevidade não é um nicho demográfico; é o futuro inescapável da governança urbana e do mercado."))
+    for b in blocos:
         corpo.append(bloco(b, first and b[0]=="p"))
         if b[0]=="p": first=False
-    nota = '<section class="notas"><div class="lab2">Notas</div>'+'<div class="pt"></div>'*17+'</section>' if s["n"] in FILL else ''
+    nota = destaque(s["n"]) if s["n"] in FILL else ''
     return f'''{nota}
 {orn_html(s)}
 <section class="ab s{s["n"]}"><div class="lab">Seção {s["n"]}</div><div class="n">{s["n"]:02d}</div>
@@ -252,7 +265,23 @@ section{break-after:auto}
 .tx p{margin-bottom:2.6mm;orphans:3;widows:3}
 .tx p.first::first-letter{float:left;font:900 38pt/.82 Poppins;color:#F26B21;padding:1.2mm 2mm 0 0}
 .pq{border-left:1.2mm solid #F26B21;padding:1mm 0 1mm 5mm;margin:4.5mm 0;font:italic 400 14pt/1.3 Gelasio,serif;color:#F26B21;text-align:left;break-inside:avoid}
-.fig.brk{break-inside:avoid}.pl{break-inside:avoid}
+.fig.brk{break-inside:avoid;padding:6mm 6mm}.pl{break-inside:avoid}
+.fig.brk .ft{font-size:11pt;margin-bottom:6mm}
+.fig.brk .pl{padding:4.5mm 0;gap:5mm}
+.fig.brk .pl b{font-size:14pt;width:32mm;padding:3mm}
+.fig.brk .pl span{font-size:10.5pt;line-height:1.45}
+.tx.s3 .ph img{height:42mm}
+.tx.s5 .fig{padding:6mm 6mm}
+.tx.s5 .bar{height:16mm}
+.tx.s5 .tk em{font-size:8pt}
+.tx.s5 .lg{font-size:10pt;margin-bottom:3.2mm}
+.tx.s5 .lg u{width:5mm;height:5mm}
+.tx.s5 .ft{font-size:10pt}
+.tx.s5 .dr{margin-bottom:3.6mm}
+.tx.s5 .dl{font-size:9.5pt;margin-bottom:1mm}
+.tx.s5 .db{height:6.5mm}
+.tx.s5 .db b{font-size:9pt;top:1.2mm}
+.tx.s7 .ph+p+.ph img,.tx.s7 .ph:last-of-type img{height:84mm}
 .fig{background:#EEF2F6;border-top:1.2mm solid #F26B21;padding:3.4mm 4.5mm;margin:4mm 0;break-inside:avoid;text-align:left;font-family:Inter}
 .ft{font:800 8.2pt/1.25 Inter;margin-bottom:3mm}
 .fonte{font:400 6.5pt Inter;color:#5B6B7A;margin-top:3mm}
@@ -270,7 +299,7 @@ section{break-after:auto}
 .tk em{position:absolute;font:700 6.5pt Inter;transform:translateX(-50%);font-style:normal;top:1mm}
 .lg{display:flex;align-items:center;font:400 8.2pt Inter;margin-bottom:1.6mm}
 .lg u{width:3.5mm;height:3.5mm;margin-right:2.5mm;flex:none}
-.lg b{width:17mm;font-weight:800}
+.lg b{width:20mm;font-weight:800}
 .dr{margin-bottom:2.2mm}
 .dl{font:400 8pt Inter;margin-bottom:.6mm}
 .db{position:relative;height:4.4mm;background:transparent}
@@ -299,6 +328,10 @@ section{break-after:auto}
 .rosto .fil{width:22mm;height:1.6mm;background:#F26B21;margin:10mm 0}
 .rosto .au{margin-top:auto;font:800 11pt Inter}
 .rosto .vs{margin-top:2mm;font:400 7pt Inter;color:#5B6B7A}
+.dest{page:orn;break-before:page;height:209.2mm;background:#000;color:#fff;padding:0 18mm;display:flex;flex-direction:column;justify-content:center;position:relative}
+.dest .rb{width:22mm;height:1.6mm;background:#E50505;margin-bottom:9mm}
+.dest q{font:700 20pt/1.22 Poppins;quotes:none;display:block;text-align:left;letter-spacing:-.01em}
+.dest .ds{position:absolute;left:18mm;bottom:14mm;font:700 6.5pt Inter;letter-spacing:.18em;text-transform:uppercase;color:#FFA701}
 .notas{page:front;break-before:page;height:160mm}
 .notas .pt{height:8.5mm;border-bottom:.35mm dotted #9FB8D0}
 .notas .lab2{margin-bottom:4mm}
