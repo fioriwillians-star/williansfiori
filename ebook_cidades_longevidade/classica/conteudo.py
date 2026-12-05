@@ -20,15 +20,18 @@ S.append(dict(n=2, curto="A autópsia urbana", titulo="A autópsia urbana: onde 
  ("p","O conceito de “Urbanismo Forense” não é uma metáfora acadêmica, mas uma realidade extraída do maior serviço de verificação de óbitos do mundo. Realizando entre 40 a 50 autópsias diárias, o Professor Saldiva demonstra que as causas da morte estão escritas nas ruas antes de chegarem aos órgãos. Em São Paulo, o mapeamento de 96 distritos revela que o CEP de um indivíduo é um preditor de saúde mais potente que sua carga genética. A correlação é exata: distritos com menor arborização registram taxas significativamente maiores de mortalidade por doenças respiratórias entre idosos."),
  ("pq","O CEP de um indivíduo é um preditor de saúde mais potente que sua carga genética."),
  ("p","O desenho urbano deve ser encarado como o tratamento preventivo para doenças crônico-degenerativas que fragilizam a população. Para que o território deixe de adoecer e passe a curar, o diagnóstico deve ser estruturado em três pilares estratégicos:"),
+ ("foto","04_calcada_quebrada.jpg","A ausência de calçadas adequadas"),
  ("pilares",[("Casa","O ambiente privado deve ser acessível, adaptável e economicamente sustentável, permitindo que a fragilidade biológica não se transforme em isolamento doméstico."),
   ("Percurso","A viabilidade da caminhabilidade. A ausência de calçadas adequadas, bancos para descanso, banheiros públicos e iluminação transforma o ir e vir em um obstáculo intransponível, impedindo o indivíduo de cuidar de si mesmo."),
   ("Destino","A proximidade funcional. A cidade deve oferecer serviços de saúde, mercados e áreas verdes a distâncias que respeitem a reserva funcional de quem envelhece.")]),
+ ("triptico",[("05_casa_adaptada.jpg","Casa"),("06_percurso_caminhavel.jpg","Percurso"),("07_destino_proximo.jpg","Destino")]),
  ]))
 S.append(dict(n=3, curto="Urbanismo social e segurança", titulo="Urbanismo social e segurança pública: a matriz de integração",
  lede="Não existe urbanismo social sem segurança, nem segurança pública sem o desenho adequado do território.",
  blocos=[
  ("p","A experiência internacional, consolidada pela matriz de Medellín, ensina que não existe urbanismo social sem segurança, nem segurança pública sem o desenho adequado do território. A integração de políticas públicas no território é a única forma de mitigar a violência que confina e silencia as populações mais vulnerabilizadas. O Urbanismo Social não é uma utopia, mas uma “ciência de implementação” que utiliza a iluminação estratégica e a ativação de espaços públicos como ferramentas diretas de redução da criminalidade."),
  ("pq","O Urbanismo Social não é uma utopia, mas uma “ciência de implementação”."),
+ ("foto","10_praca_noite.jpg","A ativação de espaços públicos"),
  ("p","A transição da política de gabinete para a ação territorial exige indicadores claros e a participação ativa das comunidades. Quando o poder público investe na melhor infraestrutura para as áreas mais pobres, ele não apenas reduz a sensação de insegurança, mas constrói a base necessária para enfrentar o maior desafio demográfico do século: o envelhecimento populacional em contextos de alta vulnerabilidade."),
  ]))
 S.append(dict(n=4, curto="O desafio da longevidade", titulo="O desafio da longevidade: uma oportunidade de planejamento",
@@ -53,6 +56,7 @@ S.append(dict(n=6, curto="Emergência climática", titulo="Emergência climátic
  blocos=[
  ("p","O urbanismo climático tornou-se uma urgência de sobrevivência. Eventos extremos afetam desproporcionalmente idosos e crianças, que possuem menor reserva fisiológica para enfrentar ilhas de calor ou desastres naturais. Como visto em catástrofes recentes no Rio Grande do Sul, o sistema de saúde não pode ser uma ilha tecnológica isolada; ele deve ser resiliente ao território."),
  ("pq","O sistema de saúde não pode ser uma ilha tecnológica isolada."),
+ ("foto","14_agente_saude_calor.jpg","Agentes de saúde realizam protocolos de hidratação e proteção térmica"),
  ("p","É imperativo que os serviços de saúde sejam projetados para funcionar “sem água e sem luz” em momentos de crise. Recomenda-se o uso de Inteligência Artificial para alertas georreferenciados em tempo real, permitindo que agentes de saúde realizem protocolos de hidratação e proteção térmica para idosos em áreas de risco durante ondas de calor. A resiliência urbana é, em última análise, a capacidade de proteger a vida em sua fase mais frágil."),
  ]))
 S.append(dict(n=7, curto="Habitação e inclusão digital", titulo="Modelos de habitação e inclusão digital: o futuro do morar",
@@ -60,14 +64,16 @@ S.append(dict(n=7, curto="Habitação e inclusão digital", titulo="Modelos de h
  blocos=[
  ("p","Para superar o isolamento dos idosos “encastelados”, precisamos de novas tipologias habitacionais que substituam o modelo ultrapassado das ILPIs tradicionais por moradias compartilhadas (<i>co-housing</i>) e adaptações domiciliares. O objetivo é combater a <b>“sarcopenia social”</b>, a atrofia dos vínculos comunitários que, tal como a perda de massa muscular, leva à imobilidade e à morte precoce."),
  ("pq","A tecnologia deve ser o “músculo” dessa inclusão."),
+ ("foto","17_idoso_celular.jpg","80,3% dos idosos brasileiros já possuem celular"),
  ("p","Contrariando o mito da exclusão digital total, 80,3% dos idosos brasileiros já possuem celular. O WhatsApp e a teleassistência devem ser utilizados não apenas para agendar consultas, mas para promover propósito e conexão. A ativação de espaços públicos para práticas intergeracionais, como o <i>Walking Football</i> (futebol caminhado) ou centros de letramento digital onde jovens ensinam idosos, transforma escolas em contraturno em pontos de restauração da saúde social."),
+ ("foto","18_letramento_digital.jpg","Centros de letramento digital onde jovens ensinam idosos"),
  ]))
 S.append(dict(n=8, curto="O caminho", titulo="Conclusão: o caminho para a ciência de implementação",
  lede="Problemas complexos exigem a coragem do início prático.",
  blocos=[
  ("p","Não há mais espaço para diagnósticos acadêmicos que não se traduzam em execução. Problemas complexos exigem a coragem do início prático. O caminho para o Brasil passa pela criação de um <b>“Laboratório Vivo”</b> em São Paulo: um piloto focado na validação de indicadores e na estruturação de parcerias público-privadas com resultados mensuráveis."),
  ("p","A longevidade não é um nicho demográfico; é o futuro inescapável da governança urbana e do mercado. Demonstrar que uma cidade pode ser saudável para quem envelhece é a maior força de transformação política disponível."),
- ("pq","Uma cidade que acolhe o idoso é, por definição, uma cidade que funciona para todos."),
+ ("fecho","22_fecho_cidade_acolhe.jpg","Uma cidade que acolhe o idoso é, por definição, uma cidade que funciona para todos."),
  ]))
 ESCALA=[("0 a 39","Território produtor de dependência"),("40 a 54","Vulnerável ao envelhecimento"),("55 a 69","Parcialmente preparado"),("70 a 84","Favorável à longevidade"),("85 a 100","Promotor de longevidade")]
 DIMS=[("Acessibilidade e caminhabilidade",20),("Mobilidade",15),("Proximidade funcional",15),("Habitação para longevidade",15),("Saúde e serviços",15),("Conexão social",15),("Verde, conforto e segurança",10)]

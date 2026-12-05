@@ -42,3 +42,17 @@ Formato: A5, 35 páginas, só miolo (sem capa), assinatura "Will", paleta A (azu
 - As seções 1, 5 e 8 seguem com ilustração geométrica até chegarem as imagens correspondentes (03, 13 e 22 da lista de prompts).
 - Resolução das imagens: 1536 x 1024 px, cerca de 260 dpi na largura da página A5. Suficiente para tela; para gráfica, gerar em tamanho maior.
 - Cores e tipografia estão concentradas no bloco TEMA do build.py, prontas para trocar pela identidade do Insper.
+
+## Atualização v3 (19 imagens)
+- Capa com a imagem aérea de São Paulo (01) e a rolagem do título; a capa conta como página 1.
+- Aberturas com foto: seção 1 (conjuntos habitacionais), 2 (díptico rua arborizada e rua sem árvores), 3 (Medellín), 4 (isolamento), 6 (ilha de calor), 7 (co-housing) e 8 (Laboratório Vivo). A seção 5 mantém ilustração geométrica.
+- Imagens dentro do texto: calçada interrompida (seção 2), praça (3), agente de saúde (6), idoso e celular (7), letramento digital (7).
+- Tríptico Casa, Percurso e Destino (seção 2), página de fecho com a imagem da cidade que acolhe (seção 8) e a frase final do texto.
+- Imagens 02 (capa da versão visual), e as demais não usadas, ficam em img/ para a versão curta e visual.
+- Todas as legendas são trechos literais do texto ou rótulos do próprio conteúdo, com a nota "Imagem ilustrativa gerada por IA". Colofão no anexo informa que as imagens são geradas por IA.
+
+## Pontos de atenção nas imagens
+1. 08b (rua sem árvores): aparece um emblema de marca no carro prata e uma placa; vale regerar sem marca ou desfocar.
+2. Resolução: a maioria tem 1536 x 1024 px; a capa tem 1024 x 1536 px (cerca de 175 dpi em A5). Bom para tela, fraco para gráfica.
+3. A imagem 19 do tríptico foi recortada em faixa horizontal (cerca de 2,1:1); verifique rostos nos cortes.
+4. Páginas de "Notas" pontilhadas entram apenas para manter as aberturas em página ímpar (cerca de oito).

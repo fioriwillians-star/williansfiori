@@ -4,11 +4,14 @@ from conteudo import *
 
 # ===== TEMA (trocar aqui pela identidade do Insper quando chegar o manual) =====
 TEMA = dict(INK="#0B2A4A", ACC="#F26B21", PAPER="#F7F4EE", SOFT="#EEF2F6", MUTE="#5B6B7A", LINE="#C9D3DD", MID="#1B4D7A", PALE="#DCE6F0", SKY="#9FB8D0")
-FOTOS = {2:("07_destino_proximo.jpg","Destino: a proximidade funcional"),
-         3:("10_praca_noite.jpg","A ativação de espaços públicos"),
-         4:("12_isolamento_janela.jpg","O isolamento social"),
-         6:("14_agente_saude_calor.jpg","Agentes de saúde realizam protocolos de hidratação e proteção térmica"),
-         7:("16_cohousing.jpg","Moradias compartilhadas (co-housing)")}
+FOTOS = {1:(["03_conjuntos_massa.jpg"],"Produção de unidades em massa"),
+         2:(["08a_rua_arborizada.jpg","08b_rua_sem_arvores.jpg"],"O CEP é mais importante que o DNA"),
+         3:(["09_urbanismo_social_encosta.jpg"],"A matriz de Medellín"),
+         4:(["12_isolamento_janela.jpg"],"O isolamento social"),
+         6:(["13_ilha_de_calor.jpg"],"Ilhas de calor"),
+         7:(["16_cohousing.jpg"],"Moradias compartilhadas (co-housing)"),
+         8:(["21_laboratorio_vivo.jpg"],"Laboratório Vivo")}
+CAPA="01_capa_aerea_sp.jpg"
 # ==============================================================================
 D = pathlib.Path(__file__).parent
 hy = pyphen.Pyphen(lang='pt_BR')
@@ -41,10 +44,17 @@ def ornamento(n):
     return f'<svg viewBox="0 0 {5*sz} {4*sz}" width="104mm" xmlns="http://www.w3.org/2000/svg">{"".join(cells)}</svg>'
 
 def bloco(b, first):
-    t,v = b
+    t,v = b[0],(b[1:] if b[0] in ('foto','fecho') else b[1])
     if t=="p":
         return f'<p class="{"first" if first else ""}">{T(v)}</p>'
     if t=="pq": return f'<blockquote class="pq">“{T(v)}”</blockquote>'.replace("““","“").replace("””","”") if not v.startswith("“") else f'<blockquote class="pq">{T(v)}</blockquote>'
+    if t=="foto":
+        return f'<figure class="ph"><img src="img/{v[0]}"><figcaption><b>{nb(v[1])}</b><span>Imagem ilustrativa gerada por IA</span></figcaption></figure>'
+    if t=="triptico":
+        tp="".join(f'<div class="tp"><img src="img/{f}"><i>{l}</i></div>' for f,l in v)
+        return f'</section><section class="trip">{tp}<div class="tpc">Imagens ilustrativas geradas por IA</div></section><section class="tx cont s@@N@@">'
+    if t=="fecho":
+        return f'</section><section class="fecho"><img src="img/{v[0]}"><div class="fq"><div class="fil"></div><q>{nb(v[1])}</q></div></section><section class="tx cont s@@N@@">'
     if t=="pilares":
         rows="".join(f'<div class="pl"><b>{a}</b><span>{T(x)}</span></div>' for a,x in v)
         return f'<div class="fig brk"><div class="ft">Os três pilares do diagnóstico</div>{rows}<div class="fonte">Fonte: estrutura do capítulo</div></div>'
@@ -66,8 +76,11 @@ FILL=set()
 def orn_html(s):
     n=s["n"]
     if n in FOTOS:
-        f,leg=FOTOS[n]
-        return f'<section class="orn foto s{n}"><img src="img/{f}"><div class="cap"><b>{nb(leg)}</b><span>Imagem ilustrativa gerada por IA</span></div><div class="mini">{ornamento(n)}</div></section>'
+        fs,leg=FOTOS[n]
+        h = 90 if len(fs)==2 else 98.7
+        imgs="".join(f'<img src="img/{f}" style="height:{h}mm">' for f in fs)
+        mini = "" if len(fs)==2 else f'<div class="mini">{ornamento(n)}</div>'
+        return f'<section class="orn foto s{n}">{imgs}<div class="cap"><b>{nb(leg)}</b><span>Imagem ilustrativa gerada por IA</span></div>{mini}</section>'
     return f'<section class="orn s{n}">{ornamento(n)}</section>'
 def secao(s):
     main, _, sub = s["titulo"].partition(": ")
@@ -81,14 +94,15 @@ def secao(s):
 {orn_html(s)}
 <section class="ab s{s["n"]}"><div class="lab">Seção {s["n"]}</div><div class="n">{s["n"]:02d}</div>
 <h1>{nb(main)}</h1><div class="sub">{nb(sub)}</div><div class="fil"></div><p class="lede">{nb(s["lede"])}</p></section>
-<section class="tx s{s["n"]}">{"".join(corpo)}</section>'''
+<section class="tx s{s["n"]}">{"".join(corpo).replace("@@N@@",str(s["n"]))}</section>'''
 
 def anexo():
     it="".join(f'<div class="it"><div class="d">{d}</div><div class="dot"></div><div class="t"><b>{T(a)}</b>{T(b)}</div></div>' for d,a,b in TIMELINE)
     rm="".join(f'<div><b>{i+1}</b><strong>{a}</strong>{T(b)}</div>' for i,(a,b) in enumerate(ROADMAP))
     return f'''<section class="tx anexo"><div class="lab2">Anexo</div><h2>Linha do tempo e próximos passos</h2>
 <div class="tl">{it}</div><div class="fonte">Fonte: atas das reuniões do CEP Lab e Insper</div>
-<div class="ft2">Roadmap</div><div class="rm">{rm}</div><div class="fonte">Fonte: estrutura do texto</div></section>'''
+<div class="ft2">Roadmap</div><div class="rm">{rm}</div><div class="fonte">Fonte: estrutura do texto</div>
+<div class="colo">As imagens deste material são ilustrações geradas por inteligência artificial e não registram pessoas, lugares ou eventos reais.</div></section>'''
 
 def css(pages):
     pn = "".join(f'@page s{s["n"]}:right{{@top-right{{content:"{s["curto"]}"}}}}\n' for s in S)
@@ -109,8 +123,49 @@ def css(pages):
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Liberation Serif',serif;color:#0B2A4A;font-size:10.3pt;line-height:1.45}
 section{break-after:auto}
+.orn,.ab,.fecho,.trip,.capa{contain:paint}
 .front{page:front;height:160mm;break-after:page;position:relative}
 .orn{page:orn;break-before:page;height:209.2mm;background:#0B2A4A;display:flex;align-items:center;justify-content:center}
+
+.tx.s1,.tx.s2,.tx.s3,.tx.s4,.tx.s5,.tx.s6,.tx.s7,.tx.s8{page:auto}
+.tx.s1{page:s1}
+.tx.s2{page:s2}
+.tx.s3{page:s3}
+.tx.s4{page:s4}
+.tx.s5{page:s5}
+.tx.s6{page:s6}
+.tx.s7{page:s7}
+.tx.s8{page:s8}
+
+.tx.cont{break-before:page}
+.tx{break-after:page}
+.tx:empty{display:none}
+.ph{margin:4.5mm 0;break-inside:avoid;text-align:left}
+.ph img{display:block;width:100%;height:54mm;object-fit:cover;object-position:50% 35%}
+.ph figcaption{margin-top:1.6mm;font:400 6.5pt/1.3 Inter;color:#5B6B7A}
+.ph figcaption b{font:700 8pt/1.3 'Inter Display';color:#0B2A4A;display:block}
+.trip{page:orn;break-before:page;break-after:page;height:209.2mm;display:flex;flex-direction:column;position:relative}
+.trip .tp{position:relative;flex:1;overflow:hidden;background:#0B2A4A}
+.trip .tp+.tp{border-top:.8mm solid #0B2A4A}
+.trip .tp img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.trip .tp:first-child img{object-position:50% 8%}
+.trip .tp i{position:absolute;left:8mm;bottom:5mm;font:800 15pt 'Inter Display';font-style:normal;color:#F7F4EE;text-shadow:0 0 6px rgba(0,0,0,.55);letter-spacing:-.01em}
+.trip .tpc{position:absolute;right:6mm;bottom:3mm;font:400 5.5pt Inter;color:#F7F4EE;text-shadow:0 0 4px rgba(0,0,0,.7)}
+.fecho{page:orn;break-before:page;break-after:page;height:209.2mm;background:#0B2A4A;color:#F7F4EE}
+.fecho img{display:block;width:148mm;height:83.3mm;object-fit:cover}
+.fecho .fq{padding:16mm 18mm 0 22mm}
+.fecho .fil{width:22mm;height:1.6mm;background:#F26B21;margin-bottom:8mm}
+.fecho q{font:800 19pt/1.2 'Inter Display';quotes:"“" "”";display:block}
+.capa{page:orn;break-after:page;height:209.2mm;position:relative;background:#0B2A4A;overflow:hidden}
+.capa img{position:absolute;inset:0;width:148mm;height:209.2mm;object-fit:cover}
+.capa:before{content:'';position:absolute;inset:0 0 40% 0;background:linear-gradient(#0B2A4Add,#0B2A4A00);z-index:1}
+.capa .ct{position:absolute;z-index:2;left:16mm;right:14mm;top:20mm;color:#F7F4EE}
+.capa .ck{font:700 7pt Inter;letter-spacing:.22em;text-transform:uppercase;color:#F26B21}
+.capa h1{font:900 34pt/1 'Inter Display';text-transform:uppercase;margin-top:5mm;letter-spacing:-.02em}
+.capa .cs{font:600 10.5pt/1.3 Inter;margin-top:4mm;max-width:90mm;color:#DCE6F0}
+.capa .ca{position:absolute;z-index:2;left:16mm;bottom:12mm;font:800 11pt Inter;color:#F7F4EE;text-shadow:0 0 6px rgba(0,0,0,.6)}
+.colo{font:400 6.8pt/1.4 Inter;color:#5B6B7A;margin-top:6mm;text-align:left;border-top:.3mm solid #C9D3DD;padding-top:2.5mm}
+.orn.foto img{object-fit:cover}
 .orn.foto{display:block;position:relative}
 .orn.foto img{display:block;width:148mm;height:98.7mm;object-fit:cover}
 .orn.foto .cap{padding:6mm 14mm 0 22mm;color:#F7F4EE;font:400 7pt Inter}
@@ -197,7 +252,8 @@ def TEMAIZE(c):
 def html(pg):
     sum_rows="".join(f'<div class="row"><b>{s["n"]:02d}</b><span>{nb(s["titulo"])}</span><i>{pg.get(str(s["n"]),"")}</i></div>' for s in S)
     sum_rows+=f'<div class="row"><b>+</b><span>Anexo: linha do tempo e próximos passos</span><i>{pg.get("anexo","")}</i></div>'
-    front=f'''<section class="rosto"><div class="k">Insper Longevidade | CEP Lab</div><h1>{TITULO}</h1><div class="fil"></div><div class="st">{SUBTITULO}</div><div class="au">Will</div><div class="vs">Versão clássica | primeira versão para revisão</div></section>
+    front=f'''<section class="capa"><img src="img/{CAPA}"><div class="ct"><div class="ck">Insper Longevidade | CEP Lab</div><h1>{TITULO}</h1><div class="cs">{SUBTITULO}</div></div><div class="ca">Will</div></section>
+<section class="rosto"><div class="k">Insper Longevidade | CEP Lab</div><h1>{TITULO}</h1><div class="fil"></div><div class="st">{SUBTITULO}</div><div class="au">Will</div><div class="vs">Versão clássica | primeira versão para revisão</div></section>
 <section class="sum"><h2>Sumário</h2>{sum_rows}</section>
 <section class="epi"><div class="fil"></div><q>{EPIGRAFE}</q></section>'''
     return f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>{css(pg)}</style><body>{front}{"".join(secao(s) for s in S)}{anexo()}</body></html>'
@@ -221,5 +277,5 @@ for _ in range(16):
         FILL.add(int(bad[0])); continue
     if new==pg: break
     pg=new
-render(pg,"Cidades_da_Longevidade_classica_v2")
+render(pg,"Cidades_da_Longevidade_classica_v3")
 print(pg,n)
