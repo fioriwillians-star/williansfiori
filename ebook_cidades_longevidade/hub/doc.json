@@ -1,0 +1,5219 @@
+{
+ "credits": [
+  {
+   "label": "Instituição responsável",
+   "items": [
+    {
+     "b": "",
+     "s": "Insper – Instituto de Pesquisa"
+    },
+    {
+     "b": "",
+     "s": "Presidente: Guilherme Martins"
+    }
+   ]
+  },
+  {
+   "label": "Coordenação",
+   "items": [
+    {
+     "b": "Tomas Alvim",
+     "s": "Coordenação-Geral · Centro de Estudos das Cidades – Insper"
+    },
+    {
+     "b": "Paulo Saldiva",
+     "s": "Coordenação · Núcleo de Saúde Urbana – Insper"
+    }
+   ]
+  },
+  {
+   "label": "Organização",
+   "items": [
+    {
+     "b": "Paula Gobi",
+     "s": "Núcleo de Saúde Urbana – Insper"
+    },
+    {
+     "b": "Ana Manzoli",
+     "s": "Núcleo de Saúde Urbana – Insper"
+    }
+   ]
+  },
+  {
+   "label": "Inteligência de dados",
+   "items": [
+    {
+     "b": "José Macedo",
+     "s": "Professor (UFC) e coordenador de dados – Insper"
+    },
+    {
+     "b": "Vanessa Pitangui",
+     "s": "Análise de dados · Insper"
+    }
+   ]
+  },
+  {
+   "label": "Redação e edição",
+   "items": [
+    {
+     "b": "Barbara Monfrinato",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "label": "Arte, diagramação e revisão",
+   "items": [
+    {
+     "b": "",
+     "s": "Comunicação Institucional"
+    }
+   ]
+  }
+ ],
+ "participants": [
+  {
+   "n": "Adilson Bretherick",
+   "r": "Diretor financeiro · Hospital das Clínicas (HCFMUSP)",
+   "mk": false
+  },
+  {
+   "n": "Alessandra Kakihara",
+   "r": "Especialista em sustentabilidade e ESG · Instituto Ânima",
+   "mk": false
+  },
+  {
+   "n": "Alexandre Lafer Frankel",
+   "r": "Fundador · Vitacon e Housi",
+   "mk": false
+  },
+  {
+   "n": "Amaro Duarte",
+   "r": "Docente · Faculdade de Medicina da USP (HCFMUSP)",
+   "mk": false
+  },
+  {
+   "n": "Ana Leticia Mafra Salla",
+   "r": "Coordenadora adjunta · Iniciativa Mulheres e Territórios – Insper",
+   "mk": false
+  },
+  {
+   "n": "Ana Paula Maeda de Freitas",
+   "r": "Gerente assistencial · Centro de Referência do Idoso (CRI) Zona Norte",
+   "mk": false
+  },
+  {
+   "n": "Andreia Rabetim",
+   "r": "Gerente geral de Articulações e Parcerias Intersetoriais · Vale",
+   "mk": false
+  },
+  {
+   "n": "Beatriz Vanzolini",
+   "r": "Pesquisadora · Centro de Estudos das Cidades – Insper",
+   "mk": false
+  },
+  {
+   "n": "Bianca Manzon Lupo",
+   "r": "Pesquisadora · FAU USP",
+   "mk": false
+  },
+  {
+   "n": "Bruna Guimarães",
+   "r": "Especialista em adaptação climática · Instituto Clima e Sociedade (ICS)",
+   "mk": false
+  },
+  {
+   "n": "Caio Aldrighi Asseff",
+   "r": "Médico · Clínico geral",
+   "mk": true
+  },
+  {
+   "n": "Caio Sergio Calfat Jacob",
+   "r": "Engenheiro · Seconci-SP",
+   "mk": false
+  },
+  {
+   "n": "Camila Maleronka",
+   "r": "Urbanista · Banco Interamericano de Desenvolvimento (BID)",
+   "mk": false
+  },
+  {
+   "n": "Chao Lung Wen",
+   "r": "Docente · FMUSP · Projeto Jovem Doutor e Estação Telessaúde (Santos)",
+   "mk": false
+  },
+  {
+   "n": "Christian Costa Kieling",
+   "r": "Psiquiatra e pesquisador · Hospital Moinhos de Vento",
+   "mk": false
+  },
+  {
+   "n": "Cida Valença",
+   "r": "Gestora · Instituto Mara Gabrilli",
+   "mk": false
+  },
+  {
+   "n": "Cinthya Cirqueira",
+   "r": "Diretora técnica · Instituto Adolfo Lutz",
+   "mk": false
+  },
+  {
+   "n": "Daniela Araujo do Nascimento",
+   "r": "Gerente · Sociedade Brasileira Caminho de Damasco (SBCD)",
+   "mk": false
+  },
+  {
+   "n": "Daniele Ribeiro da Silva",
+   "r": "Diretora técnica · Secretaria de Desenvolvimento Social do Estado (SP)",
+   "mk": false
+  },
+  {
+   "n": "Denise Eloi",
+   "r": "Diretora executiva · Instituto Coalizão Saúde",
+   "mk": false
+  },
+  {
+   "n": "Edgar Andrés Delgadillo Luján",
+   "r": "Médico executivo · PROAHSA/HCFMUSP",
+   "mk": false
+  },
+  {
+   "n": "Eduardo Canteiro Cruz",
+   "r": "Médico geriatra · Associação Paulista para o Desenvolvimento da Medicina (SPDM)",
+   "mk": false
+  },
+  {
+   "n": "Eduardo Ferreira",
+   "r": "Diretor executivo · Plataforma LongeViver",
+   "mk": false
+  },
+  {
+   "n": "Eliana Silva",
+   "r": "Coordenação de Engajamento · Centro de Estudos das Cidades – Insper",
+   "mk": true
+  },
+  {
+   "n": "Érica Peçanha",
+   "r": "Docente · Urbanismo Social – Insper",
+   "mk": true
+  },
+  {
+   "n": "Fernanda Silva Boschiero",
+   "r": "Assistente de pesquisa · Centro de Estudos das Cidades – Insper",
+   "mk": false
+  },
+  {
+   "n": "Fernando Fontes Iunes",
+   "r": "Conselho · Arq.Futuro / Laboratório das Cidades – Insper",
+   "mk": false
+  },
+  {
+   "n": "Francisco Alberto Crasto Lima de Holanda",
+   "r": "Farmacêutico · Universidade Federal de Pernambuco",
+   "mk": true
+  },
+  {
+   "n": "Gabriel Baroni",
+   "r": "Assistente de Relações Institucionais e Governamentais · SindHospß",
+   "mk": false
+  },
+  {
+   "n": "Gabriela Mandu dos Santos",
+   "r": "Analista de investimento social · Umane",
+   "mk": false
+  },
+  {
+   "n": "Gabriela Vasconcelos",
+   "r": "Supervisora · Centro de Estudos das Cidades — Insper",
+   "mk": false
+  },
+  {
+   "n": "Gerrit Glass",
+   "r": "CEO · OpenHealth Technologies",
+   "mk": false
+  },
+  {
+   "n": "Gilberto Natalini",
+   "r": "Médico e ambientalista · Associação Paulista de Medicina (APM)",
+   "mk": false
+  },
+  {
+   "n": "Gilson Shinzato",
+   "r": "Médico fisiatra · Prime Shockwave",
+   "mk": false
+  },
+  {
+   "n": "Gonzalo Vecina Neto",
+   "r": "Docente · Faculdade de Saúde Pública da USP",
+   "mk": false
+  },
+  {
+   "n": "Heloísa Escudeiro",
+   "r": "Coordenadora adjunta · Núcleo Arquitetura e Cidade – Insper",
+   "mk": true
+  },
+  {
+   "n": "Ian Ruvin Elman",
+   "r": "Gestor comercial · Clicknurse",
+   "mk": false
+  },
+  {
+   "n": "Ilca Leanza",
+   "r": "Diretora musical · MU.DE",
+   "mk": false
+  },
+  {
+   "n": "Isabel Seixas de Figueiredo",
+   "r": "Diretora · Sistema Único de Segurança Pública",
+   "mk": false
+  },
+  {
+   "n": "Isabela Brandão Furtado",
+   "r": "Docente e coordenadora · Núcleo de Saúde e Políticas Públicas – Insper",
+   "mk": false
+  },
+  {
+   "n": "Jakeline Freitas",
+   "r": "Estrategista em Saúde · Instituto Brasileiro de ESG",
+   "mk": false
+  },
+  {
+   "n": "José Antônio Maluf de Carvalho",
+   "r": "Diretor técnico-científico · FeSaúde/Sindhosp",
+   "mk": false
+  },
+  {
+   "n": "José Elcio Batista",
+   "r": "Coordenador · Programa Cidade +2°C – Insper",
+   "mk": false
+  },
+  {
+   "n": "José Police Neto",
+   "r": "Gestor público · Secretaria de Desenvolvimento Urbano e Habitação (SP)",
+   "mk": false
+  },
+  {
+   "n": "Joseph Nigri",
+   "r": "Vice-Chairman · Tecnisa",
+   "mk": false
+  },
+  {
+   "n": "Juliana Felicidade Armede",
+   "r": "Secretária executiva · Secretaria de Desenvolvimento Social do Estado (SP)",
+   "mk": false
+  },
+  {
+   "n": "Juliane Maria de Souza",
+   "r": "Dados pendentes",
+   "mk": true
+  },
+  {
+   "n": "João Fernando Pedreira Ferreira",
+   "r": "Consultor · Plataforma LongeViver",
+   "mk": false
+  },
+  {
+   "n": "Kátia Edmundo",
+   "r": "Docente e diretora executiva · Centro de Promoção da Saúde (Cedaps)",
+   "mk": false
+  },
+  {
+   "n": "Kátia Galvane",
+   "r": "Vice-presidente de Saúde · Instituto Smart City Business",
+   "mk": false
+  },
+  {
+   "n": "Kátia Mello",
+   "r": "Diretora geral · Arq.Futuro Projetos",
+   "mk": true
+  },
+  {
+   "n": "Laryssa Kruger",
+   "r": "Coordenadora adjunta · Núcleo de Urbanismo Social – Insper",
+   "mk": true
+  },
+  {
+   "n": "Leopoldo de Albuquerque",
+   "r": "Presidente global · Instituto Smart City Business America",
+   "mk": false
+  },
+  {
+   "n": "Lidia Rebouças",
+   "r": "Antropóloga · Banco Interamericano de Desenvolvimento (BID)",
+   "mk": false
+  },
+  {
+   "n": "Lisandre de Assis Dauber",
+   "r": "Gerente de Responsabilidade Social · Instituto Aegea",
+   "mk": false
+  },
+  {
+   "n": "Livia Zandonadi",
+   "r": "Executiva de sustentabilidade · consultoria ESG",
+   "mk": false
+  },
+  {
+   "n": "Lucas Caffarena Becker",
+   "r": "Coordenador de Programas Estaduais · Secretaria de Desenvolvimento Social do Estado (SP)",
+   "mk": false
+  },
+  {
+   "n": "Luciana Feldman",
+   "r": "Secretaria executiva de Mudanças Climáticas (PMSP)",
+   "mk": false
+  },
+  {
+   "n": "Luciano Zuffo",
+   "r": "Sócio-fundador · Grupo São Pietro (RS)",
+   "mk": false
+  },
+  {
+   "n": "Lucila Lorenzini",
+   "r": "Coordenadora de Políticas Públicas Gerontológicas · Prefeitura de São Caetano do Sul",
+   "mk": false
+  },
+  {
+   "n": "Luis Augusto de Faria Cardoso",
+   "r": "Médico · ex-secretário de Saúde de Poços de Caldas e Pouso Alegre",
+   "mk": false
+  },
+  {
+   "n": "Luiza Cruz",
+   "r": "Diretora de Mercado · ABQV",
+   "mk": false
+  },
+  {
+   "n": "Magali Vicente Proença",
+   "r": "Coordenadora · Secretaria de Estado da Saúde (CSS-SP)",
+   "mk": false
+  },
+  {
+   "n": "Maíra Sugawara",
+   "r": "Gerente de Projetos Especiais · Instituto Aegea",
+   "mk": false
+  },
+  {
+   "n": "Maiumi Fukujima",
+   "r": "Diretora técnica · AME Idoso Sudeste (SPDM)",
+   "mk": false
+  },
+  {
+   "n": "Manoel Carlos Sampaio de Almeida Ribeiro",
+   "r": "Docente · Núcleo de Inteligência e Vigilância em Saúde (SES-SP)",
+   "mk": false
+  },
+  {
+   "n": "Marcelo Itiro Takano",
+   "r": "Coordenador · Programa Avança Saúde – Prefeitura de São Paulo",
+   "mk": false
+  },
+  {
+   "n": "Marina de Castro Rodrigues",
+   "r": "Gerente de Relacionamento Institucional · Instituto Aegea",
+   "mk": false
+  },
+  {
+   "n": "Matheus Bresser",
+   "r": "Pesquisador · Faculdade de Medicina da USP (HCFMUSP)",
+   "mk": false
+  },
+  {
+   "n": "Maurício Bouskela",
+   "r": "Coordenador · Núcleo de Cidades Inteligentes e Big Data – Insper",
+   "mk": false
+  },
+  {
+   "n": "Nacime Mansur",
+   "r": "Superintendente · Associação Paulista para o Desenvolvimento da Medicina (SPDM)",
+   "mk": false
+  },
+  {
+   "n": "Naira Hossepian Salles de Lima Hojaij",
+   "r": "Médica geriatra e coordeadora · Hospital Sírio-Libanês",
+   "mk": false
+  },
+  {
+   "n": "Natalie Lagnado",
+   "r": "Núcleo de Arquitetura e Cidades · Centro de Estudos das Cidades – Insper",
+   "mk": false
+  },
+  {
+   "n": "Olivia Ferreira",
+   "r": "Coordenadora · Sociedade Brasileira de Informática e Saúde (SBIS)",
+   "mk": false
+  },
+  {
+   "n": "Patricia Dichtchekenian",
+   "r": "Assessora internacional · Gabinete da senadora Mara Gabrilli",
+   "mk": false
+  },
+  {
+   "n": "Paula Fuscaldo Calderon",
+   "r": "Médica executiva · Sociedade Brasileira de Informática em Saúde (SBIS)",
+   "mk": false
+  },
+  {
+   "n": "Paulo Amaral",
+   "r": "Docente · Engenharia e Ciência da Computação – Insper",
+   "mk": true
+  },
+  {
+   "n": "Paulo Carrara",
+   "r": "Médico sanitarista · Santa Casa de São Paulo",
+   "mk": false
+  },
+  {
+   "n": "Rebecca Dantas Carneiro",
+   "r": "Coordenadora adjunta · Núcleo de Habitação, Real Estate e Regulação – Insper",
+   "mk": false
+  },
+  {
+   "n": "Renato Nalini",
+   "r": "Secretário de Mudanças Climáticas da cidade de São Paulo",
+   "mk": false
+  },
+  {
+   "n": "Renato Souza Cintra",
+   "r": "Diretor técnico · Secretaria Estadual de Desenvolvimento Social (SP)",
+   "mk": false
+  },
+  {
+   "n": "Ricardo Brisolla Balestreri",
+   "r": "Coordenador · Núcleo de Urbanismo Social e Segurança Pública – Insper",
+   "mk": false
+  },
+  {
+   "n": "Roberto Iunes",
+   "r": "Economista sênior · Banco Mundial",
+   "mk": false
+  },
+  {
+   "n": "Roberto Kishinami",
+   "r": "Diretor executivo · Instituto Clima e Sociedade (ICS)",
+   "mk": false
+  },
+  {
+   "n": "Rodger Campos",
+   "r": "Pesquisador · Núcleo de Habitação, Real Estate e Regulação – Insper",
+   "mk": true
+  },
+  {
+   "n": "Rogerio Sugai",
+   "r": "Executivo de Setor Público · Gartner",
+   "mk": false
+  },
+  {
+   "n": "Rosalina Partezani",
+   "r": "Docente · Escola de Enfermagem de Ribeirão Preto (USP)",
+   "mk": false
+  },
+  {
+   "n": "Rosiney Bigattão",
+   "r": "Editora · Instituto Aegea",
+   "mk": false
+  },
+  {
+   "n": "Rubens Costa de Almeida",
+   "r": "Desenvolvedor associado · Plataforma LongeViver",
+   "mk": false
+  },
+  {
+   "n": "Samanta Marçal",
+   "r": "Gerente de comunicação · Vitacon e Housi",
+   "mk": false
+  },
+  {
+   "n": "Sérgio Avelleda",
+   "r": "Coordenador de Mobilidade Urbana · Centro de Estudos das Cidades – Insper",
+   "mk": true
+  },
+  {
+   "n": "Suzana Nogueira",
+   "r": "Coordenadora adjunta · Observatório Nacional de Mobilidade Sustentável (ONMS) – Insper",
+   "mk": false
+  },
+  {
+   "n": "Tacyra Valois",
+   "r": "Vice-presidente · Associação Brasileira de Relações Institucionais e Governamentais (ABRIG)",
+   "mk": false
+  },
+  {
+   "n": "Thiago Constancio",
+   "r": "Presidente · Colégio Brasileiro de Executivos em Saúde (CBEXS-RJ) Instituto Todos Pela Saúde (ITpS)",
+   "mk": false
+  },
+  {
+   "n": "Tiago Andrade",
+   "r": "Dados pendentes",
+   "mk": true
+  },
+  {
+   "n": "Vanderson de Souza Sampaio",
+   "r": "Diretor de Operações · Instituto Todos Pela Saúde (ITpS)",
+   "mk": false
+  },
+  {
+   "n": "Vivian Satiro",
+   "r": "Gerente executiva · Centro de Gestão e Políticas Públicas",
+   "mk": false
+  },
+  {
+   "n": "Vladimir Iszlaji",
+   "r": "Vice-presidente de Inteligência Setorial · Associação Brasileira de Incorporadoras Imobiliárias (ABRAINC)",
+   "mk": false
+  },
+  {
+   "n": "Wallace Sales Gaspar",
+   "r": "Coordenador médico · Instituto de Responsabilidade Social Sírio-Libanês",
+   "mk": false
+  },
+  {
+   "n": "Willians Valter Fiori da Cruz",
+   "r": "Gerontólogo e docente · Hospital Albert Einstein",
+   "mk": false
+  }
+ ],
+ "sections": [
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "Introdução"
+  },
+  {
+   "t": "h2",
+   "text": "O desafio da longevidade é também urbano"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O Brasil vive uma das transições demográficas mais aceleradas do mundo: "
+    },
+    {
+     "t": "a população acima de 65 anos cresceu 57,4% entre 2010 e 2022",
+     "b": true
+    },
+    {
+     "t": ", segundo dados do IBGE. A partir de 2042, estima-se que o país passe a ter mais mortes do que nascimentos."
+    }
+   ]
+  },
+  {
+   "t": "chart"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Estamos vivendo mais. E os anos adicionais de vida serão vividos em casas, bairros e ruas; nos deslocamentos cotidianos, no acesso aos serviços e nas oportunidades de convivência. A longevidade, portanto, não depende apenas das condições individuais de saúde, mas também de "
+    },
+    {
+     "t": "como organizamos a vida nas cidades",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O envelhecimento populacional altera a demanda por saúde, habitação, transporte, espaços públicos, cuidados e serviços digitais. A questão não é somente responder a um número maior de pessoas idosas, mas reconhecer a diversidade de condições sociais, funcionais e territoriais que atravessa o envelhecimento."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Como preparar nossas cidades para uma sociedade que vive cada vez mais?",
+     "b": true
+    },
+    {
+     "t": " Essa pergunta mobilizou especialistas de diferentes áreas do conhecimento e representantes dos setores público, privado, acadêmico e da sociedade civil em um processo de construção coletiva promovido pelo Hub Cidades & Longevidade, do Insper."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ao longo dos encontros, diferentes experiências, conhecimentos e perspectivas se encontraram para discutir os desafios do envelhecimento nas cidades e construir possibilidades de transformação. O resultado desse trabalho não foi apenas a identificação de problemas, mas a formulação de propostas que conectam conhecimento científico, experiências territoriais e possibilidades concretas de intervenção."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Esta publicação compartilha esse percurso coletivo, apresentando os debates, as contribuições dos participantes e as propostas que deram origem a "
+    },
+    {
+     "t": "quatro frentes de pesquisa aplicada",
+     "b": true
+    },
+    {
+     "t": ": (a) "
+    },
+    {
+     "t": "Observatório de Saúde Urbana e Mudanças Climáticas",
+     "b": true
+    },
+    {
+     "t": ", (b) "
+    },
+    {
+     "t": "Agenda Cultural e de Formação, (c) Serviços e Moradias e (d) Framework de Acessibilidade Digital.",
+     "b": true
+    },
+    {
+     "t": " Essas frentes representam uma agenda de trabalho em desenvolvimento. Sua concretização exige aprofundamento metodológico, articulação entre instituições, parcerias e financiamento."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Mais do que apresentar os resultados de um processo, este e-book é um convite à continuidade da construção coletiva.",
+     "b": true
+    },
+    {
+     "t": " Um convite para transformar conhecimento em pesquisa aplicada, propostas em experiências concretas e experiências em aprendizados capazes de contribuir para cidades mais acessíveis, inclusivas e preparadas para a longevidade."
+    }
+   ]
+  },
+  {
+   "t": "perg",
+   "label": "A PERGUNTA QUE MOVE O HUB",
+   "r": [
+    {
+     "t": "Como preparar as cidades para sustentar a autonomia, a saúde e a participação de quem envelhece, sem transformar diferenças de renda, território e funcionalidade em novas formas de exclusão?"
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "O Hub Cidades & Longevidade"
+  },
+  {
+   "t": "h2",
+   "text": "Diferentes saberes diante de um desafio comum"
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Criança a gente já foi; idoso a gente vai ser."
+    }
+   ],
+   "at": "Paula Gobi",
+   "fim": false
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O Hub Cidades & Longevidade nasceu de uma questão central: como preparar as cidades para uma sociedade que vive cada vez mais? Partimos do reconhecimento de que envelhecer com saúde, autonomia e participação social não depende apenas de condições individuais ou do acesso aos serviços de saúde, mas também da forma como as cidades são organizadas. Moradia, mobilidade, espaços públicos, oportunidades de convivência, acesso a serviços e condições ambientais influenciam as possibilidades de envelhecimento e se distribuem de maneira desigual entre os territórios."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Diante de um desafio dessa complexidade, o Hub foi concebido como um espaço de articulação entre diferentes áreas do conhecimento, instituições e setores da sociedade. A proposta foi reunir evidências científicas, experiências de gestão pública e privada, conhecimentos sobre os territórios e perspectivas de quem atua diretamente na implementação de políticas, serviços e iniciativas urbanas. Essa diversidade permitiu ampliar a compreensão dos problemas, confrontar diferentes pontos de vista e identificar possibilidades de atuação que dificilmente emergiriam de uma discussão restrita a um único campo de conhecimento."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para organizar esse processo de construção coletiva, o trabalho foi estruturado em quatro eixos temáticos, desenvolvidos por meio de oficinas que reuniram representantes do poder público, da academia, da iniciativa privada e de organizações da sociedade civil. Os encontros foram dedicados à identificação e ao aprofundamento de problemas, à discussão de alternativas e à elaboração de propostas. O percurso culminou, nos dias 15 e 16 de setembro de 2026, em uma imersão no Centro de Referência do Idoso da Zona Norte (CRI Norte) e em um workshop presencial no Insper, quando as propostas foram compartilhadas, debatidas e consolidadas em uma agenda transversal de pesquisa aplicada."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Tratar "
+    },
+    {
+     "t": "a cidade como determinante de saúde",
+     "b": true
+    },
+    {
+     "t": " – e não apenas como cenário onde a doença se manifesta – foi o ponto de partida para os quatro eixos de trabalho desenvolvidos no Hub:"
+    }
+   ]
+  },
+  {
+   "t": "cards",
+   "title": "Saúde e conexão social atravessam todos os eixos.",
+   "items": [],
+   "foot": ""
+  },
+  {
+   "t": "h2",
+   "text": "Como o Hub foi construído"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O trabalho que sustentou esse processo teve início em julho de 2026 sob a coordenação de "
+    },
+    {
+     "t": "Paula Gobi",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Ana Manzoli",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", que se reuniram com frequência para desenhar o método, mapear e convidar parceiros, preparar cada encontro e consolidar os resultados. Em paralelo, o time de dados, com "
+    },
+    {
+     "t": "José Macedo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Vanessa Pitangui",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", transformou as primeiras perguntas dos grupos em números e, depois, em um roteiro para o Observatório."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Todas as reuniões de trabalho foram gravadas e transcritas justamente para que "
+    },
+    {
+     "t": "a discussão metodológica fizesse parte desta publicação",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Paula Gobi",
+   "role": "Núcleo de Saúde Urbana · Centro de Estudos das Cidades – Insper"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A ideia do Hub Cidades & Longevidade começou a ganhar forma a partir de conversas que tive com o Banco Mundial sobre o envelhecimento da população e seus impactos sobre as cidades. Essas conversas trouxeram uma questão que passou a orientar nosso trabalho: como preparar as cidades para uma sociedade que vive cada vez mais, considerando que as condições para envelhecer com saúde, autonomia e participação social são profundamente diferentes entre os territórios?"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Desde o início, entendemos que essa não era uma discussão que poderia ficar restrita à saúde ou a uma única área do conhecimento. Era necessário reunir pessoas que conhecessem os problemas por diferentes perspectivas: pesquisadores, gestores públicos, representantes da iniciativa privada, organizações da sociedade civil e profissionais com experiência na implementação de políticas e serviços. Queríamos aproximar conhecimento científico, experiência prática e capacidade de realização."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Com esse propósito, organizamos o trabalho em quatro eixos temáticos e convidamos profissionais com trajetórias e experiências diversas para participar das oficinas, junto com pesquisadores e integrantes das equipes do Centro de Estudos das Cidades do Insper. A ideia não era reunir especialistas para apresentar soluções prontas, mas criar condições para que diferentes conhecimentos se encontrassem e, a partir desse diálogo, novas propostas fossem construídas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Optamos por um formato de encontros de aproximadamente uma hora, com um facilitador dedicado a cada grupo. Essa escolha foi importante porque queríamos garantir espaço para a participação de todos e, ao mesmo tempo, manter as discussões orientadas para a construção de propostas. Mas uma parte fundamental do trabalho acontecia entre as oficinas. Nossa equipe organizava as contribuições, identificava convergências e divergências, consolidava as discussões e preparava novas perguntas. Sempre que possível, devolvíamos esse material aos participantes no mesmo dia, para que o encontro seguinte não começasse do zero, mas avançasse a partir do que havia sido construído coletivamente."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A metodologia também foi sendo construída e aprimorada durante o processo. Nas primeiras oficinas, percebemos que as discussões traziam questões muito relevantes, mas as propostas ainda estavam formuladas em um nível bastante conceitual. Havia percepções, experiências e hipóteses importantes, mas precisávamos avançar na compreensão de como aqueles problemas se manifestavam concretamente nos territórios e de que maneira poderiam ser investigados e enfrentados."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Foi nesse momento que começamos a trazer, de forma mais sistemática, a questão dos dados e indicadores para todos os grupos. Passamos a provocar os participantes com perguntas como: onde esse problema acontece? Como sabemos que ele existe? Que dados permitem dimensioná-lo? Quem é mais afetado? Quais são os custos envolvidos? Quem poderia atuar sobre ele? E como saberíamos se uma intervenção produziu resultados?"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Essa mudança foi importante porque nos ajudou a aproximar as discussões de uma agenda de pesquisa aplicada. Também percebemos que o Observatório de Saúde Urbana e Mudanças Climáticas poderia se constituir a partir das necessidades identificadas nos diferentes eixos, integrando dados sobre saúde, clima, condições urbanas e características dos territórios. Em vez de pensar o Observatório como uma iniciativa isolada, começamos a enxergá-lo como uma possibilidade de produzir informações que apoiassem o desenvolvimento das demais propostas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Um exemplo interessante desse amadurecimento aconteceu nas discussões sobre moradia e modelos de cuidado. Ao longo das oficinas, ficou cada vez mais evidente que não fazia sentido pensar em uma única solução habitacional para a população idosa. Estamos falando de pessoas que podem ter entre 60 e 100 anos, ou mais, com condições de saúde, graus de autonomia, necessidades de cuidado, vínculos sociais e possibilidades econômicas muito diferentes."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Começamos, então, a discutir como seria possível organizar alternativas de moradia, convivência e cuidado considerando essas diferenças. Surgiram ideias de espaços para permanência durante o dia, moradias com diferentes níveis de suporte, modelos que favorecessem a convivência entre gerações e soluções que pudessem atender tanto à classe média quanto às populações de menor renda. Nesse último caso, a discussão sobre políticas públicas, financiamento e subsídios tornou-se especialmente relevante."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A partir dessas conversas, surgiu a proposta de desenvolver um framework de diagnóstico e desenho de soluções de moradia e cuidado. A ideia é construir uma ferramenta que ajude a analisar, de maneira sistemática, as necessidades de diferentes públicos e as condições para implementar cada alternativa: onde localizar os serviços e moradias, para quem seriam destinados, que infraestrutura exigiriam, quais serviços deveriam oferecer, como seriam geridos e de que maneira poderiam ser financiados."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Esse exemplo ajuda a mostrar o que buscamos construir com o Hub: não partimos de quatro projetos prontos que precisavam apenas ser validados. Partimos de problemas e perguntas, reunimos pessoas com conhecimentos e experiências diferentes e criamos um processo para que as propostas fossem ganhando consistência ao longo dos encontros."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O resultado foi mais do que um conjunto de ideias. Conseguimos avançar na construção de uma agenda de pesquisa aplicada, com questões mais bem delimitadas, possibilidades de intervenção e caminhos para aprofundamento. As propostas ainda precisam ser desenvolvidas, testadas e viabilizadas, mas o processo permitiu construir uma base coletiva para essa próxima etapa."
+    }
+   ]
+  },
+  {
+   "t": "flux",
+   "title": "Três instrumentos usados nas oficinas",
+   "steps": [
+    "Levantamento de problemas",
+    "Levantamento de soluções",
+    "Desenho da implementação"
+   ]
+  },
+  {
+   "t": "chk",
+   "kind": "checks",
+   "title": "As perguntas que passaram a orientar cada grupo",
+   "items": [
+    [
+     {
+      "t": "Onde essas pessoas vivem e onde deveriam poder viver?"
+     }
+    ],
+    [
+     {
+      "t": "Que serviços precisam estar disponíveis?"
+     }
+    ],
+    [
+     {
+      "t": "Quem vai pagar essa conta?"
+     }
+    ],
+    [
+     {
+      "t": "Que número mostra o problema e que número mostraria que ele foi resolvido?"
+     }
+    ]
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Ana Manzoli",
+   "role": "Núcleo de Saúde Urbana · Centro de Estudos das Cidades — Insper"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em julho, antes de iniciarmos os convites aos participantes externos, conduzi uma etapa de articulação interna com os diferentes núcleos do Centro de Estudos das Cidades do Insper. O objetivo era apresentar a proposta do Hub Cidades & Longevidade, discutir os quatro eixos temáticos e, principalmente, ampliar nossa compreensão sobre as possíveis contribuições de cada área para o projeto."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Essa etapa envolveu uma série de conversas individuais e reuniões com pesquisadores e integrantes das equipes do Centro. Mais do que apresentar uma proposta para validação, procurei criar um espaço de escuta e reflexão, no qual diferentes perspectivas pudessem questionar as premissas iniciais, identificar aspectos ainda não contemplados e sugerir novas possibilidades de abordagem."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O trabalho exigiu uma articulação cuidadosa, tanto pela diversidade de temas investigados pelos núcleos quanto pelo desafio de construir conexões entre conhecimentos que nem sempre dialogam diretamente. Em várias conversas, os participantes comentaram que ainda não haviam pensado sobre o envelhecimento populacional a partir de suas próprias áreas de atuação. Ao mesmo tempo, o tema despertava uma identificação imediata: o envelhecimento atravessa a experiência de todos, seja pela perspectiva do próprio futuro, seja pelas relações com familiares, amigos e outras pessoas próximas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Um dos principais resultados dessa etapa foi reconhecer que a longevidade não deveria ser tratada como um tema isolado, mas como uma questão transversal às diferentes dimensões da vida urbana. Mobilidade, habitação, saúde, meio ambiente, tecnologia, economia e relações sociais se articulam na produção das condições que favorecem ou dificultam o envelhecimento com autonomia e qualidade de vida."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A partir dessas discussões, consolidou-se uma premissa metodológica que orientou as etapas seguintes: organizar as oficinas por eixos temáticos, valorizando as especialidades e experiências dos participantes, mas construir uma agenda final de pesquisa aplicada a partir da integração transversal das propostas. Essa escolha permitiu aprofundar problemas específicos sem perder de vista suas relações com os demais desafios da cidade."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A preparação dos convites também exigiu atenção ao formato e à linguagem. Para viabilizar a participação de profissionais com agendas exigentes, a proposta foi organizada em quatro encontros preparatórios por eixo, com duração aproximada de uma hora cada."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Na condução das oficinas, procurei preservar uma premissa fundamental: a construção coletiva exige abertura para questionar tanto a definição dos problemas quanto as soluções inicialmente imaginadas. O propósito não era conduzir os participantes à confirmação de hipóteses previamente estabelecidas, mas criar condições para que diferentes conhecimentos, experiências e perspectivas contribuíssem efetivamente para a formulação das propostas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Paralelamente à organização das oficinas, também mantive conversas com representantes de empresas, fundações e organizações da sociedade civil para compreender suas formas de atuação, seus interesses e os mecanismos pelos quais apoiam iniciativas de pesquisa aplicada e inovação social. Essas interlocuções contribuíram para ampliar a reflexão sobre as condições de viabilização das propostas e subsidiaram a preparação da mesa do workshop dedicada ao papel da iniciativa privada e do terceiro setor."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Essa etapa de preparação foi decisiva para a construção do Hub. Além de mobilizar pessoas e instituições, permitiu estabelecer conexões entre áreas de conhecimento, aprimorar a metodologia de trabalho e criar as condições para que as oficinas avançassem de discussões temáticas para a elaboração de propostas integradas, com potencial de desenvolvimento e implementação."
+    }
+   ]
+  },
+  {
+   "t": "tline",
+   "title": "O percurso da coordenação até o workshop",
+   "rows": [
+    {
+     "d": "21/07",
+     "s": "Definição da data do workshop e do formato dos encontros; primeira apresentação de dados do time de dados."
+    },
+    {
+     "d": "Julho e agosto",
+     "s": "Conversas com os núcleos do Centro e com parceiros externos; lista de instituições por eixo; convites."
+    },
+    {
+     "d": "03/08",
+     "s": "Convite final: dois encontros preparatórios virtuais por eixo e o workshop."
+    },
+    {
+     "d": "12/08",
+     "s": "Agenda das oficinas fechada; time de dados incluído em todos os eixos."
+    },
+    {
+     "d": "13/08 a 10/09",
+     "s": "Oficinas dos quatro eixos."
+    },
+    {
+     "d": "17/08",
+     "s": "Ajuste de rota: indicador em todos os grupos e moradia por grau de independência."
+    },
+    {
+     "d": "25/08",
+     "s": "Primeiro desenho das frentes estruturantes: Observatório, implementação e moradia."
+    },
+    {
+     "d": "01/09",
+     "s": "As 13 propostas dos eixos são consolidadas em quatro frentes, com fases e roteiro."
+    },
+    {
+     "d": "15/09",
+     "s": "Imersão no CRI Zona Norte."
+    },
+    {
+     "d": "16/09",
+     "s": "Workshop de consolidação."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Vanessa Pitangui",
+   "role": "Análise de dados · Insper"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Meu primeiro desafio foi identificar e organizar dados que pudessem contribuir para as discussões das oficinas, oferecendo evidências concretas para dimensionar os impactos do envelhecimento populacional sobre o sistema de saúde e as cidades."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Comecei analisando e cruzando dados do Sistema Único de Saúde (SUS), especialmente informações sobre internações hospitalares, óbitos e despesas associadas às hospitalizações. O objetivo era compreender não apenas o crescimento da população idosa, mas também como as mudanças demográficas se relacionam com a demanda por serviços de saúde e seus custos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Uma das questões que chamou minha atenção foi a relação entre idade, mortalidade hospitalar e gastos com internações. Os dados analisados indicaram que, nas faixas etárias mais avançadas, especialmente a partir dos 80 anos, a mortalidade durante as internações tende a ser maior, enquanto o gasto médio por internação pode ser menor. Isso significa que os grupos com maior mortalidade hospitalar não são necessariamente aqueles que concentram os maiores gastos por internação. Essa diferença exige uma análise cuidadosa dos perfis clínicos, dos tipos de tratamento e das modalidades de cuidado oferecidas, inclusive dos cuidados paliativos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Essas observações reforçaram a importância de ampliar o olhar para além da assistência hospitalar, investigando como as condições de vida nos territórios, a prevenção e o acesso oportuno aos serviços de saúde podem contribuir para reduzir internações evitáveis e melhorar a qualidade de vida da população idosa."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Outro desafio foi metodológico. Os dados necessários para compreender essas relações não estão disponíveis de maneira integrada. Foi preciso explorar diferentes bases, identificar variáveis relevantes e desenvolver possibilidades de cruzamento que permitissem relacionar informações sobre saúde, características da população e condições urbanas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Como parte desse trabalho, desenvolvi um simulador para estimar cenários de redução dos gastos hospitalares a partir de mudanças na incidência de internações ou em seus custos médios. A ferramenta permite explorar hipóteses e dimensionar possíveis efeitos econômicos de intervenções, embora essas estimativas ainda dependam de validação e não representem, por si só, economias comprovadas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A partir dessas análises, propus três caminhos para aprofundamento: o desenvolvimento de um índice urbano de pressão hospitalar da longevidade, capaz de relacionar indicadores de saúde e características territoriais; a utilização da cidade de São Paulo como território-piloto, para testar a integração das bases e a construção dos indicadores; e a incorporação do letramento digital como uma dimensão fundamental, considerando que o acesso e a capacidade de utilização de tecnologias influenciam tanto a produção de informações quanto o acesso das pessoas idosas a serviços e soluções digitais."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A intenção foi contribuir para que o Observatório avançasse de uma proposta conceitual para uma agenda de pesquisa aplicada, com perguntas investigáveis, indicadores possíveis e instrumentos capazes de apoiar decisões sobre prevenção, cuidado e planejamento urbano."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "José Macedo",
+   "role": "Coordenação de dados e do Observatório– Insper"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Um dos principais desafios na construção de um observatório está na identificação, no acesso e no tratamento dos dados. Costumamos dizer que cerca de 80% do esforço de uma análise está nas etapas de preparação das informações, antes mesmo de começar a análise propriamente dita. Isso acontece porque os dados nem sempre estão disponíveis, organizados ou em formatos que permitam sua integração. Muitas vezes, é necessário localizar diferentes fontes, compreender como as informações foram produzidas, avaliar sua qualidade e desenvolver procedimentos para torná-las comparáveis."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Por essa razão, considero fundamental trabalhar com "
+    },
+    {
+     "t": "cronogramas realistas, que levem em conta as incertezas relacionadas à disponibilidade e à qualidade dos dados",
+     "b": true
+    },
+    {
+     "t": ". O tempo necessário para desenvolver um observatório não depende apenas da complexidade das análises, mas também das dificuldades encontradas para acessar, organizar e integrar as informações. Prefiro estabelecer prazos que contemplem esses desafios e, quando possível, antecipar as entregas, em vez de assumir compromissos que não considerem essas etapas."
+    }
+   ]
+  },
+  {
+   "t": "flux",
+   "title": "Como se constrói um observatório",
+   "steps": [
+    "Problema e perguntas estratégicas",
+    "Dados que respondem às perguntas",
+    "Fontes e pipeline (coleta, transformação, carga)",
+    "Produtos de dados",
+    "Desenho da solução"
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Outro aspecto importante do trabalho foi contribuir para o amadurecimento das propostas desenvolvidas pelos grupos, especialmente no que diz respeito à sua viabilidade técnica e às condições necessárias para implementá-las."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A discussão sobre "
+    },
+    {
+     "t": "acessibilidade digital",
+     "b": true
+    },
+    {
+     "t": " é um bom exemplo. Já existem diretrizes e padrões internacionais consolidados para orientar o desenvolvimento de ambientes digitais acessíveis. O desafio, portanto, não está necessariamente em criar novas referências, mas em compreender por que as existentes ainda não são amplamente adotadas, inclusive em serviços e plataformas governamentais."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Nesse caso, considero mais produtivo partir do conhecimento já disponível, avaliar sua aplicação às necessidades das pessoas idosas, identificar barreiras de implementação e desenvolver estratégias de formação para os profissionais responsáveis pela criação e manutenção dos serviços digitais. "
+    },
+    {
+     "t": "A inovação pode estar menos na criação de um novo padrão e mais na capacidade de transformar diretrizes existentes em práticas efetivas.",
+     "b": true
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Essa preocupação com a viabilidade também orientou as discussões sobre a estruturação dos projetos. Para que as propostas avancem, é necessário definir responsabilidades, estabelecer uma coordenação geral e uma coordenação científica, organizar as etapas de desenvolvimento e construir um cronograma físico-financeiro compatível com os recursos disponíveis."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Um projeto de pesquisa aplicada precisa combinar consistência metodológica, viabilidade técnica e capacidade de execução.",
+     "b": true
+    },
+    {
+     "t": " Mais do que formular boas ideias, é necessário definir o que será produzido, quais resultados se espera alcançar, quem será responsável por cada etapa e quais condições permitirão transformar as propostas em entregas concretas."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Ferramentas: da pergunta à proposta"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para reunir tantos especialistas, o Hub buscou ferramentas na "
+    },
+    {
+     "t": "ciência da implementação",
+     "b": true
+    },
+    {
+     "t": ". A metodologia articulou a lógica de divergência e convergência do "
+    },
+    {
+     "t": "Duplo Diamante",
+     "b": true
+    },
+    {
+     "t": ", a "
+    },
+    {
+     "t": "Teoria da Mudança",
+     "b": true
+    },
+    {
+     "t": " e o referencial "
+    },
+    {
+     "t": "RE-AIM",
+     "b": true
+    },
+    {
+     "t": ". Em vez de começar por soluções prontas, os grupos foram convidados a explicitar os problemas que desejavam enfrentar e as condições necessárias para produzir mudanças."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A Teoria da Mudança ajudou a relacionar o resultado desejado às condições que precisam ser criadas para alcançá-lo: que mudança buscamos, para quem, por quais mecanismos e com quais recursos? O RE-AIM, por sua vez, permitiu ir além da atratividade de uma ideia e testar sua consistência em cinco dimensões."
+    }
+   ]
+  },
+  {
+   "t": "chk",
+   "kind": "checks",
+   "title": "RE-AIM: cinco perguntas para testar uma intervenção",
+   "items": [
+    [
+     {
+      "t": "Alcance (Reach): quem será alcançado?"
+     }
+    ],
+    [
+     {
+      "t": "Efetividade (Effectiveness): que resultados se espera produzir?"
+     }
+    ],
+    [
+     {
+      "t": "Adoção (Adoption): quem deverá adotá-la?"
+     }
+    ],
+    [
+     {
+      "t": "Implementação (Implementation): o que sua execução exige?"
+     }
+    ],
+    [
+     {
+      "t": "Manutenção (Maintenance): como sustentá-la ao longo do tempo?"
+     }
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em cada eixo de trabalho foram conduzidas quatro oficinas:"
+    }
+   ]
+  },
+  {
+   "t": "ofi",
+   "title": "Oficinas 1 e 2",
+   "sub": "Construção inicial com os núcleos do Centro de Estudos das Cidades do Insper",
+   "r": [
+    {
+     "t": "Reuniram pesquisadores e integrantes dos diferentes núcleos do Centro para identificar problemas, compartilhar conhecimentos e experiências, explorar conexões entre os quatro eixos temáticos e elaborar as primeiras propostas de pesquisa aplicada.",
+     "i": true
+    }
+   ]
+  },
+  {
+   "t": "ofi",
+   "title": "Oficinas 3 e 4",
+   "sub": "Ampliação do diálogo com diferentes setores da sociedade",
+   "r": [
+    {
+     "t": "Reuniram um grupo ampliado de participantes, incluindo representantes do poder público, da iniciativa privada, de organizações da sociedade civil, pesquisadores e profissionais da saúde, entre eles médicos. Os encontros permitiram aprofundar e discutir as propostas iniciais a partir de diferentes perspectivas, considerando sua relevância, viabilidade e possibilidades de implementação.",
+     "i": true
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para unificar o registro, cada eixo utilizou um deck próprio em PowerPoint pré-configurado. Durante as oficinas, o facilitador compartilhava a tela no modo de edição e digitava em tempo real. Ao término da oficina 4, cada eixo entregou um "
+    },
+    {
+     "t": "material padronizado",
+     "b": true
+    },
+    {
+     "t": ":"
+    }
+   ]
+  },
+  {
+   "t": "mps",
+   "items": [
+    {
+     "n": "1",
+     "b": "Contexto",
+     "s": "Diagnóstico sintético do cenário do eixo"
+    },
+    {
+     "n": "2",
+     "b": "Problemas priorizados",
+     "s": "Mapeamento de 2 a 4 causas reais"
+    },
+    {
+     "n": "3",
+     "b": "Propostas de intervenção",
+     "s": "Soluções detalhadas segundo o modelo RE-AIM"
+    },
+    {
+     "n": "4",
+     "b": "Matriz SWOT com prazos",
+     "s": "Cronograma de implementação"
+    },
+    {
+     "n": "5",
+     "b": "Políticas públicas avaliadas",
+     "s": "Análise de marcos regulatórios e programas existentes que ajudam ou travam a proposta"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Os materiais dos eixos foram levados ao workshop de 16 de setembro, com apresentações, réplicas e revisão das propostas. O sentido da réplica não era apenas avaliar apresentações, mas submeter hipóteses à perspectiva de outros grupos, confrontar premissas e identificar convergências. O capítulo seguinte mostra como esse método foi posto em prática pela coordenação e pelo time de dados."
+    }
+   ]
+  },
+  {
+   "t": "parte",
+   "label": "Parte I",
+   "title": "A construção coletiva: quatro eixos de investigação",
+   "img": {
+    "src": "img/21_laboratorio_vivo.jpg",
+    "w": 1536,
+    "h": 1024
+   },
+   "cap": "Imagem ilustrativa gerada por IA"
+  },
+  {
+   "t": "eixo",
+   "num": "1",
+   "title": "Arquitetura, Habitação e Mobilidade",
+   "sub": "Desenho urbano como prescrição de saúde",
+   "perg": "Como a cidade pode ser desenhada para que o envelhecimento não signifique perda de independência?"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Autonomia na velhice depende também do que existe entre a porta de casa e o destino: calçada contínua, rampa, iluminação, sombra, transporte e serviços próximos. Esses elementos são "
+    },
+    {
+     "t": "condições territoriais",
+     "b": true
+    },
+    {
+     "t": " que podem facilitar ou dificultar deslocamento, acesso ao cuidado e exposição ambiental."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "As desigualdades urbanas geram disparidades extremas: na cidade de São Paulo, por exemplo, "
+    },
+    {
+     "t": "a expectativa de vida pode variar até 24 anos",
+     "b": true
+    },
+    {
+     "t": " a depender do distrito onde se vive. Uma "
+    },
+    {
+     "t": "análise territorial",
+     "b": true
+    },
+    {
+     "t": " de 96 distritos de São Paulo, baseada em dados do IBGE, DATASUS/SIH-SUS, SINAN e GeoSampa, apontou caminhos para um diagnóstico desse contexto."
+    }
+   ]
+  },
+  {
+   "t": "c3",
+   "items": [
+    {
+     "b": "Arborização e mortalidade",
+     "s": "Distritos mais arborizados tendem a registrar menor mortalidade respiratória entre idosos – associação territorial já observada nos 96 distritos."
+    },
+    {
+     "b": "Cobertura de saúde desigual",
+     "s": "A cobertura da Saúde da Família é maior nas periferias e menor no centro expandido rico, onde predomina a saúde suplementar."
+    },
+    {
+     "b": "Um índice de caminhabilidade já existe",
+     "s": "Calçada, rampa, iluminação e arborização, descontado obstáculo — índice 0–100 por distrito, construído com dados do Censo 2022."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Nesse cenário, a mobilidade e a acessibilidade devem ser entendidas sob a ótica de uma "
+    },
+    {
+     "t": "jornada contínua",
+     "b": true
+    },
+    {
+     "t": ". A autonomia depende da continuidade do fluxo:"
+    }
+   ]
+  },
+  {
+   "t": "flux",
+   "title": "",
+   "steps": [
+    "Moradia",
+    "saída do domicílio",
+    "percurso urbano",
+    "transporte",
+    "destino",
+    "atividades",
+    "retorno"
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O principal deslocamento construído durante as discussões do Eixo 1 foi compreender a longevidade urbana como "
+    },
+    {
+     "t": "relação entre capacidades, moradia, território e oportunidades de participação",
+     "b": true
+    },
+    {
+     "t": ". Nas oficinas, a autonomia deixou de ser tratada como atributo exclusivamente individual ou como simples presença de equipamentos acessíveis."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Construção do debate"
+  },
+  {
+   "t": "h3",
+   "text": "Território e mobilidade"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para "
+    },
+    {
+     "t": "José Police Neto",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", subsecretário de Desenvolvimento Urbano do estado de São Paulo, os problemas levantados pelo grupo — calçadas ruins, falta de arborização, transporte precário — são problemas de todas as cidades brasileiras; o que muda é o impacto, muito mais perverso sobre quem envelhece. Em vez de partir do “copo vazio”, propôs aprender com cidades que deram certo: Santos tornou-se a “cidade dos aposentados” graças ao calçadão e aos canais arborizados, que levavam as pessoas de casa até o mar. Police também defendeu "
+    },
+    {
+     "t": "não usar São Paulo como escala para pensar o Brasil",
+     "b": true
+    },
+    {
+     "t": ": as cidades pequenas, com menos de 10 mil habitantes, já são mais envelhecidas. Com calçadas, árvores e edificações acessíveis, podem se tornar ótimos lugares para envelhecer. O obstáculo é simbólico: a cidade que envelhece é vista como cidade ruim, quando deveria ser vista como cidade que oferece vida mais longa."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "No debate, surgiu a ideia de um "
+    },
+    {
+     "t": "Observatório",
+     "b": true
+    },
+    {
+     "t": " para consolidar informações dispersas — e a provocação de buscar intervenções concretas, capazes de produzir impacto sem esperar a solução de todos os problemas da cidade."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Luciano Zuffo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", sócio-fundador do Grupo São Pietro, apresentou uma proposta exploratória, desenvolvida com sua equipe, para avaliar em que medida um território favorece a longevidade. O modelo considera dimensões como acessibilidade e caminhabilidade, mobilidade, proximidade funcional, habitação, saúde e serviços, conexão social, áreas verdes e conforto, e segurança. Foram ensaiados pesos, faixas de classificação e exemplos de métricas — continuidade e largura de calçadas, acesso a destinos essenciais, tempo de chegada a serviços de saúde, características das moradias. Para calibrar a nota, a equipe usou como referência o "
+    },
+    {
+     "t": "Índice de Desenvolvimento Sustentável das Cidades",
+     "b": true
+    },
+    {
+     "t": " (IDSC). Zuffo ressaltou o caráter empírico da formulação, que exigirá consenso técnico, dados adequados, pilotos e validação dos pesos antes de qualquer aplicação."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Proximidade não é distância no mapa: é acesso efetivo — tempo real, condições do percurso e possibilidade de uso."
+    }
+   ],
+   "at": "",
+   "fim": false
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O médico sanitarista "
+    },
+    {
+     "t": "Paulo Carrara",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " enfatizou a sequência metodológica de testar o índice antes de validá-lo. Os participantes apontaram a heterogeneidade e a fragmentação das bases, a necessidade de coleta de dados primários e a dificuldade de calibrar pesos. A comparação entre territórios deve vir acompanhada do cuidado de não reduzir experiências complexas. Com experiência na construção de indicadores compostos para orientar gestores municipais de saúde, Carrara elogiou o modelo e alertou que parte dos dados exigirá pesquisa primária."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O grupo discutiu o conceito de "
+    },
+    {
+     "t": "“15 minutos funcionais”",
+     "b": true
+    },
+    {
+     "t": " — cerca de 800 metros medidos em tempo real de deslocamento, considerando as condições do percurso e a possibilidade efetiva de uso. A noção de proximidade funcional pode ser adotada para avaliar o tempo real de deslocamento até equipamentos essenciais de saúde, comércio e lazer. Debateu-se também o "
+    },
+    {
+     "t": "impacto do",
+     "b": true
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "isolamento",
+     "b": true
+    },
+    {
+     "t": " (intensificado por modelos de trabalho solitário/home office e moradias de dimensões reduzidas) na saúde mental e no declínio cognitivo."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Etarismo e governança"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Com 20 anos de geriatria, "
+    },
+    {
+     "t": "Eduardo Canteiro Cruz",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " foi direto: “"
+    },
+    {
+     "t": "a velhice não tem glamour",
+     "b": true
+    },
+    {
+     "t": "”, e é difícil mobilizar as pessoas para discutir o envelhecimento antes que elas mesmas envelheçam. Observou que muitos governantes são idosos, mas não se enxergam nas políticas que desenham — e que candidatos ainda confundem velhice com previdência."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ana Manzoli",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " relacionou essa dificuldade à desvalorização social do envelhecimento, que só mobiliza quando a pessoa começa a sofrer com ele. "
+    },
+    {
+     "t": "Luciano Zuffo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " acrescentou que o voto deixa de ser obrigatório aos 70 anos, o que pode reduzir o peso dessa população nas prioridades políticas. "
+    },
+    {
+     "t": "Paulo Carrara",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " discordou do diagnóstico pessimista: para ele, há mais massa crítica, mais iniciativas e mais setores preocupados com a longevidade — o momento é de oportunidade, e não de espera."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Com experiência na medicina e na administração pública, "
+    },
+    {
+     "t": "Gilberto Natalini",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " comentou que há diversos grupos de pessoas idosas organizados em São Paulo, mas esse movimento avança de forma empírica, sem indicadores nem balizamento científico — e é isso que um trabalho como o do Hub pode oferecer. Apontou o preconceito, inclusive dos próprios idosos, a sobrecarga das mulheres, que assumem a maior parte do cuidado familiar, e a pobreza como os maiores obstáculos a envelhecer com dignidade. Natalini defendeu o levantamento de políticas, experiências e serviços existentes antes de propor novos instrumentos, e se ofereceu para apresentar lideranças e instituições de bairros periféricos e de classe média para os testes do índice."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O pesquisador "
+    },
+    {
+     "t": "Matheus Bresser",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " destacou a complementaridade entre conhecimentos médicos, urbanísticos, econômicos e de governança, além da articulação entre atores públicos e privados. "
+    },
+    {
+     "t": "Gilson Shinzato",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", com décadas de atuação no HCFMUSP, lembrou instrumentos já existentes no SUS, a capacidade acadêmica do grupo e o engajamento do setor imobiliário."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O debate reconheceu como desafios a continuidade entre gestões, os recursos para desenvolver e testar instrumentos e a definição de responsabilidades por decisão, financiamento, implementação e manutenção — além de que pobreza e desigualdade territorial limitam as condições de envelhecer com dignidade."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Moradia adaptável ao ciclo de vida"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A discussão sobre habitação incluiu adaptação e retrofit, novos empreendimentos, modelos compartilhados e arranjos com diferentes níveis de apoio. Referências internacionais — independent living, assisted living, memory care e nursing home — entraram como repertório. A pergunta central foi "
+    },
+    {
+     "t": "como evitar que mudanças funcionais obriguem uma pessoa a abandonar sua casa ou seu território",
+     "b": true
+    },
+    {
+     "t": " e como viabilizar as soluções para que não se restrinjam à alta renda. Entre os instrumentos discutidos estão o bônus construtivo como incentivo urbanístico, o cohousing, a locação social de longo prazo e a moradia assistida segmentada por grau de dependência."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Eduardo Canteiro Cruz",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " trouxe situações concretas: pessoas que, depois de uma internação, têm condições clínicas de voltar para casa, mas encontram uma moradia ou um território incompatíveis com sua nova condição. "
+    },
+    {
+     "t": "Alexandre Frankel",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", atuante no setor imobiliário, levou o debate sobre senior living para a habitação social e a viabilidade econômica, com o cuidado de não importar modelos estrangeiros sem adaptação. "
+    },
+    {
+     "t": "Luciano Zuffo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " alertou: um residencial sênior instalado sem olhar para o entorno pode produzir mais isolamento do que resultado. "
+    },
+    {
+     "t": "Matheus Bresser",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " tratou a governança e a participação comunitária como componentes da solução, e não como acessórios. "
+    },
+    {
+     "t": "Vladimir Iszlaji",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", também experiente no setor imobiliário, destacou a necessidade de modelos de financiamento e parcerias público-privadas."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Três propostas"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ao longo das oficinas do Eixo 1, diante dos problemas identificados, o grupo elaborou três propostas para compartilhamento no workshop de consolidação:"
+    }
+   ]
+  },
+  {
+   "t": "cards",
+   "title": "",
+   "items": [
+    {
+     "n": "1",
+     "title": [
+      {
+       "t": "Observatório de Dados e Índice de Longevidade",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Base unificada de dados que dá origem ao índice Longevity Score Territorial (LST), medindo o que ajuda ou atrapalha o envelhecimento em um território — e onde agir. O índice considera sete dimensões para chegar a uma escala de 0 a 100, validada com a mesma equipe de dados que já testou o modelo."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "2",
+     "title": [
+      {
+       "t": "Agenda cultural e educacional",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Ações de baixo custo que visam minimizar os riscos de saúde mental associados ao isolamento na velhice. A proposta se articula à ativação de espaços públicos, à convivência intergeracional e, em fases posteriores, a intervenções de caminhabilidade e acessibilidade."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "3",
+     "title": [
+      {
+       "t": "Frameworks para moradias",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Diretrizes técnicas, operacionais e de financiamento para três tipologias habitacionais: adaptação de moradias existentes; modelos compartilhados e comunitários; e moradia assistida segmentada por dependência."
+       }
+      ]
+     ]
+    }
+   ],
+   "foot": ""
+  },
+  {
+   "t": "chk",
+   "kind": "checks",
+   "title": "Base legal e RE-AIM",
+   "items": [
+    [
+     {
+      "t": "A agenda cultural é a via mais rápida e barata, enquanto o Observatório e os novos modelos de moradia exigem consolidação de dados, validação estatística e novos marcos regulatórios de financiamento."
+     }
+    ],
+    [
+     {
+      "t": "Políticas como o Estatuto da Cidade (n. 10.257/2001), a Política Nacional de Mobilidade Urbana (n. 12.587/2012), a LBI e o Estatuto da Pessoa Idosa (n. 10.741/2003) dão base real, mas faltam um modelo teórico validado de índice de longevidade urbana e uma voz política para a pauta do envelhecimento."
+     }
+    ],
+    [
+     {
+      "t": "O índice territorial, uma vez validado, deve alimentar o Observatório de Saúde Urbana do Eixo 3, unificando a base de evidência entre os três eixos do Hub."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "eixo",
+   "num": "2",
+   "title": "Território, Cuidado e Segurança",
+   "sub": "Cuidado territorial e conexão social para uma cidade que envelhece",
+   "perg": "Como os territórios podem sustentar redes de cuidado, segurança e pertencimento que permitam às pessoas envelhecer com autonomia e participação na vida da cidade?"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O mesmo território não protege todas as pessoas igualmente. Com isso em mente, os trabalhos do Eixo 2 basearam-se na noção de "
+    },
+    {
+     "t": "vulnerabilidade territorial",
+     "b": true
+    },
+    {
+     "t": ", que descreve diferenças de recursos e barreiras entre distritos. O índice de vulnerabilidade combina renda média domiciliar e alfabetização da população 60+, dois indicadores materiais e verificáveis. Na cidade de São Paulo, os valores mais altos de vulnerabilidade aparecem nos extremos sul e leste, onde renda e escolaridade dos idosos são menores."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O "
+    },
+    {
+     "t": "isolamento social",
+     "b": true
+    },
+    {
+     "t": " e a "
+    },
+    {
+     "t": "falta de conectividade urbana",
+     "b": true
+    },
+    {
+     "t": " atuam como agravantes que aceleram perdas cognitivas, o surgimento de comorbidades crônicas e quadros depressivos, podendo reduzir a expectativa de vida em até 10 anos. Cerca de 24% a 35% das pessoas idosas vivem em isolamento social percebido (OMS, 2025)."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Renda, alfabetização, isolamento potencial e notificações de violência descrevem dimensões diferentes da vulnerabilidade. O valor está em observar onde elas se sobrepõem. Nas oficinas, o debate deslocou a atenção da oferta isolada de equipamentos para a "
+    },
+    {
+     "t": "articulação entre atenção primária, assistência social, redes comunitárias, cultura, esporte, mobilidade e proteção",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Construção do debate"
+  },
+  {
+   "t": "h3",
+   "text": "Cuidado e segurança"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A segurança urbana engloba tanto a proteção contra crimes quanto o enfrentamento da violência doméstica e das institucionalizações forçadas. "
+    },
+    {
+     "t": "Ana Leticia Mafra Salla",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", docente e pesquisadora do Insper, ampliou o entendimento de segurança: a violência que atinge familiares e cuidadores pode desestruturar a rede de apoio da pessoa idosa, mesmo quando ela não é a vítima direta. Chamou atenção para o sofrimento, a solidão e os vínculos afetivos que escapam aos instrumentos tradicionais de gestão, e sugeriu investigar soluções comunitárias já existentes e integrá-las às políticas públicas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Isabel Figueiredo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", diretora do Sistema Único de Segurança Pública, defendeu tratar a violência contra a pessoa idosa como problema próprio, e não como efeito colateral de outros, e lembrou que as pesquisas de vitimização raramente têm recorte para essa população. Já "
+    },
+    {
+     "t": "Lidia Rebouças",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", especialista em reassentamento, lembrou que os idosos estão entre os mais atingidos por deslocamentos causados por eventos climáticos extremos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ex-secretário de Saúde em Minas Gerais, "
+    },
+    {
+     "t": "Luis Augusto de Faria Cardoso",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " alertou para a tendência de olhar a pessoa idosa apenas pela lógica do cuidado e da doença, o que leva ao assistencialismo e faz o próprio idoso “se sentir biologizado”. Apontou também a falta de representação no combate ao etarismo e a necessidade de formar cuidadores – muitas vezes, uma pessoa idosa cuidando de outra."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "“Doutor, eu preciso melhorar, porque tenho que voltar a dançar no coreto.”"
+    }
+   ],
+   "at": "pacientes de Poços de Caldas, no relato de Luis Augusto de Faria Cardoso",
+   "fim": false
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Cida Valença",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Instituto Mara Gabrilli, distinguiu "
+    },
+    {
+     "t": "território geográfico e território vivido",
+     "b": true
+    },
+    {
+     "t": ": mudar-se para perto dos filhos pode significar perder vínculos, referências e familiaridade com serviços construídos ao longo de décadas. Ressaltou a situação de pessoas idosas com deficiência, para quem as lacunas de cuidado se agravam."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "José Maluf",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", diretor técnico-científico da FeSaúde-SP, defendeu que a visita domiciliar da Estratégia Saúde da Família, hoje garantida às pessoas idosas com incapacidade, possa ser oferecida a todas as que quiserem, como estratégia de prevenção. Observou que as ILPIs vêm incorporando cada vez mais aparato médico. "
+    },
+    {
+     "t": "Livia Zandonadi",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", especialista em investimento social, reforçou o olhar dos determinantes sociais da saúde e da Estratégia Saúde da Família como porta de entrada territorial."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Maiumi Fukujima",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", diretora técnica do AME Idoso Sudeste, alertou sobre a cobertura restrita de serviços que, embora relevantes, atendem sobretudo os casos de maior vulnerabilidade e deixam demandas intermediárias sem resposta. Com "
+    },
+    {
+     "t": "Cida Valença",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", citou o Programa Acompanhante de Idosos (PAI), de São Paulo, como experiência relevante— mas com cobertura limitada e fila de espera. Propôs mapear os "
+    },
+    {
+     "t": "“vazios assistenciais”",
+     "b": true
+    },
+    {
+     "t": ": a distância entre a localização dos serviços especializados e socioassistenciais e a distribuição da população que deles necessita. Defendeu também que a ILPI seja "
+    },
+    {
+     "t": "uma opção, e não o fim da linha",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Lucila Lorenzini",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " descreveu o modelo de São Caetano do Sul, onde atua como coordenadora de Políticas Públicas Gerontológicas. De forma intersetorial, mesmo quando a porta de entrada é a saúde, o objetivo é que a pessoa "
+    },
+    {
+     "t": "permaneça nas atividades coletivas",
+     "b": true
+    },
+    {
+     "t": " depois da alta. Para ela, o critério para organizar os serviços não deve ser a idade, mas o "
+    },
+    {
+     "t": "grau de dependência",
+     "b": true
+    },
+    {
+     "t": ", identificado por avaliação multidimensional."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Gênero e sociabilidade"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ana Leticia Mafra Salla",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " apontou que, em territórios mais periféricos, as atividades de convivência são quase sempre pensadas para mulheres, muitas famílias são chefiadas por uma única mulher, que trabalha e cuida ao mesmo tempo dos filhos e dos pais, e que meninas viram cuidadoras cedo. Mas também apontou uma força: "
+    },
+    {
+     "t": "um senso de comunidade",
+     "b": true
+    },
+    {
+     "t": " que raramente se vê nos bairros centrais."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Há alunas idosas que faltam de propósito no EJA para repetir de ano — porque a escola é onde elas têm convivência."
+    }
+   ],
+   "at": "relato trazido por Ana Leticia Mafra Salla",
+   "fim": false
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Natalie Lagnado",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Centro de Estudos das Cidades – Insper, defendeu "
+    },
+    {
+     "t": "espaços públicos intergeracionais",
+     "b": true
+    },
+    {
+     "t": " e lembrou que as mulheres idosas seguem responsáveis pela casa e pelos netos — o que também isola. A musicista "
+    },
+    {
+     "t": "Ilca Leanza",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " propôs atividades regulares em que o corpo também é instrumento e netos e avós podem criar música juntos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Patricia Dichtchekenian",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do gabinete da senadora Mara Gabrilli, reforçou que as pessoas idosas sejam tratadas como "
+    },
+    {
+     "t": "sujeitos de direitos",
+     "b": true
+    },
+    {
+     "t": ", com decisões apoiadas. Defendeu um olhar específico para as "
+    },
+    {
+     "t": "mulheres idosas",
+     "b": true
+    },
+    {
+     "t": ", que vivem mais, têm mais demência e chegam à velhice com aposentadoria menor por terem dedicado a vida ao cuidado. "
+    },
+    {
+     "t": "Cida Valença",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " acrescentou que a mulher idosa cuida até do ex-marido, mas o homem idoso raramente cuida da mulher."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Kátia Edmundo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Centro de Promoção da Saúde (Cedaps), propôs explicitar a “saúde social” ao lado das dimensões física e mental: convivência e pertencimento são condições relevantes para o envelhecimento. Lembrou também que muitas pessoas idosas não apenas recebem cuidado, mas também cuidam de familiares, trabalham e sustentam suas casas. Para ela, atenção primária, assistência social e promoção da saúde são o “colchão” sobre o qual as propostas podem escalar."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Paula Calderon",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", da Sociedade Brasileira de Informática em Saúde (SBIS), sugeriu “dar musculatura” às estruturas que já existem e lembrou, com as "
+    },
+    {
+     "t": "blue zones",
+     "i": true
+    },
+    {
+     "t": ", que hábitos simples previnem perda de mobilidade. "
+    },
+    {
+     "t": "Cida Valença",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", gestora do Instituto Mara Gabrilli, concordou que "
+    },
+    {
+     "t": "já existe muita coisa nos territórios",
+     "b": true
+    },
+    {
+     "t": " – inclusive em igrejas e associações de bairro – e que o caminho é conhecer e ampliar essa rede."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Orçamento e fragmentação de dados"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A gestora pública "
+    },
+    {
+     "t": "Ana Paula Maeda de Freitas",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " (CRI Norte), ao lado de "
+    },
+    {
+     "t": "Kátia Edmundo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Lucila Lorenzini",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", destacou a fragmentação entre saúde, assistência social e segurança pública, o que dificulta continuidade e monitoramento. O desafio não é apenas criar novos serviços, mas "
+    },
+    {
+     "t": "conectar informações, fluxos de encaminhamento e responsabilidades",
+     "b": true
+    },
+    {
+     "t": ". Como ameaça, apontou um "
+    },
+    {
+     "t": "vácuo regulatório",
+     "b": true
+    },
+    {
+     "t": ": não há política nacional específica para o monitoramento territorial do cuidado à pessoa idosa."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Lucila Lorenzini",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " trouxe a experiência de São Caetano do Sul, onde a política para a pessoa idosa está vinculada à Secretaria da Saúde — pasta com mais recursos do que a assistência social. Lucila destacou também as parcerias com universidades na formação de profissionais e no trabalho nos centros de convivência. "
+    },
+    {
+     "t": "Cida Valença",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Ana Leticia Salla",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " citaram a insuficiência orçamentária como obstáculo à efetivação de direitos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Paula Gobi",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " articulou as propostas à necessidade de informação territorial consolidada. O grupo enfatizou que dados só produzem impacto quando vinculados à governança, a fluxos de decisão e a intervenções concretas."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Três propostas"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ao longo das oficinas do Eixo 2, diante dos problemas identificados, o grupo elaborou três propostas para compartilhamento no workshop de consolidação:"
+    }
+   ]
+  },
+  {
+   "t": "cards",
+   "title": "",
+   "items": [
+    {
+     "n": "1",
+     "title": [
+      {
+       "t": "Observatório de Saúde Urbana e Mudanças Climáticas",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Base de inteligência territorial liderada pela Atenção Primária à Saúde (APS) em articulação com o SUAS e a Segurança Pública. Foca no cadastramento e acompanhamento da população 60+, com olhar específico para a vulnerabilidade de mulheres idosas e criação de fluxos de apoio contra a violência doméstica."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "2",
+     "title": [
+      {
+       "t": "Agenda Cultural e Ativação Territorial",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Ampliação das oportunidades de convivência e pertencimento por meio de um calendário permanente de ações culturais, esportivas, educativas e de lazer descentralizadas no território (praças, parques, igrejas, associações de bairro e equipamentos públicos). Prioriza encontros intergeracionais."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "3",
+     "title": [
+      {
+       "t": "Serviços e Moradias Intermediárias de Cuidado",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Estruturação de rede intermediária entre a autonomia total e a institucionalização tradicional. Inclui a ampliação de vagas e flexibilização de acesso aos Centros Dia, a diversificação e classificação de ILPIs por graus de dependência (alinhada à RDC Anvisa 502/2021) e o fomento a modelos habitacionais comunitários, como moradias compartilhadas e repúblicas para idosos autônomos."
+       }
+      ]
+     ]
+    }
+   ],
+   "foot": ""
+  },
+  {
+   "t": "chk",
+   "kind": "checks",
+   "title": "Base legal e RE-AIM",
+   "items": [
+    [
+     {
+      "t": "A sustentação das propostas a longo prazo depende de monitoramento territorial contínuo e pactuação intersetorial permanente. Por isso, a base é o Observatório de Saúde Urbana e Mudanças Climáticas."
+     }
+    ],
+    [
+     {
+      "t": "Política Nacional de Saúde da Pessoa Idosa (PNSPI), Estatuto da Pessoa Idosa (n. 10.741/2003), Sistema Único de Assistência Social (SUAS) e RDC Anvisa 502/2021 dão base regulatória às três propostas. Contudo, nenhuma política nacional trata do monitoramento territorial do cuidado à pessoa idosa."
+     }
+    ],
+    [
+     {
+      "t": "A agenda cultural possui baixa complexidade regulatória e de custo. Já o Observatório e as Moradias demandam mapeamento de vulnerabilidade e articulação com segurança pública, além de diversificação regulatória de ILPIs e solução de transporte."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "eixo",
+   "num": "3",
+   "title": "Economia Urbana e Inteligência de Dados",
+   "sub": "Modelos econômicos e dados a serviço da longevidade",
+   "perg": "Que modelos econômicos e indicadores sustentam decisões urbanas eficientes em escala e sensíveis à experiência individual?"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O Eixo 3 partiu de uma inquietação sobre indicadores e modelos econômicos, mas ganhou uma orientação mais exigente: "
+    },
+    {
+     "t": "medir não é suficiente",
+     "b": true
+    },
+    {
+     "t": ". É preciso compreender por que pessoas que vivem em diferentes partes de uma mesma cidade têm oportunidades tão desiguais de envelhecer com saúde e autonomia — e verificar quais intervenções podem reduzir essas diferenças."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "As séries históricas do Sistema de Informações Hospitalares (SIH/SUS) demonstram que as "
+    },
+    {
+     "t": "internações",
+     "b": true
+    },
+    {
+     "t": " e o "
+    },
+    {
+     "t": "gasto SUS",
+     "b": true
+    },
+    {
+     "t": " cresceram de forma sustentada entre 2008 e 2025, enquanto a "
+    },
+    {
+     "t": "permanência",
+     "b": true
+    },
+    {
+     "t": " média por internação caiu. A taxa de "
+    },
+    {
+     "t": "mortalidade da população 60+ por distrito",
+     "b": true
+    },
+    {
+     "t": " de residência é o desfecho territorial mais confiável do estudo. Cruzada com a renda, mostra associação negativa: distritos de menor renda tendem a registrar maior mortalidade de idosos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em um mesmo município coexistem condições de vida profundamente díspares, onde saúde, habitação, clima, renda, mobilidade e trabalho se cruzam. Como as "
+    },
+    {
+     "t": "médias municipais agregadas mascaram essas vulnerabilidades locais",
+     "b": true
+    },
+    {
+     "t": ", a gestão urbana acaba atuando de forma reativa e não planejada. Assim, de modo transversal a todos os Eixos, a economia urbana e a inteligência de dados qualificam o debate com evidências."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Construção do debate"
+  },
+  {
+   "t": "h3",
+   "text": "Infraestrutura de dados"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Tacyra Valois",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", especialista em estratégia e governança para sistemas de saúde, defendeu que a base de inteligência territorial seja pensada para servir a outros problemas da cidade, começando pela longevidade, com a proposta de "
+    },
+    {
+     "t": "identificar e antecipar vulnerabilidades",
+     "b": true
+    },
+    {
+     "t": ". Sua pergunta central: como transformar informação territorial em decisão pública com incidência real?"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Isabela Furtado",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Núcleo de Saúde e Políticas Públicas – Insper, propôs distinguir duas agendas de pesquisa: identificar fatores que elevam a longevidade em geral e identificar fatores que "
+    },
+    {
+     "t": "reduzem a desigualdade entre territórios",
+     "b": true
+    },
+    {
+     "t": ". Uma melhoria de transporte, por exemplo, pode beneficiar toda a cidade sem diminuir a distância entre regiões centrais e periféricas."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Duas perguntas diferentes: melhorar a média ou reduzir a desigualdade?"
+    }
+   ],
+   "at": "",
+   "fim": false
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em diálogo com Isabela, "
+    },
+    {
+     "t": "Ana Manzoli",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " problematizou uma leitura linear em que o território apareceria como causa anterior às características da população. Escolaridade, renda e trajetórias familiares também influenciam onde as pessoas vivem; ao mesmo tempo, o ambiente urbano modifica suas oportunidades. Isabela lembrou, com a literatura de economia da educação, que o território também é resultado das interações entre as pessoas que vivem nele. O aprendizado metodológico foi "
+    },
+    {
+     "t": "evitar hierarquias causais assumidas de antemão",
+     "b": true
+    },
+    {
+     "t": " e investigar as interações entre território, perfil sociodemográfico, acesso a serviços, clima e resultados de saúde."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Eduardo Ferreira",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " apresentou sua experiência com a plataforma LongeViver, que organiza informações públicas sobre pessoas com 60 anos ou mais e sobre as condições oferecidas pelos territórios, com análise territorial detalhada e iniciativas de articulação. Sua intervenção trouxe dois alertas: parte do trabalho de organização de dados já existe e pode ser aproveitada em parcerias; e a "
+    },
+    {
+     "t": "capacidade institucional de interpretar e usar as informações",
+     "b": true
+    },
+    {
+     "t": " é tão importante quanto produzi-las."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Eduardo destacou a riqueza das bases públicas brasileiras, mas também a falta de padronização entre formatos, conceitos e classificações — o que exige conhecimento especializado e investimento continuado. Observou a tensão entre investimento elevado e expectativa de resultados rápidos, sobretudo em arranjos público-privados, e sugeriu aproximação com os "
+    },
+    {
+     "t": "conselhos da pessoa idosa",
+     "b": true
+    },
+    {
+     "t": ", capazes de transformar diagnósticos em reivindicações e decisões de política pública. Alertou também que a capacidade da sociedade de absorver informação ainda é pequena."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Desafios de governança"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O gerontólogo "
+    },
+    {
+     "t": "Willians Fiori",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " ressaltou o potencial de impacto da agenda e a importância de trabalhar além das fronteiras de cada especialidade. "
+    },
+    {
+     "t": "Isabela Furtado",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " identificou na colaboração interdisciplinar uma oportunidade de organizar frentes de trabalho."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para "
+    },
+    {
+     "t": "Eduardo Ferreira",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", o problema "
+    },
+    {
+     "t": "não é falta de legislação, mas de implementação",
+     "b": true
+    },
+    {
+     "t": ". Recomendou começar o Observatório como um "
+    },
+    {
+     "t": "produto mínimo viável",
+     "b": true
+    },
+    {
+     "t": ", com um grupo consultor e um grupo operacional, e escolher um "
+    },
+    {
+     "t": "território espelho",
+     "b": true
+    },
+    {
+     "t": " que mostre resultados antes de expandir — como no modelo que desenvolveu com universidades de Minas Gerais, implantado numa regional e depois replicado por irradiação. E alertou: o uso de uma plataforma não cresce sozinho; precisa ser induzido. Indicou como referências o índice do Instituto Mongeral Aegon e o modelo da AARP, nos Estados Unidos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O grupo mapeou políticas que já dão sustentação a essa agenda, como o Plano Nacional de Adaptação à Mudança do Clima, o Estatuto da Pessoa Idosa e as plataformas do Cemaden e do AdaptaBrasil — que trazem informações setoriais, ainda não consolidadas para a população idosa."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Roberto Kishinami",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Instituto Clima e Sociedade, apontou fontes complementares para o Observatório: o AdaptaBrasil, com projeções de cinco anos, e o Cemaden, com previsões de três a seis meses. Contou que o ICS trabalha para incluir o "
+    },
+    {
+     "t": "risco climático nos contratos de concessão",
+     "b": true
+    },
+    {
+     "t": " de serviços essenciais e sugeriu trazer as distribuidoras de energia, que conhecem o perfil de seus consumidores — ideia que deu origem à proposta de cruzar esses dados com os do IBGE."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Autonomia e desigualdades"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Roberto Iunes",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", economista sênior do Banco Mundial, ressaltou os "
+    },
+    {
+     "t": "arranjos familiares",
+     "b": true
+    },
+    {
+     "t": ": a pessoa idosa pode ser fonte de renda ou de gasto para a família, e muitas mulheres saem do mercado de trabalho para cuidar. É um impacto ainda pouco medido. Iunes lembrou também que o envelhecimento é fruto de conquistas — em saúde e no combate à pobreza — e que o desafio é garantir que se envelheça bem num país majoritariamente urbano."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Willians Fiori",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " defendeu que resolver um problema urbano para a pessoa idosa é resolver para todas as gerações. Em 2003, ele trouxe ao Brasil o primeiro "
+    },
+    {
+     "t": "simulador realístico de mobilidade reduzida",
+     "b": true
+    },
+    {
+     "t": ": quando gestores “sentem na pele” as dificuldades, as decisões mudam. O simulador viria a ser experimentado pelo Hub durante imersão no CRI Norte ("
+    },
+    {
+     "t": "inserir link para o capítulo",
+     "mk": true
+    },
+    {
+     "t": ")."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "José Elcio Batista",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", que coordena o programa Cidade +2°C no Insper, lembrou que ondas de calor e eventos extremos atingem com mais força as pessoas idosas em territórios vulneráveis, e descreveu a trilha que o Observatório precisa percorrer: dado, informação, conhecimento e, por fim, decisão — no poder público, no setor privado ou na sociedade civil."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Um alerta de calor extremo não resolve sozinho a vulnerabilidade de quem tem mobilidade reduzida: é preciso saber quem recebe o aviso, quais alternativas possui, quem atua e com que recursos."
+    }
+   ],
+   "at": "",
+   "fim": false
+  },
+  {
+   "t": "h2",
+   "text": "Três propostas"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ao longo das oficinas do Eixo 3, diante dos problemas identificados, o grupo elaborou três propostas para compartilhamento no workshop de consolidação:"
+    }
+   ]
+  },
+  {
+   "t": "cards",
+   "title": "",
+   "items": [
+    {
+     "n": "1",
+     "title": [
+      {
+       "t": "Observatório de Saúde Urbana e Mudanças Climáticas",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Plataforma de inteligência territorial testada nos 96 distritos de São Paulo, integrando bases públicas (IBGE, SUS, SINAN e AdaptaBrasil/Cemaden) com arquitetura pensada para replicação nacional."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "2",
+     "title": [
+      {
+       "t": "Índice de Longevidade Territorial",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Construção de indicadores compostos com recortes específicos para 60+ e 80+, cruzando dados de consumo de distribuidoras de energia com bases demográficas do IBGE."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "3",
+     "title": [
+      {
+       "t": "Da Inteligência de Dados à Decisão Pública",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Formatação de governança e alertas acionáveis que transformam achados territoriais em medidas operacionais (ex.: ondas de calor que disparam ações de hidratação e reforço da atenção primária nas áreas vulneráveis)."
+       }
+      ]
+     ]
+    }
+   ],
+   "foot": ""
+  },
+  {
+   "t": "chk",
+   "kind": "checks",
+   "title": "Base legal e RE-AIM",
+   "items": [
+    [
+     {
+      "t": "Mapeou-se um potencial de R$ 2,2 bilhões via incentivo fiscal ao Fundo da Pessoa Idosa (2020-2024), do qual apenas 22% (R$ 490 milhões) foi efetivamente utilizado, perdendo-se o restante por burocracia e ausência de um framework claro de execução."
+     }
+    ],
+    [
+     {
+      "t": "O compartilhamento de dados entre os setores público e privado é respaldado pela Lei Geral de Proteção de Dados Pessoais (LGPD) e pelo Decreto n. 8.777/2016. O monitoramento de riscos e adaptação climática apoia-se nas ferramentas do Cemaden/AdaptaBrasil (MCTI), na Lei n. 12.608/2012 e no Plano Nacional de Adaptação ao Clima. O atendimento diferenciado por faixa etária é amparado pela Política Nacional de Saúde da Pessoa Idosa (PNSPI) e pelo Estatuto da Pessoa Idosa (n. 10.741/2003)."
+     }
+    ],
+    [
+     {
+      "t": "A Proposta 1 (Observatório) é exequível no curto prazo, pois as bases públicas já existem por lei. As Propostas 2 e 3 (Índice e Decisão Pública) possuem ritmo mais gradual, exigindo validação estatística e pactuação institucional de novos rituais de tomada de decisão."
+     }
+    ],
+    [
+     {
+      "t": "As propostas adotam um modelo de Parceria Público-Privada (PPP) progressiva, visando à autossustentabilidade financeira sem dependência exclusiva do orçamento público."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "eixo",
+   "num": "4",
+   "title": "Inovação, Inclusão Digital e Formação",
+   "sub": "Letramento digital e formação de lideranças",
+   "perg": "Como formar pessoas e desenhar tecnologias que efetivamente incluam, em vez de aprofundar desigualdades digitais entre gerações?"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Telemonitoramento e cuidado remoto dependem de quem consegue usá-los. A principal inflexão das oficinas foi "
+    },
+    {
+     "t": "deslocar o foco do indivíduo que precisa aprender a usar ferramentas digitais para a responsabilidade compartilhada",
+     "b": true
+    },
+    {
+     "t": " de quem planeja a cidade, organiza serviços e desenvolve tecnologia. O problema não é apenas ter ou não um telefone ou conexão. É conseguir agendar um atendimento, usar o transporte, acessar benefícios, compreender uma orientação de saúde e concluir uma tarefa sem depender permanentemente de terceiros."
+    }
+   ]
+  },
+  {
+   "t": "nums",
+   "title": "",
+   "items": [
+    {
+     "b": "3 em 10",
+     "s": "pessoas com mais de 60 anos estão fora da internet (Pnad/IBGE)"
+    },
+    {
+     "b": "24% a 35%",
+     "s": "dos idosos vivem em isolamento social (OMS)"
+    }
+   ]
+  },
+  {
+   "t": "chk",
+   "kind": "icones",
+   "title": "Quando a digitalização vira barreira",
+   "items": [
+    [
+     {
+      "t": "Um serviço público que exige agendamento exclusivamente online."
+     }
+    ],
+    [
+     {
+      "t": "Um aplicativo de transporte que a pessoa não consegue usar para voltar para casa."
+     }
+    ],
+    [
+     {
+      "t": "Um cardápio que só existe em QR Code; um bilhete de metrô que só se recarrega no totem."
+     }
+    ],
+    [
+     {
+      "t": "Um autoatendimento de supermercado sem ninguém para orientar."
+     }
+    ],
+    [
+     {
+      "t": "Uma autorização de medicamento que depende de um familiar."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A questão não se resume ao tamanho da letra ou à capacidade visual. Inclui linguagem, percurso de navegação, confiança, receio de golpes, possibilidade de obter ajuda e existência de alternativas presenciais. Idade cronológica, isoladamente, não explica as barreiras: escolaridade, renda, condições funcionais, conectividade, território e experiências anteriores com tecnologia também importam."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Construção do debate"
+  },
+  {
+   "t": "h3",
+   "text": "Cultura gerontológica e governança"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Gabriela Vasconcelos",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Centro de Estudos das Cidades – Insper, propôs um foco sobre "
+    },
+    {
+     "t": "as condições urbanas que permitem envelhecer com qualidade",
+     "b": true
+    },
+    {
+     "t": ". Em Santos, semáforos com mais tempo para a travessia de pedestres; em São Paulo, estações de metrô sem banheiro aberto e sem bancos para quem precisa descansar no caminho; semáforos inteligentes em teste na Cidade Universitária. Gabriela lembrou também que a referência da OMS de "
+    },
+    {
+     "t": "cidade amiga da pessoa idosa",
+     "b": true
+    },
+    {
+     "t": " é um ponto de partida e que a lente territorial precisa alcançar as bordas da metrópole."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Kátia Galvane",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " trouxe a experiência de 15 anos em tecnologia em saúde e cidades inteligentes no setor de telecomunicações. Ela sugeriu envolver operadoras de telecomunicações e empresas de tecnologia em provas de conceito com grupos de pessoas idosas, e propôs um trabalho com o Cemaden para que alertas de desastres naturais cheguem de forma específica a essa população. Lembrou ainda que há verbas parlamentares para saúde que voltam à fonte sem uso por falta de bons projetos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Jakeline Freitas",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", que está concluindo formação em gerontologia, defendeu "
+    },
+    {
+     "t": "ampliar a cultura gerontológica",
+     "b": true
+    },
+    {
+     "t": " para toda a sociedade: o tempo do semáforo, a escada rolante, o autoatendimento do supermercado, a compra de uma passagem aérea."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Denise Eloi",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Instituto Coalizão Saúde, pediu que o trabalho dialogue com as políticas já existentes — o plano plurianual de São Paulo, por exemplo, já prevê um programa voltado à população idosa, com orçamento. Defendeu a perspectiva do "
+    },
+    {
+     "t": "envelhecimento ativo",
+     "b": true
+    },
+    {
+     "t": " e indicadores de "
+    },
+    {
+     "t": "qualidade de vida",
+     "b": true
+    },
+    {
+     "t": ", e não apenas de doença, lembrando que a longevidade se constrói muito antes dos 60 anos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Manoel Ribeiro",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", médico sanitarista e epidemiologista, insistiu que "
+    },
+    {
+     "t": "uma cidade preparada começa pelo diagnóstico das necessidades de cada região",
+     "b": true
+    },
+    {
+     "t": ". Imaginou um painel que mostrasse, por região, onde estão as necessidades e onde estão as intervenções, acessível tanto à gestão central quanto aos atores locais."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O professor "
+    },
+    {
+     "t": "Chao Lung Wen",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " (FMUSP) propôs a dimensão de "
+    },
+    {
+     "t": "cidade funcional",
+     "b": true
+    },
+    {
+     "t": ", com atividades que façam as pessoas conviverem. “Não adianta só fazer praça e calçada”, argumentou: sem programação, a praça vira lugar de o idoso ficar parado. Sugeriu as escolas como unidades de integração social e de telessaúde e apontou o FUST (Fundo de Universalização dos Serviços de Telecomunicações) como possível fonte de financiamento. Apontou como fraqueza olhar o idoso como “pobre coitado que precisa de ajuda” e propôs o conceito de "
+    },
+    {
+     "t": "longevidade participativa",
+     "b": true
+    },
+    {
+     "t": ". Ele lembrou, ainda, que "
+    },
+    {
+     "t": "telecuidado",
+     "b": true
+    },
+    {
+     "t": " não é só para pessoas debilitadas: é cuidado biopsicossocial contínuo, que evita o absenteísmo de quem a família não consegue levar ao serviço."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Usabilidade e letramento digital"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para "
+    },
+    {
+     "t": "Maurício Bouskela",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Núcleo de Cidades Inteligentes e Big Data – Insper, inovação deveria abranger também teleassistência, cuidado remoto, apoio a familiares e cuidadores e tecnologias para reduzir o isolamento. Citou como exemplo uma interface que ajuda pacientes com ostomia e suas famílias a aprender os cuidados e manter contato com a equipe do hospital."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Marcelo Takano",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " apresentou o programa "
+    },
+    {
+     "t": "Saúde Digital SP",
+     "b": true
+    },
+    {
+     "t": ", que o município de São Paulo desenvolve com financiamento do Banco Interamericano de Desenvolvimento, apoiado em repositório clínico, padrão de interoperabilidade, plataforma de teleassistência e aplicativo do cidadão. Para ele, integrar sistemas já é um desafio tecnicamente superado; o gargalo é "
+    },
+    {
+     "t": "a qualidade da captura primária dos dados",
+     "b": true
+    },
+    {
+     "t": ". Takano defendeu o atendimento híbrido com uma analogia: assim como os bancos colocaram um atendente ao lado do caixa eletrônico para gerar confiança, os serviços digitais precisam de apoio humano durante a adoção. E espera que o grupo produza "
+    },
+    {
+     "t": "um marco normativo de boas práticas",
+     "b": true
+    },
+    {
+     "t": " para a inclusão digital da população idosa."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Luiza Cruz",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", com experiência em estratégia e gestão de saúde, propôs ampliar o letramento para além das pessoas idosas: escolas formando jovens como “cidadãos amigos do idoso”, comércio de bairro capacitado para atender melhor, e o agente comunitário de saúde como aliado na captura de dados qualificados, porque entra na casa das pessoas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Olivia Ferreira",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", consultora em saúde digital, distinguiu dois públicos: a pessoa idosa de hoje, para quem confiança e apoio são decisivos, e a de daqui a dez anos, que já usa tecnologia e precisará sobretudo de interfaces melhores. Apontou barreiras práticas, como a telemedicina de planos de saúde que redireciona o usuário para outras plataformas, e defendeu "
+    },
+    {
+     "t": "escolher um público-alvo",
+     "b": true
+    },
+    {
+     "t": " antes de refinar as propostas."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Um avô de 87 anos troca cartas pelo correio com amigos da mesma idade — e agora também com o bisneto. A tecnologia mais inclusiva às vezes é a que conecta gerações."
+    }
+   ],
+   "at": "relato de Olivia Ferreira",
+   "fim": false
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Paula Calderon",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", médica com longa experiência em prontuário eletrônico, propôs uma frente dedicada à "
+    },
+    {
+     "t": "experiência do usuário (UX) da pessoa idosa",
+     "b": true
+    },
+    {
+     "t": ": as tecnologias são desenhadas em sua maioria por desenvolvedores jovens, e mesmo as gerações digitais terão perdas cognitivas ao envelhecer. Concordou com "
+    },
+    {
+     "t": "Maurício Bouskela",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", que sugeriu identificar "
+    },
+    {
+     "t": "pilotos e provas de conceito",
+     "b": true
+    },
+    {
+     "t": " capazes de avançar em paralelo, enquanto as mudanças de política pública amadurecem."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Manoel Ribeiro",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Núcleo de Inteligência e Vigilância em Saúde (SES-SP), sugeriu conduzir o Framework de Acessibilidade Digital com ciclos de design thinking e design de serviços em diferentes cenários, para que surjam soluções diferentes para contextos diferentes."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Kátia Galvane",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do Instituto Smart City Business, acrescentou a necessidade de testar a acessibilidade com as próprias pessoas idosas, porque o que é considerado acessível nem sempre é. Citou a biometria digital como porta de entrada que exclui quem não consegue usá-la, e a desigualdade de cobertura de telecomunicações entre cidades e até dentro de um mesmo estado."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Marcelo Takano",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " defendeu concentrar esforços no Framework de Acessibilidade Digital e no público que ainda tem potência de interagir com a cidade. Lembrou que os sistemas da atenção primária e a Rede Nacional de Dados em Saúde (RNDS) ainda não conversam, o que torna a integração de dados um desafio de longo prazo."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Um encaminhamento decisivo foi "
+    },
+    {
+     "t": "começar pela escuta dos usuários",
+     "b": true
+    },
+    {
+     "t": ": quais tarefas geram dificuldade? O obstáculo está no dispositivo, na autenticação, na linguagem, no fluxo, no suporte ou na insegurança? Em vez de definir um padrão apenas a partir da percepção de especialistas, o grupo propôs ouvir usuários, identificar barreiras reais e validar soluções com pessoas de perfis diversos — reunindo o resultado em um "
+    },
+    {
+     "t": "toolkit",
+     "i": true
+    },
+    {
+     "t": " de boas práticas."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Três propostas"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ao longo das oficinas do Eixo 4, diante dos problemas identificados, o grupo elaborou três propostas para compartilhamento no workshop de consolidação:"
+    }
+   ]
+  },
+  {
+   "t": "cards",
+   "title": "",
+   "items": [
+    {
+     "n": "1",
+     "title": [
+      {
+       "t": "Observatório de Saúde Urbana (Captura Qualificada de Dados)",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Agentes comunitários de saúde realizam a aplicação da ficha PAPI/PRAP e-SUS APS diretamente em dispositivos digitais no domicílio do idoso, integrando automaticamente os dados à RNDS e eliminando o formulário físico em papel."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "2",
+     "title": [
+      {
+       "t": "Agenda Cultural",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Utilização de escolas, comércios locais e espaços públicos como veículos de formação. Inclui a Feira de Empreendedorismo Intergeracional, programas de mentoria contra a solidão e capacitação de pequenos negócios comunitários."
+       }
+      ]
+     ]
+    },
+    {
+     "n": "3",
+     "title": [
+      {
+       "t": "Framework de Acessibilidade Digital",
+       "b": true
+      }
+     ],
+     "body": [
+      [
+       {
+        "t": "Critérios, procedimentos de teste, recomendações e exemplos para plataformas de saúde, transporte, benefícios e outros serviços urbanos, aproveitando referências já consolidadas de acessibilidade para pessoas com deficiência."
+       }
+      ]
+     ]
+    }
+   ],
+   "foot": ""
+  },
+  {
+   "t": "chk",
+   "kind": "checks",
+   "title": "Base legal e RE-AIM",
+   "items": [
+    [
+     {
+      "t": "A Agenda Cultural tem abrangência ampla e baixo custo; já o Observatório e o Framework de Acessibilidade dependem de adesão institucional."
+     }
+    ],
+    [
+     {
+      "t": "O e-SUS APS e o preenchimento da avaliação multidimensional da pessoa idosa (PAPI/PRAP) já estão normatizados em portarias e contratos de gestão municipais. A Lei Brasileira de Inclusão (Lei n. 13.146/2015) estabelece parâmetros formais de acessibilidade digital, enquanto a LGPD disciplina a governança de dados pessoais de saúde. Além disso, o Decreto Presidencial do FUST (2024) permite abatimentos fiscais para operadoras de telefonia que investirem em saúde e educação digital."
+     }
+    ],
+    [
+     {
+      "t": "Falta financiamento específico e padronização entre as políticas – cada proposta hoje depende de articulação pontual em vez de um fluxo de recurso estável. Falta também um sistema de auditoria que garanta a qualidade da implementação ao longo do tempo."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "label": "Parte I",
+   "title": "Imersão no CRI Norte"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em 15 de setembro, a programação incluiu uma imersão no "
+    },
+    {
+     "t": "Centro de Referência do Idoso da Zona Norte",
+     "b": true
+    },
+    {
+     "t": " (AME CRI Norte), em São Paulo. A visita aproximou o debate das experiências concretas de pessoas que utilizam serviços, equipamentos e espaços de cuidado e convivência no sistema público."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Desde 2005, o CRI Norte atua como um ambulatório especializado em atendimento a idosos no Sistema Único de Saúde – SUS, com a gestão da Sociedade Brasileira Caminho de Damasco (OSS) em parceria com a Secretaria de Estado da Saúde de São Paulo (SES/SP)."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A estrutura conta com 16 especialidades médicas, 8 especialidades não médicas e uma equipe integrada de mais de 210 colaboradores. São atendidas cerca de "
+    },
+    {
+     "t": "20 mil pessoas",
+     "b": true
+    },
+    {
+     "t": " por mês, via duas portas de entrada complementares:"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    [
+     {
+      "t": "Rede SUS",
+      "b": true
+     },
+     {
+      "t": ": encaminhamento regulado para consultas especializadas, exames, equipe multiprofissional e pequenas cirurgias;"
+     }
+    ],
+    [
+     {
+      "t": "Centro de Convivência",
+      "b": true
+     },
+     {
+      "t": ": acesso por adesão espontânea voltado à promoção da saúde, ao fortalecimento de vínculos e à prevenção de agravos, com mais de 100 atividades regulares e 66 voluntários ativos."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image3.jpg",
+     "w": 1472,
+     "h": 777
+    }
+   ],
+   "cap": "Aula de dança no Centro de Convivência no CRI Zona Norte."
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Além do acompanhamento clínico, o centro desenvolve ações focadas na segurança do paciente e proteção social, como o laboratório de Atividades da Vida Diária (AVD) para prevenção de quedas. Outro pilar de impacto comunitário é o Curso de Orientação ao Cuidador Informal, que desde 2014 já realizou 45 edições e capacitou mais de 6 mil pessoas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Durante a visita, o Hub conheceu o funcionamento de consultórios (médicos, multiprofissional e odontológico), salas de exames, emergência, reabilitação e cozinha experimental, laboratório de AVD, Centro de Convivência e apoio administrativo."
+    }
+   ]
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image2.jpg",
+     "w": 1332,
+     "h": 704
+    }
+   ],
+   "cap": "O Hub conheceu a rotina e os desafios da equipe multiprofissional em atuação no CRI Norte."
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image5.jpg",
+     "w": 1472,
+     "h": 777
+    }
+   ],
+   "cap": "Ana Paula Maeda de Freitas, gerente assistencial do CRI Norte, conversou com o Hub sobre conquistas e desafios no atendimento à população idosa."
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em diálogo com "
+    },
+    {
+     "t": "Ana Paula Maeda de Freitas",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", gerente assistencial do CRI Norte, o Hub debateu desafios práticos de gestão, financiamento e articulação institucional que impactam diretamente equipamentos públicos e a agenda de saúde urbana e longevidade. Um ponto abordado foi o choque entre metas ambulatoriais de alta rotatividade e as necessidades da população idosa — que lida com quadros crônicos ou demenciais e exige acompanhamento contínuo. O grupo discutiu também a fragmentação orçamentária e normativa, fazendo com que o financiamento de ações transversais muitas vezes dependa de arranjos e parcerias externas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "No contexto urbano, a atuação do CRI Norte demonstra a relevância de integrar o cuidado ambulatorial ao território. Mais do que um ponto de atendimento médico, o equipamento atua como um "
+    },
+    {
+     "t": "articulador de rede",
+     "b": true
+    },
+    {
+     "t": " conectado à atenção primária e à assistência social. Ao promover serviços especializados no atendimento à pessoa idosa, é possível ampliar a fluidez da rede de saúde e gerar impactos reais na dignidade dessa população."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Simulador de envelhecimento: o poder da empatia"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A imersão foi pensada como exercício de empatia. Como é a experiência de um corpo idoso? Quais desafios ele enfrenta? Para aprofundar essa reflexão sobre o envelhecimento, participantes do Hub experimentaram o "
+    },
+    {
+     "t": "Simulador Realístico de Empatia Etária",
+     "b": true
+    },
+    {
+     "t": ". Desenvolvido com tecnologia japonesa, o equipamento produz uma experiência imersiva ao simular o envelhecimento em três dimensões:"
+    }
+   ]
+  },
+  {
+   "t": "sims",
+   "items": [
+    {
+     "b": "VISÃO",
+     "s": "Os óculos simulam catarata, glaucoma e perda de visão periférica."
+    },
+    {
+     "b": "AUDIÇÃO",
+     "s": "O fone reduz a percepção sonora e aproxima a experiência da perda auditiva."
+    },
+    {
+     "b": "MOBILIDADE",
+     "s": "Travas limitam braços e pernas, simulando artrite, artrose, rigidez muscular e mobilidade reduzida."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A experiência com o simulador permitiu ao grupo perceber que, quando o corpo muda, o ambiente também muda. Além de promover a empatia, o equipamento auxilia a testar a usabilidade real de espaços e serviços, podendo ser aplicado em setores de saúde, educação, varejo, tecnologia e planejamento urbano."
+    }
+   ]
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image4.jpg",
+     "w": 1472,
+     "h": 777
+    },
+    {
+     "src": "img/image7.jpg",
+     "w": 1472,
+     "h": 777
+    }
+   ],
+   "cap": "Uso do Simulador Realístico de Empatia Etária."
+  },
+  {
+   "t": "parte",
+   "label": "Parte II",
+   "title": "Workshop de consolidação",
+   "img": {
+    "src": "img/image16.jpg",
+    "w": 1473,
+    "h": 828
+   },
+   "cap": "Participantes do Hub reunidos no workshop de consolidação no Insper."
+  },
+  {
+   "t": "chapter",
+   "label": "Workshop de consolidação",
+   "title": "Abertura"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em 16 de setembro de 2026, o Hub Cidades & Longevidade reuniu, no Insper, especialistas e representantes de instituições públicas, privadas, acadêmicas e do terceiro setor para examinar a passagem entre diagnóstico, propostas e implementação. Pela manhã, cada eixo apresentou suas propostas e recebeu réplicas dos demais grupos; à tarde, duas mesas discutiram o papel do poder público, o financiamento e as condições de realização das quatro linhas de pesquisa."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Tomas Alvim",
+   "role": "Coordenação-geral – Centro de Estudos das Cidades – Insper"
+  },
+  {
+   "t": "portrait",
+   "src": "img/image6.jpg",
+   "w": 1110,
+   "h": 740
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Tomas Alvim relembrou sua trajetória editorial com foco em arquitetura e defendeu a relevância do Centro de Estudos das Cidades no Insper, reforçando o "
+    },
+    {
+     "t": "trabalho com dados",
+     "b": true
+    },
+    {
+     "t": " para dar eficiência ao debate em urbanismo. Em um país tão urbanizado como o Brasil, com tantos desafios no acesso a serviços básicos, é preciso gerar oportunidades para uma sociedade mais inclusiva, justa e sustentável para todos."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A ideia de tratar da longevidade teve muita aderência no Centro, pois representa um desafio e uma oportunidade de planejamento urbano. Lembrou que "
+    },
+    {
+     "t": "a longevidade ainda não está na agenda",
+     "b": true
+    },
+    {
+     "t": " — e que a academia deve ser o lugar do encontro e do diálogo, despida de cores e partidarismos."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Paulo Saldiva",
+   "role": "Coordenador do Núcleo de Saúde Urbana · Centro de Estudos das Cidades — Insper"
+  },
+  {
+   "t": "portrait",
+   "src": "img/image9.jpg",
+   "w": 653,
+   "h": 979
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Articulando sua experiência como médico, Paulo Saldiva reconheceu a variação do impacto das doenças degenerativas de acordo com as condições de cada pessoa. Para tratar essa questão, é preciso incluir o setor produtivo e a população afetada."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Saldiva recolocou a pergunta que orienta todo o trabalho do Hub – "
+    },
+    {
+     "t": "como preparar as cidades para o envelhecer?",
+     "b": true
+    },
+    {
+     "t": " – e lembrou que o território influencia diretamente as condições de envelhecimento. Em seu trabalho, ao conduzir autópsias, ele pôde perceber a cartografia dessas vulnerabilidades. O esforço coletivo do Hub é de eleger prioridades que possam se tornar soluções factíveis diante das mudanças demográficas e climáticas verificadas no Brasil."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Paula Gobi",
+   "role": "Núcleo de Saúde Urbana · Centro de Estudos das Cidades — Insper"
+  },
+  {
+   "t": "portrait",
+   "src": "img/image8.jpg",
+   "w": 931,
+   "h": 620
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Paula Gobi apresentou o desafio metodológico do percurso: reunir muitos especialistas, de áreas diferentes, e encontrar um método que facilitasse a circulação desse conhecimento. A resposta veio da "
+    },
+    {
+     "t": "ciência da implementação",
+     "b": true
+    },
+    {
+     "t": ": a Teoria da Mudança, o framework RE-AIM e a matriz SWOT, usada para conectar as propostas aos prazos e às possibilidades da política pública."
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "Réplicas: os eixos sob o olhar dos outros grupos"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Cada eixo apresentou suas propostas e, em seguida, os demais grupos tiveram 20 minutos para comentar. As réplicas apontaram elogios, lacunas, alertas e novas conexões."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Eixo 1 | Arquitetura, Habitação e Mobilidade"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "As propostas foram apresentadas por "
+    },
+    {
+     "t": "Luciano Zuffo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "Eduardo Canteiro",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "Cruz",
+     "b": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Paulo Carrara",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image12.jpg",
+     "w": 1231,
+     "h": 820
+    }
+   ],
+   "cap": "Luciano Zuffo durante apresentação dos trabalhos desenvolvidos pelo Eixo 1."
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Iniciando as réplicas, "
+    },
+    {
+     "t": "Fernando Iunes",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " questionou sobre a atribuição dos percentuais que compõem o Índice de Longevidade. "
+    },
+    {
+     "t": "Paulo Saldiva",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " elogiou a proposta e identificou sua relevância como projeto de política pública. Ele sugeriu ainda que espaços de convivência funcionem no contraturno das escolas, com atividades em que crianças possam se preparar — e preparar seus pais — para o envelhecimento."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Naira Hossepian",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", trazendo sua experiência como médica geriatra, valorizou a intergeracionalidade e o propósito de vida, mas sentiu falta da dimensão nutricional: “Não adianta melhorar a rua se a pessoa não tem músculo pra andar.”"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Jakeline Freitas",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " reforçou a importância de considerar o impacto do isolamento sobre a "
+    },
+    {
+     "t": "saúde mental",
+     "b": true
+    },
+    {
+     "t": " da pessoa idosa. "
+    },
+    {
+     "t": "Rosalina Rodrigues",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", professora de enfermagem da USP de Ribeirão Preto e atuante na geriatria, ponderou que “estudar o envelhecimento não é uma tarefa fácil: somos seres multidimensionais”. Ela reconheceu também a profunda diversidade de contextos sociais no Brasil, citando como exemplo sua experiência com idosos ribeirinhos no estado do Pará."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Luis Augusto de Faria Cardoso",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " apontou o desafio de eleger o território-piloto diante de tantas disparidades e propôs trazer ao debate o urbanismo participativo, convidando as pessoas idosas a se posicionarem — para não cometer o equívoco de criar soluções sem saber o que elas querem."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Luiza Cruz",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " pediu que as "
+    },
+    {
+     "t": "empresas",
+     "b": true
+    },
+    {
+     "t": " não sejam esquecidas: como estão se preparando para ter profissionais mais velhos? Citou o pai, de 91 anos, ativo e com vontade de continuar aprendendo."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Respondendo às questões, o time do Eixo 1 explicou que o índice ainda estava em elaboração e iria incorporar as sugestões a fim de melhorar o processo de tomada de decisões."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Eixo 2 | Território, Cuidado e Segurança"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "As propostas foram apresentadas por "
+    },
+    {
+     "t": "Márcia Maiumi Fukujima",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Lucila Lorenzini",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Entre as réplicas, "
+    },
+    {
+     "t": "Luciano Zuffo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " defendeu uma política do cuidado que regulamente a profissão do cuidador. "
+    },
+    {
+     "t": "José Maluf",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " ressaltou a existência de barreiras culturais etaristas e defendeu a importância de repensar as práticas e a abrangência das ILPIs, que serão cada vez mais demandadas na sociedade brasileira."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Tania Rocha",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", da Secretaria de Desenvolvimento Social do Estado (SP), propôs considerar o serviço de cuidado domiciliar e convivência, no âmbito da assistência social. "
+    },
+    {
+     "t": "Juliana Armede",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", secretária executiva da pasta, informou que existem muitos dados públicos já produzidos no estado e se colocou à disposição para colaborar."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Gonzalo Vecina",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", professor da Faculdade de Saúde Pública da USP, sugeriu levantar iniciativas já existentes. Favorável a essa colocação, "
+    },
+    {
+     "t": "Paulo Saldiva",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " recomendou verificar o que funcionou e o que não funcionou, investigando as razões para isso."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Kátia Edmundo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " defendeu a incorporação da terminologia “saúde social” e a importância de ampliar a conexão dos idosos, questionando as narrativas em circulação na sociedade."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Outra problematização foi sobre o termo “agenda cultural”, que poderia abranger a "
+    },
+    {
+     "t": "inclusão social",
+     "b": true
+    },
+    {
+     "t": ", e a urgência de implementar as propostas, já que três anos é muito tempo para quem já está em idade avançada."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Trazendo casos concretos, o professor "
+    },
+    {
+     "t": "Chao Lung Wen",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " convidou o grupo a conhecer um condomínio residencial para idosos em Santos e apresentou exemplos de implantação da telessaúde na mesma cidade. Ele defendeu o uso dos termos “longevitalidade” e “longevidade participativa”, além de reforçar ações intergeracionais."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Acolhendo as contribuições, o time do Eixo 2 reforçou que a ideia do Observatório é justamente levantar informações e iniciativas já existentes."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Eixo 3 | Economia Urbana e Inteligência de Dados"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A apresentação do Eixo 3 foi conduzida por "
+    },
+    {
+     "t": "Willians Fiori",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Isabela Furtado",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em réplica, "
+    },
+    {
+     "t": "José Macedo",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " compartilhou sua experiência em projetos públicos com o uso de big data e aprendeu, com isso, que os dados também envelhecem. Por isso, a busca ativa de informações é essencial."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Juliana Armede",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " concordou com essa colocação e encorajou o grupo a cobrar as instâncias responsáveis pela atualização dos dados. Reforçou também, em nome da Secretaria de Desenvolvimento Social do Estado (SP), o convite ao diálogo com a equipe a respeito da gestão de fundos para financiamento. "
+    },
+    {
+     "t": "Renato Souza Cintra",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", também da Secretaria, ressaltou a importância dos conselhos municipais da pessoa idosa, como instâncias representativas que podem trazer experiências reais complementares aos dados."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Tacyra Valois",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", enquanto pesquisadora de inteligência de dados na governança municipal, apontou que existe um descompasso entre o diagnóstico e a implementação. É preciso considerar como os dados vão, de fato, incidir em decisões que impactem a vida das pessoas. Ela reforçou também a articulação da longevidade com o conceito de Cidades Inteligentes."
+    }
+   ]
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image10.jpg",
+     "w": 1234,
+     "h": 823
+    }
+   ],
+   "cap": "Tacyra Valois participa da dinâmica de réplicas no workshop."
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Acolhendo as contribuições, o time do Eixo 3 reforçou o papel da educação articulado à construção de uma "
+    },
+    {
+     "t": "cultura gerontológica",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Eixo 4 | Inovação, Inclusão Digital e Formação"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A apresentação das propostas foi realizada por "
+    },
+    {
+     "t": "Marcelo Takano",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Chao Lung Wen",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", organizada em torno de três problemas: "
+    },
+    {
+     "t": "exclusão digital, insegurança e dados fragmentados",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em seguida, houve tempo para réplicas. "
+    },
+    {
+     "t": "Ana Paula Maeda",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", gerente assistencial do CRI Norte, apontou o desafio da captação correta dos dados na atenção primária, muitas vezes com falhas, e relatou entraves em relação à fragmentação dos sistemas de informação. Em linha com essa colocação, "
+    },
+    {
+     "t": "Paulo Saldiva",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " reforçou a necessidade de articular os dados com base em capacidades computacionais que já existem."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Luis Augusto de Faria Cardoso",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", que atuou por mais de dez anos na gestão pública de saúde, sugeriu a colaboração com startups e empresas privadas para viabilizar a rápida execução das iniciativas. Ele também encorajou a oportunidade de promover contatos intergeracionais articulados com a educação digital."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Jakeline Freitas",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", que faz parte da Associação Brasileira de Startups de Saúde e Healthtechs (ABSS), apontou que a longevidade não é um nicho, mas um mercado, e o produto deve levar em conta as necessidades dos idosos. O Hub é uma oportunidade de levar a inovação, com base em dados, a quem de fato precisa."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Rosalina Rodrigues",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " elogiou as propostas, mas reconheceu a desigualdade de realidades no Brasil; por isso, é necessário ter clareza do público-alvo. Ela sugeriu revisitar a Política Nacional do Idoso (PNI), verificando pontos que podem ser atualizados e transpostos ao presente. Também ressaltou a avaliação da capacidade intrínseca do idoso, conceito proposto pela OMS."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Naira Hossepian",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " lembrou que estamos na Década do Envelhecimento Saudável nas Américas, segundo a OPAS, e parabenizou o evento pela sintonia. Em relação às propostas, afirmou que é possível letrar digitalmente e relatou experiências positivas no âmbito do Hospital das Clínicas, minimizando o isolamento vivenciado pelos pacientes. Ressaltou também a importância de estimular jovens estudantes a se engajarem no tema, por meio de iniciações científicas, por exemplo."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Luiza Cruz",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " apontou a importância do letramento digital e sugeriu que essa pode ser uma maneira de manter o acompanhamento médico, por meio de aplicativos de celular. O digital também pode auxiliar a criar grupos de interesse e aproximar pessoas."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para "
+    },
+    {
+     "t": "Vanessa Pitangui",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": ", do time de dados do Insper, é importante que os desenvolvedores, em sua maioria jovens, tenham contato com o público idoso que irá utilizar os serviços, prezando pela acessibilidade. Para auxiliar no teste de usabilidade, "
+    },
+    {
+     "t": "Willians Fiori",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " apresentou o caso do Simulador Realístico de Empatia Etária."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Encerrando as apresentações da manhã, o professor "
+    },
+    {
+     "t": "Paulo Saldiva",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " lembrou que, ao falar em idosos, é preciso considerar os aspectos culturais e linguísticos, que variam muito no Brasil. Por isso a importância de conhecer as comunidades de perto e desenvolver gestão territorial. As propostas devem ser examinadas em sua dimensão de execução e de governança, de modo que sejam resilientes às mudanças políticas e, possivelmente, apropriadas pela população."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Eu acredito na vitalidade das cidades. No momento de falta, ela não fica passiva; ela vai pra frente."
+    }
+   ],
+   "at": "Paulo Saldiva",
+   "fim": false
+  },
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "Quatro linhas de pesquisa para uma cidade que envelhece"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A tarde começou com a apresentação das quatro linhas de pesquisa consolidadas e com uma síntese do sentido do trabalho: "
+    },
+    {
+     "t": "o objetivo não é criar política pública, mas torná-la possível.",
+     "b": true
+    },
+    {
+     "t": " O Hub gera a evidência a partir da qual podem agir gestores públicos, investidores e empreendedores."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "As quatro frentes de trabalho não correspondem mecanicamente a um produto por eixo: emergem das "
+    },
+    {
+     "t": "conexões",
+     "b": true
+    },
+    {
+     "t": " entre problemas urbanos, condições de saúde, experiências territoriais e possibilidades de intervenção."
+    }
+   ]
+  },
+  {
+   "t": "cards",
+   "title": "As quatro linhas de produto",
+   "items": [
+    {
+     "n": "1",
+     "title": [
+      {
+       "t": "Observatório de Saúde Urbana e Mudanças Climáticas",
+       "b": true
+      },
+      {
+       "t": " — integrar indicadores de saúde, condições urbanas, clima e vulnerabilidade territorial para apoiar diagnósticos e decisões. "
+      },
+      {
+       "t": "Eixos 1, 2, 3 e 4.",
+       "i": true
+      }
+     ],
+     "body": []
+    },
+    {
+     "n": "2",
+     "title": [
+      {
+       "t": "Agenda Cultural",
+       "b": true
+      },
+      {
+       "t": " — enfrentar o isolamento social e o etarismo por meio de convivência, participação cultural, formação e uso de espaços urbanos. "
+      },
+      {
+       "t": "Eixos 1, 2 e 4.",
+       "i": true
+      }
+     ],
+     "body": []
+    },
+    {
+     "n": "3",
+     "title": [
+      {
+       "t": "Serviços e Moradias",
+       "b": true
+      },
+      {
+       "t": " — alternativas de adaptação de residências, modalidades compartilhadas e arranjos intermediários de cuidado, viáveis para diferentes faixas de renda. "
+      },
+      {
+       "t": "Eixos 1 e 2.",
+       "i": true
+      }
+     ],
+     "body": []
+    },
+    {
+     "n": "4",
+     "title": [
+      {
+       "t": "Framework de Acessibilidade Digital",
+       "b": true
+      },
+      {
+       "t": " — critérios para desenhar, testar e aperfeiçoar serviços digitais considerando as necessidades de pessoas idosas. "
+      },
+      {
+       "t": "Eixos 3 e 4.",
+       "i": true
+      }
+     ],
+     "body": []
+    }
+   ],
+   "foot": ""
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Todas as frentes compartilham uma pergunta: "
+    },
+    {
+     "t": "como transformar evidências e experiências em condições concretas de autonomia?",
+     "b": true
+    },
+    {
+     "t": " Dados ajudam a localizar desigualdades; espaços e atividades culturais fortalecem vínculos; moradias e serviços ampliam alternativas de cuidado; a acessibilidade digital reduz barreiras ao exercício da vida cotidiana. Nenhuma dessas dimensões, isoladamente, responde ao desafio da longevidade urbana."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "3 anos, entregas concretas a cada etapa"
+  },
+  {
+   "t": "road",
+   "head": [
+    "ANO 1 · ESTRUTURAR",
+    "ANO 2 · TESTAR E VALIDAR",
+    "ANO 3 · ESCALAR"
+   ],
+   "rows": [
+    {
+     "l": "A · Observatório",
+     "c": [
+      "Score, captura e MVP com território espelho",
+      "Integração das 4 fases numa plataforma única",
+      "Índice adotado por 3+ municípios"
+     ]
+    },
+    {
+     "l": "B · Agenda Cultural",
+     "c": [
+      "Conteúdo, temáticas e parcerias locais",
+      "Piloto em territórios reais",
+      "Modelo autofinanciado em 1+ novo território"
+     ]
+    },
+    {
+     "l": "C · Moradias",
+     "c": [
+      "Diagnóstico e frameworks de moradia",
+      "Piloto de adaptação e cohousing",
+      "1 piloto em equilíbrio financeiro"
+     ]
+    },
+    {
+     "l": "D · Acessibilidade Digital",
+     "c": [
+      "Diagnóstico de barreiras + governança de alertas",
+      "Piloto com a Prefeitura de SP",
+      "Framework adotado formalmente pela Prefeitura"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "meta",
+   "r": [
+    {
+     "t": "Meta do Hub no Ano 3",
+     "b": true
+    },
+    {
+     "t": ": índice territorial citado em pelo menos 1 política pública formal, com o modelo replicado em 3+ territórios fora de São Paulo."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Um modelo para financiar e sustentar o trabalho"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A coordenação buscou inspiração em consórcios universitários de pesquisa, como o do "
+    },
+    {
+     "t": "MIT Media Lab",
+     "b": true
+    },
+    {
+     "t": ", em que empresas financiam grupos organizados por tema, e não por departamento, com foco em protótipos que funcionem."
+    }
+   ]
+  },
+  {
+   "t": "cdd",
+   "items": [
+    {
+     "b": "Acesso privilegiado",
+     "s": "Dados, índices e protótipos antes de qualquer publicação pública."
+    },
+    {
+     "b": "Menos risco de P&D",
+     "s": "Modelos já testados em campo, não apenas em teoria."
+    },
+    {
+     "b": "Você ajuda a definir a pauta",
+     "s": "Prioridades de pesquisa moldadas junto com quem financia."
+    },
+    {
+     "b": "PI não exclusiva",
+     "s": "Uso direto dos achados e ferramentas geradas pelo Hub."
+    },
+    {
+     "b": "Visibilidade institucional",
+     "s": "Associação pública a inovação e ESG em longevidade."
+    },
+    {
+     "b": "Financiamento por fases",
+     "s": "Com a possibilidade de cada parceiro apoiar um ano ou uma etapa."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A transposição discutida para o Hub prevê diferentes formas de participação, um piloto real já no primeiro ano e apresentações periódicas dos resultados. Patrocinadores não financiam um projeto isolado – tornam-se membros do Hub, com acesso às quatro linhas de produto, como um consórcio. Contrapartida em "
+    },
+    {
+     "t": "dados, território e articulação",
+     "b": true
+    },
+    {
+     "t": " vale tanto quanto capital."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Nas conversas apareceram bases territoriais de distribuidoras de energia, que estão entre as mais completas do país, dados de telecomunicações e de monitoramento climático, e equipes de dados de parceiros privados dispostas a colaborar na construção de um índice de longevidade. "
+    },
+    {
+     "t": "Quanto mais gente com informação, mais curtos ficam os caminhos.",
+     "b": true
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "Mesa 1 | O papel do poder público na construção de cidades saudáveis e longevas"
+  },
+  {
+   "t": "pessoa",
+   "name": "Renato Nalini",
+   "role": "Secretário de Mudanças Climáticas da cidade de São Paulo"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Comentando os recordes de chuvas em São Paulo no mês de setembro, Renato Nalini reforçou a conscientização sobre as "
+    },
+    {
+     "t": "mudanças climáticas",
+     "b": true
+    },
+    {
+     "t": " e a responsabilidade compartilhada por todos nós nesse cenário. As principais vítimas desse fenômeno são os idosos e as crianças. Depois de sua fala inicial na mesa, Nalini precisou sair."
+    }
+   ]
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image13.jpg",
+     "w": 1058,
+     "h": 705
+    }
+   ],
+   "cap": "Gilberto Natalini (à esquerda) e Renato Nalini (à direita)"
+  },
+  {
+   "t": "pessoa",
+   "name": "Cida Valença",
+   "role": "Gestora · Instituto Mara Gabrilli"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Cida Valença compartilhou sua trajetória como assistente social e gestora no "
+    },
+    {
+     "t": "terceiro setor",
+     "b": true
+    },
+    {
+     "t": ", com atuação nos pilares de fomento, pesquisa e projetos sociais. O trabalho é focado em pessoas com deficiência, envolvendo uma equipe multiprofissional, e ocorre após um "
+    },
+    {
+     "t": "estudo do território",
+     "b": true
+    },
+    {
+     "t": ". A ação deve ser imediata e baseada na escuta das demandas."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Nossa atuação acontece nos territórios. Portanto, nós mapeamos, identificamos as pessoas e vamos até onde elas estão."
+    }
+   ],
+   "at": "Cida Valença",
+   "fim": false
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image14.jpg",
+     "w": 508,
+     "h": 762
+    }
+   ],
+   "cap": "Cida Valença"
+  },
+  {
+   "t": "pessoa",
+   "name": "Ana Paula Maeda de Freitas",
+   "role": "Gerente assistencial · Centro de Referência do Idoso (CRI) Zona Norte"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Ana Maeda reforçou o ponto: é preciso perguntar se a pessoa idosa quer aquele tipo de serviço e verificar a adesão. Não basta oferecer oficinas culturais sem saber se existe uma "
+    },
+    {
+     "t": "demanda",
+     "b": true
+    },
+    {
+     "t": ". A experiência varia entre os territórios dos próprios CRIs de São Paulo, por exemplo. Para ela, pensar na velhice é pensar também na "
+    },
+    {
+     "t": "diversidade",
+     "b": true
+    },
+    {
+     "t": " dessa velhice: de classe social, de gênero e de estrutura de suporte familiar."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Lucila Lorenzini",
+   "role": "Coordenadora de Políticas Públicas Gerontológicas · Prefeitura de São Caetano do Sul"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Lucila Lorenzini trouxe a experiência de "
+    },
+    {
+     "t": "São Caetano do Sul",
+     "b": true
+    },
+    {
+     "t": ", que mantém sete Centros de Referência da Pessoa Idosa mesmo sendo muito menor que São Paulo. O trabalho de promoção de cultura, lazer e esporte é bem desenvolvido. Por ser uma cidade pequena e altamente verticalizada, há pouco espaço para criação de ILPIs e o desafio é "
+    },
+    {
+     "t": "adaptar as moradias",
+     "b": true
+    },
+    {
+     "t": " das pessoas idosas. Lucila finalizou elogiando a visita ao CRI Norte, no dia anterior, e reforçou a importância de escutar o que os idosos querem."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Luciana Feldman",
+   "role": "Secretaria Executiva de Mudanças Climáticas (PMSP)"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Como Chefe de Gabinete da Secretaria Executiva de Mudanças Climáticas, Luciana Feldman representou Renato Nalini após sua ausência. Ela apresentou um trabalho que une "
+    },
+    {
+     "t": "gerontologia e mudanças climáticas",
+     "b": true
+    },
+    {
+     "t": ". Lembrou que São Paulo reúne realidades muito diferentes e defendeu a existência de uma secretaria da pessoa idosa, capaz de atuar de forma "
+    },
+    {
+     "t": "transversal",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Gilberto Natalini",
+   "role": "Médico e ambientalista · Associação Paulista de Medicina (APM)"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Para Gilberto Natalini, a cidade vem avançando — mas os avanços acontecem em um ritmo mais devagar do que o envelhecimento. Defendeu políticas públicas que tornem as pessoas mais felizes depois dos 60 anos e contou ter criado um "
+    },
+    {
+     "t": "manual anti-idadismo",
+     "b": true
+    },
+    {
+     "t": ", por entender que o preconceito etário é uma questão da cultura, e não só do poder público. Reiterou a importância do workshop: dali sairão ideias de políticas públicas para São Paulo avançar."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O debate lembrou que há mecanismos institucionais e fundos que nem sempre são mobilizados por falta de conhecimento técnico, articulação ou capacidade de formular projetos. Também apareceram os obstáculos da gestão intersecretarial — recortes territoriais diferentes, responsabilidades fragmentadas e descontinuidade entre governos."
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "Mesa 2 | O papel das empresas, organizações sociais e financiadores na construção de cidades saudáveis e longevas"
+  },
+  {
+   "t": "pessoa",
+   "name": "Roberto Kishinami",
+   "role": "Diretor executivo · Instituto Clima e Sociedade (ICS)"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Roberto Kishinami destacou os impactos persistentes e recorrentes das mudanças climáticas sobre a saúde, especialmente entre populações vulnerabilizadas, e defendeu cidades cada vez mais adequadas à vida humana. E lembrou que "
+    },
+    {
+     "t": "comunidades vulnerabilizadas já estão se organizando",
+     "b": true
+    },
+    {
+     "t": " para realizar projetos de adaptação climática. Essas populações não são apenas afetadas por riscos: possuem repertórios, organizações e iniciativas que podem integrar a construção das soluções. O Observatório pode, portanto, apoiar também a "
+    },
+    {
+     "t": "identificação de capacidades territoriais",
+     "b": true
+    },
+    {
+     "t": ", e não só de carências. Kishinami apontou que a filantropia internacional precisa enxergar a experiência do Brasil e do SUS como modelos exportáveis para outras regiões."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Roberto Iunes",
+   "role": "Economista sênior, Departamento Global de Saúde · Banco Mundial"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Roberto Iunes relatou que, no último ano, o Banco Mundial ampliou sua percepção sobre as implicações do envelhecimento em diversas áreas e sobre a velocidade do processo, acima do esperado, inclusive em países mais jovens, como na África."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Elogiou a capacidade do Insper de pensar fora da caixa e apontou o desafio central: "
+    },
+    {
+     "t": "transformar os desafios do envelhecimento em algo operacionalizável",
+     "b": true
+    },
+    {
+     "t": " — um projeto com estrutura e indicadores. Para os financiadores, também conta a capacidade de mobilizar o terceiro setor e de influir em políticas públicas, num desafio que é necessariamente "
+    },
+    {
+     "t": "multissetorial",
+     "b": true
+    },
+    {
+     "t": ". Enfatizou a necessidade de transformar desafios em projetos operacionais mensuráveis e apontou os obstáculos legais que ainda travam esse trabalho."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Luciano Zuffo",
+   "role": "Sócio-fundador · Grupo São Pietro (RS)"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Luciano Zuffo propôs falar não em saúde e doença, mas em "
+    },
+    {
+     "t": "bem-estar",
+     "b": true
+    },
+    {
+     "t": ": pensar não só na cura, mas na prevenção. A partir da experiência do Grupo São Pietro com senior living no Rio Grande do Sul, lembrou que o termo é um guarda-chuva e que, mesmo atuando no alto padrão, a iniciativa privada pode acelerar ações em outras esferas da sociedade."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Estudando as "
+    },
+    {
+     "t": "blue zones",
+     "i": true
+    },
+    {
+     "t": ", sua equipe concluiu que o fator mais forte é a "
+    },
+    {
+     "t": "sensação de comunidade",
+     "b": true
+    },
+    {
+     "t": ". A palavra “asilo” ainda carrega estigma, para a família e para o morador. Zuffo também apresentou rotinas de acolhimento, convivência, estímulo à hidratação e uso de tecnologia — que deve se apoiar em dados bem qualificados — e apontou a necessidade de distinguir serviços bem estruturados de práticas inadequadas, com indicadores de qualidade e resultado."
+    }
+   ]
+  },
+  {
+   "t": "pessoa",
+   "name": "Maíra Sugawara",
+   "role": "Gerente de Projetos Especiais · Instituto Aegea"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Maíra Sugawara trouxe a experiência do Instituto Aegea, presente em 15 estados, e dados sobre "
+    },
+    {
+     "t": "saneamento básico",
+     "b": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "acesso à água",
+     "b": true
+    },
+    {
+     "t": " no Brasil. Ela considerou que agenda deve tratar dos "
+    },
+    {
+     "t": "elementos qualificadores de um território",
+     "b": true
+    },
+    {
+     "t": ", o que responde diretamente a fragilidades da pessoa idosa. O acesso à água e ao saneamento devolve saúde, autonomia e dignidade aos idosos e suas famílias. Ela comentou que só se pensa em saneamento quando há problema; por ser uma agenda distante da população, o desafio é articular a comunicação sobre o tema. Boa parte do esforço no Instituto se direciona para isso."
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Uma agenda que não trata da velhice, mas das condições de vida."
+    }
+   ],
+   "at": "Maíra Sugawara",
+   "fim": false
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image15.jpg",
+     "w": 1298,
+     "h": 865
+    }
+   ],
+   "cap": "Maíra Sugawara (à esquerda) e Kátia Edmundo (à direita)"
+  },
+  {
+   "t": "pessoa",
+   "name": "Kátia Edmundo",
+   "role": "Docente e diretora executiva · Centro de Promoção da Saúde (Cedaps)"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Kátia Edmundo questionou a suficiência de um Observatório composto apenas por dados que descrevem problemas e destacou as "
+    },
+    {
+     "t": "“tecnologias leves”",
+     "b": true
+    },
+    {
+     "t": " do campo da saúde: práticas comunitárias de cuidado, convivência e produção de soluções. Apresentou o "
+    },
+    {
+     "t": "Ciclo Saúde e Proteção Social",
+     "b": true
+    },
+    {
+     "t": ", que busca fortalecer a prevenção de doenças e a promoção da saúde como política transversal do Sistema Único de Assistência Social (SUAS), com quase 20 mil profissionais envolvidos. Para ela, "
+    },
+    {
+     "t": "a perspectiva de inclusão passa pela noção de direitos",
+     "b": true
+    },
+    {
+     "t": ". Vizinhança, atenção primária e saúde social."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Outras contribuições do grupo ressaltaram a importância das relações de vizinhança, da orientação comunitária, da competência cultural e da atenção primária à saúde. Redes sociais e territoriais podem ser ativadas como recursos de cuidado, sobretudo onde os arranjos familiares mudam e o acesso a serviços é desigual — o que desloca a agenda cultural de atividades isoladas para a "
+    },
+    {
+     "t": "criação de condições de encontro, pertencimento e participação",
+     "b": true
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "Encerramento"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "No encerramento do workshop, "
+    },
+    {
+     "t": "Tomas Alvim",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " parabenizou todo o grupo pelo debate qualificado e pelo tempo investido na iniciativa. Ele enfatizou o desafio do trabalho intersetorial e reafirmou o compromisso de construir esse caminho coletivamente."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Paula Gobi",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " e "
+    },
+    {
+     "t": "Ana Manzoli",
+     "b": true,
+     "nm": true
+    },
+    {
+     "t": " apresentaram os próximos passos e reforçaram a ênfase na "
+    },
+    {
+     "t": "simplificação e na articulação",
+     "b": true
+    },
+    {
+     "t": ": tornar cada proposta clara o suficiente para que parceiros compreendam o problema, reconheçam sua contribuição e participem do desenvolvimento."
+    }
+   ]
+  },
+  {
+   "t": "figure",
+   "imgs": [
+    {
+     "src": "img/image16.jpg",
+     "w": 1473,
+     "h": 828
+    }
+   ],
+   "cap": "Participantes do Hub reunidos no workshop de consolidação no Insper."
+  },
+  {
+   "t": "quote",
+   "r": [
+    {
+     "t": "Que problema será priorizado, em qual território, para qual população, com quais parceiros, por meio de qual mecanismo e com que evidências de resultado?"
+    }
+   ],
+   "at": "",
+   "fim": false
+  },
+  {
+   "t": "cards",
+   "title": "Próximos passos",
+   "items": [
+    {
+     "n": "1",
+     "title": [
+      {
+       "t": "E-book",
+       "b": true
+      },
+      {
+       "t": " com a sistematização do percurso — esta publicação."
+      }
+     ],
+     "body": []
+    },
+    {
+     "n": "2",
+     "title": [
+      {
+       "t": "White paper metodológico",
+       "b": true
+      },
+      {
+       "t": ", a ser devolvido aos participantes."
+      }
+     ],
+     "body": []
+    },
+    {
+     "n": "3",
+     "title": [
+      {
+       "t": "Curso",
+       "b": true
+      },
+      {
+       "t": " "
+      },
+      {
+       "t": "[confirmar formato e público]",
+       "b": true
+      },
+      {
+       "t": "."
+      }
+     ],
+     "body": []
+    }
+   ],
+   "foot": ""
+  },
+  {
+   "t": "nums",
+   "title": "Avaliação dos participantes do workshop",
+   "items": [
+    {
+     "b": "4,69",
+     "s": "de 5 na nota geral"
+    },
+    {
+     "b": "78",
+     "s": "de NPS"
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "label": "",
+   "title": "Da agenda à implementação"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "A etapa seguinte é passar da formulação das propostas ao seu desenvolvimento técnico e institucional. Isso requer priorização, governança, financiamento, parceiros de implementação, definição de territórios e indicadores de acompanhamento. O trabalho de pesquisa aplicada deve tornar explícitas as hipóteses que serão testadas e os critérios pelos quais os pilotos poderão ser avaliados."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "Em outubro de 2026, o trabalho segue com o refinamento das propostas e das possibilidades de financiamento, o acompanhamento dos grupos, a articulação com estruturas de inovação e a preparação do white paper metodológico e do curso anunciados no workshop."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O Hub pode contribuir não apenas pela produção de novos instrumentos, mas por "
+    },
+    {
+     "t": "criar uma forma de trabalho em que conhecimento científico, gestão e experiência territorial se informem mutuamente",
+     "b": true
+    },
+    {
+     "t": ". A continuidade dessa colaboração será decisiva para que propostas promissoras se transformem em iniciativas verificáveis, sustentáveis e socialmente relevantes."
+    }
+   ]
+  },
+  {
+   "t": "fecho",
+   "img": {
+    "src": "img/22_fecho_cidade_acolhe.jpg",
+    "w": 1672,
+    "h": 941
+   },
+   "text": "Viver mais é uma conquista. Viver bem esses anos, na cidade, é uma tarefa coletiva."
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "O conteúdo desta publicação foi sistematizado a partir das oficinas, reuniões e do workshop de consolidação do Hub Cidades & Longevidade, realizados entre agosto e setembro de 2026, das reuniões de coordenação e do time de dados realizadas desde julho, e das anotações de acompanhamento do workshop. As falas reunidas refletem as contribuições dos participantes, preservando a essência e o contexto das discussões. As propostas aqui descritas estão em desenvolvimento e serão aprofundadas, testadas e avaliadas em colaboração com instituições parceiras."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "t": "[Copyright, créditos de edição e diagramação]",
+     "b": true
+    }
+   ]
+  },
+  {
+   "t": "note",
+   "r": [
+    {
+     "t": "As imagens da capa, da abertura da Parte I e da página final são ilustrações geradas por inteligência artificial."
+    }
+   ]
+  }
+ ],
+ "participants_note": "Completar sobrenomes, cargos e demais participantes com a lista de presença"
+}

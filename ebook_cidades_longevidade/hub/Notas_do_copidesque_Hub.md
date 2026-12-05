@@ -51,3 +51,9 @@ O original usa muitos travessões (cerca de 55 em dash e 50 en dash) como pontua
 
 ## 9. Próximos passos
 - Versão curta e visual (QR code para esta versão completa, timeline e roadmap): aguardo o material da Layla e o link do QR.
+
+## Versões Word e PowerPoint
+
+- Word (Hub_Cidades_Longevidade_versao_Word.docx): texto integral, editável, com sumário automático (no Word, clique com o botão direito no sumário e escolha Atualizar campo), participantes em duas colunas e pendências marcadas em amarelo.
+- PowerPoint (Hub_Cidades_Longevidade_versao_PPT.pptx): 19 slides condensados, só com conteúdo do e-book, gráfico nativo editável e notas do apresentador.
+- Os decimais do gráfico de população 60+ seguem a confirmar com o IBGE.
